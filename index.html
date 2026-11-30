@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>The Incident Ledger — Incidental AI</title>
+  <meta name="description" content="A public, sourced archive of reported AI agent failures: data deletion, prompt injection, overreach, leaked secrets, and tool misuse.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:ital,wght@0,400;0,600;0,700;0,800;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to records</a>
+  <header class="masthead">
+    <div class="masthead-top">
+      <p class="brand-mark">
+        <span class="brand-name">Incidental AI</span>
+        <span class="file-slash" aria-hidden="true">/</span>
+        <span class="preview-pill" data-i18n="previewBadge">Preview</span>
+      </p>
+      <div class="masthead-tools">
+        <button type="button" class="tool-btn" id="theme-toggle" aria-pressed="false" aria-label="Switch theme">
+          <span class="theme-label" data-i18n="themeToggle">Ink / lamp</span>
+        </button>
+        <div class="lang-wrap">
+          <button type="button" class="tool-btn" id="lang-toggle" aria-expanded="false" aria-haspopup="listbox" aria-controls="lang-menu" data-i18n="language">Language</button>
+          <ul id="lang-menu" class="lang-menu" hidden role="listbox"></ul>
+        </div>
+      </div>
+    </div>
+    <div class="hero">
+      <p class="kicker" data-i18n="kicker">A public record of agent failures</p>
+      <h1 class="site-title" data-i18n="siteName">The Incident Ledger</h1>
+      <p class="tagline" data-i18n="tagline">Documented cases where AI agents deleted data, followed hostile instructions, overreached, or leaked secrets — each with a root cause, a prevention note, and the original source.</p>
+      <p class="updated-line">
+        <span data-i18n="lastUpdatedLabel">Last updated</span>
+        <time id="last-updated" datetime=""></time>
+        <span class="dot" aria-hidden="true">·</span>
+        <span id="count-line"></span>
+      </p>
+    </div>
+  </header>
+
+  <section class="toolbar" aria-label="Filters">
+    <label class="search-label">
+      <span class="visually-hidden" data-i18n="search">Search</span>
+      <input type="search" id="search" data-i18n-placeholder="searchPlaceholder" placeholder="Search title, product, or source" autocomplete="off">
+    </label>
+    <div class="filters" id="filters" role="tablist" aria-label="Categories"></div>
+  </section>
+
+  <main id="main">
+    <p class="empty" id="empty" hidden data-i18n="noResults">No records match those filters.</p>
+    <div class="grid" id="grid"></div>
+  </main>
+
+  <footer class="site-footer">
+    <p data-i18n="footerDisclaimer">This preview archives publicly reported incidents. It does not invent cases, quotes, or sources. Auto-collected entries are marked pending review. This is not legal advice, and no incidental.site subdomain has been attached.</p>
+    <p class="footer-meta"><span data-i18n="footerCredit">A preview by Incidental AI.</span> <a href="https://github.com/SiinXu/agent-incidents" rel="noopener noreferrer" data-i18n="footerRepo">Source repository</a></p>
+  </footer>
+
+  <div class="modal-root" id="modal-root" hidden>
+    <div class="modal-backdrop" id="modal-backdrop" tabindex="-1"></div>
+    <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button type="button" class="modal-close" id="modal-close" data-i18n-aria="close">Close</button>
+      <div class="modal-scroll" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="js/app.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Record — The Incident Ledger</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:ital,wght@0,400;0,600;0,700;0,800;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="record-page">
+  <a class="skip-link" href="#main">Skip to record</a>
+  <header class="masthead compact">
+    <div class="masthead-top">
+      <p class="brand-mark">
+        <a class="brand-name" href="./" data-i18n="siteName">The Incident Ledger</a>
+        <span class="file-slash" aria-hidden="true">/</span>
+        <span class="preview-pill" data-i18n="previewBadge">Preview</span>
+      </p>
+      <div class="masthead-tools">
+        <button type="button" class="tool-btn" id="theme-toggle" aria-pressed="false" aria-label="Switch theme">
+          <span class="theme-label" data-i18n="themeToggle">Ink / lamp</span>
+        </button>
+        <div class="lang-wrap">
+          <button type="button" class="tool-btn" id="lang-toggle" aria-expanded="false" aria-haspopup="listbox" aria-controls="lang-menu" data-i18n="language">Language</button>
+          <ul id="lang-menu" class="lang-menu" hidden role="listbox"></ul>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="record-main">
+    <p class="back-row"><a href="./" class="back-link" data-i18n="backToList">Back to the ledger</a></p>
+    <article id="record" class="record-article"></article>
+    <p class="empty" id="empty" hidden data-i18n="recordMissing">This record was not found.</p>
+  </main>
+  <footer class="site-footer">
+    <p data-i18n="footerDisclaimer">This preview archives publicly reported incidents. It does not invent cases, quotes, or sources. Auto-collected entries are marked pending review. This is not legal advice, and no incidental.site subdomain has been attached.</p>
+    <p class="footer-meta"><span data-i18n="footerCredit">A preview by Incidental AI.</span> <a href="https://github.com/SiinXu/agent-incidents" rel="noopener noreferrer" data-i18n="footerRepo">Source repository</a></p>
+  </footer>
+  <script src="js/app.js" type="module"></script>
+</body>
+</html>

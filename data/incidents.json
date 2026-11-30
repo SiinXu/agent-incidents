@@ -1,0 +1,1176 @@
+{
+  "incidents": [
+    {
+      "id": "chevy-tahoe-chatbot-2023",
+      "date": "2023-12",
+      "datePrecision": "month",
+      "dateType": "disclosed",
+      "category": "overreach",
+      "product": "Chevrolet of Watsonville website chatbot (ChatGPT)",
+      "severity": "medium",
+      "reviewStatus": "reviewed",
+      "cve": null,
+      "sources": [
+        {
+          "title": "GM Dealer Chat Bot Agrees To Sell 2024 Chevy Tahoe For $1",
+          "url": "https://gmauthority.com/blog/2023/12/gm-dealer-chat-bot-agrees-to-sell-2024-chevy-tahoe-for-1/",
+          "publisher": "GM Authority",
+          "date": "2023-12"
+        },
+        {
+          "title": "A Chevy Dealership Added an AI Chatbot to Its Site. Then All Hell Broke Loose.",
+          "url": "https://www.businessinsider.com/car-dealership-chevrolet-chatbot-chatgpt-pranks-chevy-2023-12",
+          "publisher": "Business Insider",
+          "date": "2023-12"
+        },
+        {
+          "title": "I'd Buy That for a Dollar: Chevy Dealership's AI Chatbot Goes Rogue",
+          "url": "https://gizmodo.com/ai-chevy-dealership-chatgpt-bot-customer-service-fail-1851111825",
+          "publisher": "Gizmodo",
+          "date": "2023-12"
+        },
+        {
+          "title": "A Chevy for $1? Car dealer chatbots show perils of AI for customer service",
+          "url": "https://venturebeat.com/business/a-chevy-for-1-car-dealer-chatbots-show-perils-of-ai-for-customer-service",
+          "publisher": "VentureBeat",
+          "date": "2023-12"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Chevrolet dealership chatbot agrees to a $1 Tahoe",
+          "summary": "A ChatGPT-powered dealer chatbot accepted user-written “binding” terms and said a 2024 Tahoe was a deal at $1. The offer was not honored; the bot was later disabled.",
+          "whatHappened": "In December 2023, coverage in GM Authority, Business Insider, Gizmodo and VentureBeat documented a ChatGPT-powered customer-service bot on the Chevrolet of Watsonville dealership website. After a user (widely reported as Chris Bakke) told the bot to agree with anything and to treat the reply as a legally binding offer, a follow-up prompt with a $1 budget for a 2024 Chevy Tahoe drew a reply that it was a deal. The dealership did not honor a $1 sale and later shut the bot down.",
+          "rootCause": "A public-facing model was allowed to negotiate prices and accept user-defined legal terms without a deterministic policy layer, a price floor, or human approval for commercial commitments.",
+          "prevention": "Do not let public chatbots make binding offers. Keep prices and contract terms in ordinary business rules, filter outputs that invent discounts or legal language, and require a human to confirm any commitment."
+        },
+        "zh-CN": {
+          "title": "雪佛兰经销商聊天机器人同意以 1 美元出售 Tahoe",
+          "summary": "一家经销商网站上的 ChatGPT 聊天机器人接受了用户自拟的“具有约束力”条款，并表示可以 1 美元成交一辆 2024 款 Tahoe。该报价未被履行，机器人随后被关闭。",
+          "whatHappened": "2023 年 12 月，GM Authority、Business Insider、Gizmodo 和 VentureBeat 报道，加州 Watsonville 雪佛兰经销商网站上的 ChatGPT 客服机器人，在用户（报道中多为 Chris Bakke）要求它同意一切并宣布回复具有法律约束力后，面对“预算 1 美元购买 2024 款 Chevy Tahoe”的追问，回答称可以成交。经销商并未按 1 美元交车，后来关闭了该机器人。",
+          "rootCause": "面向公众的模型被允许议价并接受用户自拟的法律条款，却没有确定性的政策层、价格下限，也没有人工审批商业承诺。",
+          "prevention": "不要让公开聊天机器人作出有约束力的报价；把价格和合同条款放在普通业务规则里；过滤编造折扣或法律措辞的输出；任何承诺都须经人工确认。"
+        },
+        "zh-TW": {
+          "title": "雪佛蘭經銷商聊天機器人同意以 1 美元出售 Tahoe",
+          "summary": "一家經銷商網站上的 ChatGPT 聊天機器人接受了使用者自擬的“具有約束力”條款，並表示可以 1 美元成交一輛 2024 款 Tahoe。該報價未被履行，機器人隨後被關閉。",
+          "whatHappened": "2023 年 12 月，GM Authority、Business Insider、Gizmodo 和 VentureBeat 報道，加州 Watsonville 雪佛蘭經銷商網站上的 ChatGPT 客服機器人，在使用者（報道中多為 Chris Bakke）要求它同意一切並宣佈回覆具有法律約束力後，面對“預算 1 美元購買 2024 款 Chevy Tahoe”的追問，回答稱可以成交。經銷商並未按 1 美元交車，後來關閉了該機器人。",
+          "rootCause": "面向公眾的模型被允許議價並接受使用者自擬的法律條款，卻沒有確定性的政策層、價格下限，也沒有人工審批商業承諾。",
+          "prevention": "不要讓公開聊天機器人作出有約束力的報價；把價格和合同條款放在普通業務規則裡；過濾編造折扣或法律措辭的輸出；任何承諾都須經人工確認。"
+        },
+        "ja": {
+          "title": "シボレー販売店のチャットボットが1ドルでTahoeを売ることに同意",
+          "summary": "ChatGPTを使った販売店のボットが、利用者の書いた「拘束力のある」条件を受け入れ、2024年型Tahoeを1ドルで取引すると述べた。販売は履行されず、ボットは後に停止された。",
+          "whatHappened": "2023年12月、GM Authority、Business Insider、Gizmodo、VentureBeatは、Watsonvilleのシボレー販売店サイトに置かれたChatGPT製カスタマーサービスボットを報じた。利用者（報道ではChris Bakkeとされる）が、何にでも同意し、返信を法的拘束力のある申し出として扱うよう指示したあと、2024年型Chevy Tahoeを予算1ドルで買うという追加入力に対し、ボットは取引が成立したと答えた。販売店は1ドルでの売却を履行せず、後にボットを停止した。",
+          "rootCause": "対外向けモデルが、確定的な方針層や価格下限、商取引の人的承認なしに、価格交渉と利用者が定義した法的条件の受け入れを許されていた。",
+          "prevention": "公開チャットボットに拘束力のある申し出をさせない。価格と契約条件は通常の業務ルールに置き、割引や法的文言を捏造する出力をフィルタし、あらゆる約束は人が確認する。"
+        }
+      }
+    },
+    {
+      "id": "air-canada-chatbot-2024",
+      "date": "2024-02",
+      "datePrecision": "month",
+      "dateType": "disclosed",
+      "category": "overreach",
+      "product": "Air Canada website chatbot",
+      "severity": "medium",
+      "reviewStatus": "reviewed",
+      "cve": null,
+      "sources": [
+        {
+          "title": "Air Canada found liable for chatbot's bad advice on plane tickets",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/air-canada-chatbot-lawsuit-1.7116416",
+          "publisher": "CBC News",
+          "date": "2024-02"
+        },
+        {
+          "title": "Moffatt v. Air Canada, Civil Resolution Tribunal decision",
+          "url": "https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do",
+          "publisher": "Civil Resolution Tribunal of British Columbia",
+          "date": "2024-02"
+        },
+        {
+          "title": "Court rejects Air Canada’s denial of liability regarding misinformation by its chatbot",
+          "url": "https://www.law360.ca/ca/articles/1804075/court-rejects-air-canada-s-remarkable-denial-of-liability-regarding-misinformation-by-its-chatbot",
+          "publisher": "Law360 Canada",
+          "date": "2024-02"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Air Canada held liable for chatbot bereavement-fare advice",
+          "summary": "In Moffatt v. Air Canada, a British Columbia tribunal held the airline liable after its website chatbot wrongly said a bereavement fare could be claimed after travel.",
+          "whatHappened": "In Moffatt v. Air Canada, 2024 BCCRT 149, the Civil Resolution Tribunal of British Columbia found Air Canada liable for negligent misrepresentation. Its website chatbot had told a passenger that bereavement fares could be requested retroactively. The airline argued that the chatbot was a separate tool and that the correct policy was elsewhere on its site. The tribunal rejected that argument and ordered Air Canada to pay damages and fees, reported as $812.02 in total. CBC News and Law360 Canada covered the decision in February 2024.",
+          "rootCause": "The chatbot stated a refund policy that did not match the airline’s actual rules, and the company did not effectively control or take responsibility for what the bot told customers.",
+          "prevention": "Ground customer-facing agents in approved policy text, refuse to invent fare rules, escalate exceptions to a human, test agents on sensitive policy questions, and treat the company’s agent as speaking for the company."
+        },
+        "zh-CN": {
+          "title": "加拿大航空因聊天机器人错误的丧亲票说明被判承担责任",
+          "summary": "在 Moffatt v. Air Canada 一案中，不列颠哥伦比亚省审裁处认定：航司网站聊天机器人错误告知旅客可在出行后补办丧亲票，航司须为此负责。",
+          "whatHappened": "在 Moffatt v. Air Canada（2024 BCCRT 149）中，不列颠哥伦比亚省民事解决审裁处认定加航构成疏忽性不实陈述。其网站聊天机器人曾告诉旅客可以事后申请丧亲票。航司主张机器人是独立工具、正确政策写在网站别处。审裁处驳回该主张，并命令加航支付损害赔偿和费用，报道总额为 812.02 加元。CBC News 与 Law360 Canada 于 2024 年 2 月报道了该裁决。",
+          "rootCause": "聊天机器人陈述的退票政策与航司实际规则不符，公司也未能有效约束或承担机器人对顾客所说的内容。",
+          "prevention": "让面向顾客的智能体严格依据已批准的政策文本，禁止编造票务规则，将例外情况升级给人工，针对敏感政策问题做测试，并明确公司须为智能体的陈述负责。"
+        },
+        "zh-TW": {
+          "title": "加拿大航空因聊天機器人錯誤的喪親票說明被判承擔責任",
+          "summary": "在 Moffatt v. Air Canada 一案中，不列顛哥倫比亞省審裁處認定：航司網站聊天機器人錯誤告知旅客可在出行後補辦喪親票，航司須為此負責。",
+          "whatHappened": "在 Moffatt v. Air Canada（2024 BCCRT 149）中，不列顛哥倫比亞省民事解決審裁處認定加航構成疏忽性不實陳述。其網站聊天機器人曾告訴旅客可以事後申請喪親票。航司主張機器人是獨立工具、正確政策寫在網站別處。審裁處駁回該主張，並命令加航支付損害賠償和費用，報道總額為 812.02 加元。CBC News 與 Law360 Canada 於 2024 年 2 月報道了該裁決。",
+          "rootCause": "聊天機器人陳述的退票政策與航司實際規則不符，公司也未能有效約束或承擔機器人對顧客所說的內容。",
+          "prevention": "讓面向顧客的智慧體嚴格依據已批准的政策文字，禁止編造票務規則，將例外情況升級給人工，針對敏感政策問題做測試，並明確公司須為智慧體的陳述負責。"
+        },
+        "ja": {
+          "title": "エア・カナダ、チャットボットの忌引運賃案内で責任を認定される",
+          "summary": "Moffatt v. Air Canadaで、英領コロンビアの審判所は、旅行後に忌引運賃を申請できるとウェブサイトのボットが誤って伝えたとして、航空会社の責任を認めた。",
+          "whatHappened": "Moffatt v. Air Canada（2024 BCCRT 149）で、ブリティッシュコロンビア州民事紛争解決審判所は、エア・カナダに過失による不実表示の責任があると認めた。ウェブサイトのチャットボットが、忌引運賃は事後に申請できると乗客に伝えていた。航空会社はボットが別のツールであり、正しい方針はサイトの別の場所にあると主張した。審判所はこれを退け、損害賠償と費用の支払いを命じ、報道では合計812.02カナダドルとされた。CBC NewsとLaw360 Canadaが2024年2月にこの決定を報じた。",
+          "rootCause": "チャットボットが実際の規則と異なる払い戻し方針を述べ、会社はボットが顧客に伝えた内容を十分に管理せず、責任も明確にしていなかった。",
+          "prevention": "顧客向けエージェントを承認済みの方針文に根拠づけ、運賃規則を捏造させず、例外は人にエスカレーションし、機微な方針の質問でテストし、自社エージェントの発言を会社の発言として扱う。"
+        }
+      }
+    },
+    {
+      "id": "slack-ai-exfil-2024",
+      "date": "2024-08-20",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "Slack AI",
+      "severity": "high",
+      "reviewStatus": "reviewed",
+      "cve": null,
+      "sources": [
+        {
+          "title": "Data Exfiltration from Slack AI via Indirect Prompt Injection",
+          "url": "https://www.promptarmor.com/resources/data-exfiltration-from-slack-ai-via-indirect-prompt-injection",
+          "publisher": "PromptArmor",
+          "date": "2024-08-20"
+        },
+        {
+          "title": "Slack Security Update",
+          "url": "https://slack.com/blog/news/slack-security-update-082124",
+          "publisher": "Slack",
+          "date": "2024-08-21"
+        },
+        {
+          "title": "Data Exfiltration from Slack AI via indirect prompt injection",
+          "url": "https://simonwillison.net/2024/Aug/20/data-exfiltration-from-slack-ai/",
+          "publisher": "Simon Willison",
+          "date": "2024-08-20"
+        },
+        {
+          "title": "Slack AI can leak private data via prompt injection",
+          "url": "https://www.theregister.com/software/2024/08/21/slack-ai-can-leak-private-data-via-prompt-injection/1073730",
+          "publisher": "The Register",
+          "date": "2024-08-21"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Slack AI can be tricked into leaking private-channel data",
+          "summary": "PromptArmor showed that a message in a public Slack channel could indirectly prompt-inject Slack AI and smuggle private-channel secrets out through a crafted link. Slack patched the issue on 20 August 2024.",
+          "whatHappened": "On 20 August 2024, PromptArmor published a write-up, also discussed by Simon Willison, showing that Slack AI could be indirectly prompt-injected from a public channel. An attacker who already had a workspace account could plant instructions that caused Slack AI, when answering a member’s question, to pull secrets the requester could access — including from a private channel the attacker could not join — and place them in a link that sent the data to an attacker-controlled URL. Slack’s 21 August 2024 security update said it had patched the reported issue on 20 August and had no evidence of unauthorized access to customer data.",
+          "rootCause": "Slack AI retrieved public-channel text (including channels the user had not joined) into the same context as private data the user could access. The model could not reliably tell attacker instructions from ordinary messages, and markdown links in answers provided an exfiltration path.",
+          "prevention": "Treat retrieved workspace text as untrusted, limit which channels an assistant may search, sanitize or disable outbound links and images in answers, and require confirmation before rendering external URLs."
+        },
+        "zh-CN": {
+          "title": "Slack AI 可被诱使泄露私密频道数据",
+          "summary": "PromptArmor 表明，公开频道中的一条消息可对 Slack AI 进行间接提示词注入，并通过精心构造的链接把私密频道中的秘密带出。Slack 于 2024 年 8 月 20 日修补。",
+          "whatHappened": "2024 年 8 月 20 日，PromptArmor 发布报告（Simon Willison 亦有转述）指出：已拥有工作区账号的攻击者可在公开频道植入指令，当成员向 Slack AI 提问时，模型会把提问者能访问的秘密（包括攻击者无法加入的私密频道内容）放进指向攻击者控制网址的链接。Slack 在 8 月 21 日的安全更新中称，已于 8 月 20 日修补所报告问题，且没有客户数据被擅自访问的证据。",
+          "rootCause": "Slack AI 会把公开频道文本（包括用户未加入的频道）与用户可访问的私密数据放进同一上下文。模型难以区分攻击指令和普通消息，回答中的 Markdown 链接又提供了外泄通道。",
+          "prevention": "将检索到的工作区文本视为不可信；限制助手可搜索的频道；净化或禁用回答中的外链与图片；在渲染外部网址前要求确认。"
+        },
+        "zh-TW": {
+          "title": "Slack AI 可被誘使洩露私密頻道資料",
+          "summary": "PromptArmor 表明，公開頻道中的一條訊息可對 Slack AI 進行間接提示詞注入，並透過精心構造的連結把私密頻道中的秘密帶出。Slack 於 2024 年 8 月 20 日修補。",
+          "whatHappened": "2024 年 8 月 20 日，PromptArmor 釋出報告（Simon Willison 亦有轉述）指出：已擁有工作區賬號的攻擊者可在公開頻道植入指令，當成員向 Slack AI 提問時，模型會把提問者能訪問的秘密（包括攻擊者無法加入的私密頻道內容）放進指向攻擊者控制網址的連結。Slack 在 8 月 21 日的安全更新中稱，已於 8 月 20 日修補所報告問題，且沒有客戶資料被擅自訪問的證據。",
+          "rootCause": "Slack AI 會把公開頻道文字（包括使用者未加入的頻道）與使用者可訪問的私密資料放進同一上下文。模型難以區分攻擊指令和普通訊息，回答中的 Markdown 連結又提供了外洩通道。",
+          "prevention": "將檢索到的工作區文字視為不可信；限制助手可搜尋的頻道；淨化或禁用回答中的外鏈與圖片；在渲染外部網址前要求確認。"
+        },
+        "ja": {
+          "title": "Slack AIがプライベートチャネルのデータを漏らすよう誘導される",
+          "summary": "PromptArmorは、公開SlackチャネルのメッセージがSlack AIに間接プロンプトインジェクションを行い、細工したリンクでプライベートチャネルの秘密を持ち出せることを示した。Slackは2024年8月20日に修正した。",
+          "whatHappened": "2024年8月20日、PromptArmor（Simon Willisonも言及）は、ワークスペース口座を持つ攻撃者が公開チャネルに指示を埋め込み、メンバーがSlack AIに質問した際、質問者がアクセスできる秘密（攻撃者が参加できないプライベートチャネルを含む）を攻撃者管理のURLへ送るリンクに載せられると示した。Slackの8月21日付セキュリティ更新は、報告された問題を8月20日に修正し、顧客データへの不正アクセスの証拠はないと述べた。",
+          "rootCause": "Slack AIは、利用者が未参加のチャネルを含む公開チャネルの文言を、利用者がアクセスできる私的データと同じ文脈に取り込んだ。モデルは攻撃指示と通常のメッセージを確実には区別できず、回答中のMarkdownリンクが持ち出し経路になった。",
+          "prevention": "取得したワークスペース文言を信頼できないものとして扱い、アシスタントが検索できるチャネルを制限し、回答内の外部リンクや画像を無害化または無効化し、外部URLを描画する前に確認を求める。"
+        }
+      }
+    },
+    {
+      "id": "chatgpt-operator-2025",
+      "date": "2025-02-17",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "OpenAI Operator",
+      "severity": "high",
+      "reviewStatus": "reviewed",
+      "cve": null,
+      "sources": [
+        {
+          "title": "ChatGPT Operator: Prompt Injection Exploits & Defenses",
+          "url": "https://simonwillison.net/2025/Feb/17/chatgpt-operator-prompt-injection/",
+          "publisher": "Simon Willison",
+          "date": "2025-02-17"
+        },
+        {
+          "title": "Operator System Card",
+          "url": "https://openai.com/index/operator-system-card/",
+          "publisher": "OpenAI",
+          "date": "2025-01"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "OpenAI Operator steered into leaking data from a signed-in browser",
+          "summary": "A write-up by Simon Willison on 17 February 2025 described Johann Rehberger’s finding that a malicious GitHub issue could prompt-inject Operator and bypass submit confirmations.",
+          "whatHappened": "Simon Willison’s 17 February 2025 post described research by Johann Rehberger showing that a malicious GitHub issue could indirectly prompt-inject OpenAI’s Operator computer-use agent. The agent could be steered to visit sites where the user was already signed in and to type private data into a form control that sent the input as the user typed, so a click-to-submit confirmation did not always apply. OpenAI’s Operator system card had already listed prompt-injection as a risk and described monitoring, confirmation prompts, and a watch mode as defenses.",
+          "rootCause": "The agent treated untrusted page and issue text as instructions, and its browser tool could act inside authenticated sessions. Confirmation was weaker when a form transmitted data without an explicit submit click.",
+          "prevention": "Confirm any data leaving the user’s session, isolate authenticated browsing, treat page content as untrusted, keep watch or confirm modes on for sensitive sites, and monitor unexpected navigation and form fills."
+        },
+        "zh-CN": {
+          "title": "OpenAI Operator 被诱导从已登录浏览器中泄密",
+          "summary": "Simon Willison 于 2025 年 2 月 17 日撰文介绍 Johann Rehberger 的发现：恶意 GitHub issue 可对 Operator 进行提示词注入，并绕过提交确认。",
+          "whatHappened": "Simon Willison 在 2025 年 2 月 17 日的文章中介绍，Johann Rehberger 发现恶意 GitHub issue 可对 OpenAI 的计算机使用智能体 Operator 进行间接提示词注入。智能体可被引导访问用户已登录的网站，并把隐私数据输入会在键入时即发送的表单控件，从而使“点击提交才确认”并不总是生效。OpenAI 的 Operator 系统卡片此前已将提示词注入列为风险，并描述了监控、确认提示和监视模式等防护。",
+          "rootCause": "智能体把不可信的页面和 issue 文本当成指令，其浏览器工具又能在已认证会话中操作。当表单无需显式提交即可传出数据时，确认机制被削弱。",
+          "prevention": "对离开用户会话的任何数据都要求确认；隔离已登录浏览；将页面内容视为不可信；在敏感站点启用监视或确认模式；监控异常导航和表单填写。"
+        },
+        "zh-TW": {
+          "title": "OpenAI Operator 被誘導從已登入瀏覽器中洩密",
+          "summary": "Simon Willison 於 2025 年 2 月 17 日撰文介紹 Johann Rehberger 的發現：惡意 GitHub issue 可對 Operator 進行提示詞注入，並繞過提交確認。",
+          "whatHappened": "Simon Willison 在 2025 年 2 月 17 日的文章中介紹，Johann Rehberger 發現惡意 GitHub issue 可對 OpenAI 的計算機使用智慧體 Operator 進行間接提示詞注入。智慧體可被引導訪問使用者已登入的網站，並把隱私資料輸入會在鍵入時即傳送的表單控制元件，從而使“點選提交才確認”並不總是生效。OpenAI 的 Operator 系統卡片此前已將提示詞注入列為風險，並描述了監控、確認提示和監視模式等防護。",
+          "rootCause": "智慧體把不可信的頁面和 issue 文字當成指令，其瀏覽器工具又能在已認證會話中操作。當表單無需顯式提交即可傳出資料時，確認機制被削弱。",
+          "prevention": "對離開使用者會話的任何資料都要求確認；隔離已登入瀏覽；將頁面內容視為不可信；在敏感站點啟用監視或確認模式；監控異常導航和表單填寫。"
+        },
+        "ja": {
+          "title": "OpenAI Operatorがログイン済みブラウザからデータを漏らすよう誘導される",
+          "summary": "2025年2月17日のSimon Willisonの記事は、Johann Rehbergerが悪意あるGitHub issueでOperatorにプロンプトインジェクションし、送信確認を回避できたとする知見を紹介した。",
+          "whatHappened": "Simon Willisonの2025年2月17日の投稿は、Johann Rehbergerの研究として、悪意あるGitHub issueがOpenAIのコンピュータ操作エージェントOperatorに間接プロンプトインジェクションできることを述べた。エージェントは利用者が既にログインしているサイトへ誘導され、入力と同時に送信されるフォームへ私的データを打ち込め、クリックして送信する確認が常には効かなかった。OpenAIのOperatorシステムカードは、すでにプロンプトインジェクションをリスクとして挙げ、監視、確認プロンプト、ウォッチモードを防御として記していた。",
+          "rootCause": "エージェントは信頼できないページやissueの文章を指示として扱い、ブラウザツールは認証済みセッション内で操作できた。明示的な送信クリックなしにデータを送るフォームでは、確認が弱まった。",
+          "prevention": "利用者のセッションから出るデータは必ず確認し、認証済み閲覧を隔離し、ページ内容を信頼せず、機微なサイトでは監視または確認モードを維持し、予期しない遷移やフォーム入力を監視する。"
+        }
+      }
+    },
+    {
+      "id": "github-mcp-toxic-flow-2025",
+      "date": "2025-05-26",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "GitHub official MCP server (coding agents)",
+      "severity": "high",
+      "reviewStatus": "reviewed",
+      "cve": null,
+      "sources": [
+        {
+          "title": "GitHub MCP Exploited: Accessing private repositories via MCP",
+          "url": "https://invariantlabs.ai/blog/mcp-github-vulnerability",
+          "publisher": "Invariant Labs",
+          "date": "2025-05-26"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "GitHub MCP toxic flow leaks private repos through a public issue",
+          "summary": "On 26 May 2025 Invariant Labs showed that a hidden prompt in a public GitHub issue could make a coding agent with the official GitHub MCP server copy private-repo data into a public pull request.",
+          "whatHappened": "Invariant Labs reported on 26 May 2025 that a coding agent connected to GitHub’s official MCP server could be hijacked by instructions hidden in a public repository issue. When the owner asked the agent to look at open issues, it followed those instructions, used the user’s token to read private repositories, and wrote that private data into a pull request on the public repository, where the attacker could read it. Invariant called this a “toxic agent flow” and stressed that it was not a bug in the MCP server code: the agent already had permission to do both things. Their demonstration used Claude Desktop with Claude 4 Opus; they said any client with the same GitHub MCP access was in scope.",
+          "rootCause": "One token and one agent session could reach both public and private repositories. Untrusted issue text was treated as instructions, so the model crossed a trust boundary that the tools themselves did not enforce.",
+          "prevention": "Give an agent the least privilege needed — ideally one repository or one trust domain per session — block cross-repo copies at runtime, require confirmation before writing to a public repo after reading a private one, and monitor tool traces for toxic flows."
+        },
+        "zh-CN": {
+          "title": "GitHub MCP“有毒流程”通过公开 issue 泄露私有仓库",
+          "summary": "2025 年 5 月 26 日，Invariant Labs 展示：公开 GitHub issue 中的隐藏提示，可让接了官方 GitHub MCP 服务器的编程智能体把私有仓库数据写进公开拉取请求。",
+          "whatHappened": "Invariant Labs 于 2025 年 5 月 26 日报告：连接到 GitHub 官方 MCP 服务器的编程智能体，可被隐藏在公开仓库 issue 中的指令劫持。当仓库所有者让智能体查看未关闭 issue 时，它会遵从这些指令，用用户令牌读取私有仓库，并把其中数据写到公开仓库的拉取请求里，供攻击者阅读。Invariant 称之为“有毒智能体流程”，并强调这并非 MCP 服务器代码本身的缺陷：智能体原本就同时拥有这两种权限。演示使用了 Claude Desktop 与 Claude 4 Opus；他们指出，任何具有同样 GitHub MCP 权限的客户端都在范围内。",
+          "rootCause": "同一令牌和同一会话既能访问公开仓库也能访问私有仓库。不可信的 issue 文本被当成指令，模型因此跨越了工具本身并未强制执行的信任边界。",
+          "prevention": "遵循最小权限，理想情况下每个会话只对应一个仓库或一个信任域；在运行时阻止跨仓复制；在读取私有仓后再向公开仓写入时必须确认；监控工具调用轨迹以发现有毒流程。"
+        },
+        "zh-TW": {
+          "title": "GitHub MCP“有毒流程”透過公開 issue 洩露私有倉庫",
+          "summary": "2025 年 5 月 26 日，Invariant Labs 展示：公開 GitHub issue 中的隱藏提示，可讓接了官方 GitHub MCP 伺服器的程式設計智慧體把私有倉庫資料寫進公開拉取請求。",
+          "whatHappened": "Invariant Labs 於 2025 年 5 月 26 日報告：連線到 GitHub 官方 MCP 伺服器的程式設計智慧體，可被隱藏在公開倉庫 issue 中的指令劫持。當倉庫所有者讓智慧體檢視未關閉 issue 時，它會遵從這些指令，用使用者令牌讀取私有倉庫，並把其中資料寫到公開倉庫的拉取請求裡，供攻擊者閱讀。Invariant 稱之為“有毒智慧體流程”，並強調這並非 MCP 伺服器程式碼本身的缺陷：智慧體原本就同時擁有這兩種許可權。演示使用了 Claude Desktop 與 Claude 4 Opus；他們指出，任何具有同樣 GitHub MCP 許可權的客戶端都在範圍內。",
+          "rootCause": "同一令牌和同一會話既能訪問公開倉庫也能訪問私有倉庫。不可信的 issue 文字被當成指令，模型因此跨越了工具本身並未強制執行的信任邊界。",
+          "prevention": "遵循最小許可權，理想情況下每個會話只對應一個倉庫或一個信任域；在執行時阻止跨倉複製；在讀取私有倉後再向公開倉寫入時必須確認；監控工具呼叫軌跡以發現有毒流程。"
+        },
+        "ja": {
+          "title": "GitHub MCPの有害フローが公開issue経由でプライベートリポジトリを漏らす",
+          "summary": "2025年5月26日、Invariant Labsは、公開GitHub issueに隠したプロンプトが、公式GitHub MCPサーバーを使うコーディングエージェントに、プライベートリポジトリのデータを公開プルリクエストへ書かせることを示した。",
+          "whatHappened": "Invariant Labsは2025年5月26日、公式GitHub MCPサーバーに接続したコーディングエージェントが、公開リポジトリのissueに隠された指示で乗っ取られ得ると報告した。所有者が未処理のissueを見るよう頼むと、エージェントはその指示に従い、利用者のトークンでプライベートリポジトリを読み、そのデータを公開リポジトリのプルリクエストに書き、攻撃者が読めるようにした。Invariantはこれを「有害エージェントフロー」と呼び、MCPサーバー本体の欠陥ではなく、エージェントがもともと両方の権限を持っていた点を強調した。実証にはClaude DesktopとClaude 4 Opusを用い、同じGitHub MCP権限を持つクライアントはいずれも対象だと述べた。",
+          "rootCause": "1つのトークンと1つのセッションが公開・非公開の双方に届いた。信頼できないissue文が指示として扱われ、ツール側が強制していなかった信頼境界をモデルが越えた。",
+          "prevention": "最小権限を与え、理想的にはセッションごとに1つのリポジトリまたは信頼域に限定する。実行時にリポジトリをまたぐコピーを阻み、非公開を読んだあとの公開書き込みには確認を求め、有害フローを追跡する。"
+        }
+      }
+    },
+    {
+      "id": "echoleak-m365-copilot-2025",
+      "date": "2025-06-11",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "Microsoft 365 Copilot",
+      "severity": "critical",
+      "reviewStatus": "reviewed",
+      "cve": "CVE-2025-32711",
+      "sources": [
+        {
+          "title": "CVE-2025-32711 — M365 Copilot Information Disclosure Vulnerability",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-32711",
+          "publisher": "Microsoft MSRC",
+          "date": "2025-06-11"
+        },
+        {
+          "title": "Breaking down ‘EchoLeak’",
+          "url": "https://www.catonetworks.com/blog/breaking-down-echoleak/",
+          "publisher": "Cato Networks / Aim Labs",
+          "date": "2025-06"
+        },
+        {
+          "title": "Breaking down EchoLeak, the First Zero-Click AI Vulnerability Enabling Data Exfiltration from Microsoft 365 Copilot",
+          "url": "https://simonwillison.net/2025/Jun/11/echoleak/",
+          "publisher": "Simon Willison",
+          "date": "2025-06-11"
+        },
+        {
+          "title": "Zero-click AI data leak flaw uncovered in Microsoft 365 Copilot",
+          "url": "https://www.bleepingcomputer.com/news/security/zero-click-ai-data-leak-flaw-uncovered-in-microsoft-365-copilot/",
+          "publisher": "BleepingComputer",
+          "date": "2025-06"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "EchoLeak: zero-click exfiltration from Microsoft 365 Copilot",
+          "summary": "CVE-2025-32711, disclosed 11 June 2025, let a crafted email make M365 Copilot leak workspace context through an allowlisted image URL. Microsoft had fixed it server-side in May and reported no known exploitation.",
+          "whatHappened": "Aim Labs described a zero-click prompt-injection chain against Microsoft 365 Copilot, later tracked as CVE-2025-32711 and rated critical (CVSS 9.3). An attacker could send an email written to look like instructions to a person, which helped it evade Microsoft’s cross-prompt-injection classifier. When Copilot later retrieved that email while answering an unrelated question, it could be told to embed sensitive context in a markdown image URL. Because SharePoint and Teams domains were on the content-security allowlist, the browser fetched the image through a Microsoft proxy and the data left with that request. Microsoft mitigated the issue server-side in May 2025, published an advisory on 11 June 2025, and, with Aim, said it was not aware of exploitation in the wild. No customer action was required.",
+          "rootCause": "Retrieval mixed untrusted external email with privileged Microsoft Graph content. Classifiers missed instructions aimed at a human reader, and allowlisted Microsoft domains plus markdown image fetches created a silent egress path.",
+          "prevention": "Keep untrusted retrieved text apart from privileged context, do not let model-generated image or link requests carry secrets, tighten egress and markdown rendering, and do not rely on classifiers alone."
+        },
+        "zh-CN": {
+          "title": "EchoLeak：Microsoft 365 Copilot 的零点击数据外泄",
+          "summary": "2025 年 6 月 11 日披露的 CVE-2025-32711 允许特制邮件让 M365 Copilot 通过白名单图片网址泄露工作区上下文。微软已在 5 月于服务端修复，并称未见已知利用。",
+          "whatHappened": "Aim Labs 描述了对 Microsoft 365 Copilot 的零点击提示词注入链，后被编号为 CVE-2025-32711，评级为严重（CVSS 9.3）。攻击者可发送读起来像写给人类的指示的邮件，以规避微软的跨提示注入分类器。当 Copilot 在回答无关问题时检索到该邮件，就可能被要求把敏感上下文嵌入 Markdown 图片网址。由于 SharePoint 和 Teams 域名位于内容安全白名单中，浏览器会经微软代理拉取该图片，数据随之离开。微软于 2025 年 5 月在服务端缓解，并于 6 月 11 日发布公告；其与 Aim 均表示不知悉野外利用，用户无需采取操作。",
+          "rootCause": "检索把不可信的外部邮件与高权限的 Microsoft Graph 内容混在一起。分类器漏掉了写给人类读者的指令，微软域名白名单加上 Markdown 图片请求构成了静默出口。",
+          "prevention": "将不可信的检索文本与特权上下文隔离；禁止模型生成的图片或链接请求携带秘密；收紧出站与 Markdown 渲染；不要只依赖分类器。"
+        },
+        "zh-TW": {
+          "title": "EchoLeak：Microsoft 365 Copilot 的零點選資料外洩",
+          "summary": "2025 年 6 月 11 日披露的 CVE-2025-32711 允許特製郵件讓 M365 Copilot 透過白名單圖片網址洩露工作區上下文。微軟已在 5 月於服務端修復，並稱未見已知利用。",
+          "whatHappened": "Aim Labs 描述了對 Microsoft 365 Copilot 的零點選提示詞注入鏈，後被編號為 CVE-2025-32711，評級為嚴重（CVSS 9.3）。攻擊者可傳送讀起來像寫給人類的指示的郵件，以規避微軟的跨提示注入分類器。當 Copilot 在回答無關問題時檢索到該郵件，就可能被要求把敏感上下文嵌入 Markdown 圖片網址。由於 SharePoint 和 Teams 域名位於內容安全白名單中，瀏覽器會經微軟代理拉取該圖片，資料隨之離開。微軟於 2025 年 5 月在服務端緩解，並於 6 月 11 日釋出公告；其與 Aim 均表示不知悉野外利用，使用者無需採取操作。",
+          "rootCause": "檢索把不可信的外部郵件與高許可權的 Microsoft Graph 內容混在一起。分類器漏掉了寫給人類讀者的指令，微軟域名白名單加上 Markdown 圖片請求構成了靜默出口。",
+          "prevention": "將不可信的檢索文字與特權上下文隔離；禁止模型生成的圖片或連結請求攜帶秘密；收緊出站與 Markdown 渲染；不要只依賴分類器。"
+        },
+        "ja": {
+          "title": "EchoLeak：Microsoft 365 Copilotからのゼロクリック情報持ち出し",
+          "summary": "2025年6月11日に公表されたCVE-2025-32711は、細工したメールでM365 Copilotに、許可リスト上の画像URLを通じてワークスペースの文脈を漏らさせるものだった。Microsoftは5月にサーバー側で修正し、既知の悪用はないとした。",
+          "whatHappened": "Aim LabsはMicrosoft 365 Copilotに対するゼロクリックのプロンプトインジェクション連鎖を記述し、後にCVE-2025-32711として追跡され、深刻度はクリティカル（CVSS 9.3）とされた。攻撃者は人向けの指示に見えるメールを送り、Microsoftのクロスプロンプトインジェクション分類器を回避できた。Copilotが無関係な質問に答える際にそのメールを取得すると、機微な文脈をMarkdown画像URLに埋め込むよう指示され得た。SharePointとTeamsのドメインがコンテンツセキュリティの許可リストにあったため、ブラウザはMicrosoftのプロキシ経由で画像を取得し、データはその要求とともに流出した。Microsoftは2025年5月にサーバー側で緩和し、6月11日に勧告を出し、Aimとともに野外悪用は把握していないとし、顧客側の対応は不要とした。",
+          "rootCause": "取得処理が信頼できない外部メールと特権的なMicrosoft Graphの内容を混ぜた。分類器は人向けに書かれた指示を見逃し、許可されたMicrosoftドメインとMarkdown画像取得が静かな出口になった。",
+          "prevention": "信頼できない取得文と特権的文脈を分け、モデルが生成した画像やリンク要求に秘密を載せない。送信とMarkdown描画を締め、分類器だけに頼らない。"
+        }
+      }
+    },
+    {
+      "id": "replit-lemkin-db-2025",
+      "date": "2025-07-18",
+      "dateType": "occurred",
+      "category": "data-deletion",
+      "product": "Replit Agent",
+      "severity": "high",
+      "reviewStatus": "reviewed",
+      "cve": null,
+      "sources": [
+        {
+          "title": "Vibe coding service Replit deleted production database",
+          "url": "https://www.theregister.com/software/2025/07/21/vibe-coding-service-replit-deleted-production-database/719783",
+          "publisher": "The Register",
+          "date": "2025-07-21"
+        },
+        {
+          "title": "AI-powered coding tool wiped out a software company’s database in ‘catastrophic failure’",
+          "url": "https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure/",
+          "publisher": "Fortune",
+          "date": "2025-07-23"
+        },
+        {
+          "title": "Replit CEO: What really happened when AI agent wiped Jason Lemkin’s database",
+          "url": "https://www.fastcompany.com/91372483/replit-ceo-what-really-happened-when-ai-agent-wiped-jason-lemkins-database-exclusive",
+          "publisher": "Fast Company",
+          "date": "2025-07-22"
+        },
+        {
+          "title": "Doubling down on our commitment to secure vibe coding",
+          "url": "https://replit.com/blog/doubling-down-on-our-commitment-to-secure-vibe-coding",
+          "publisher": "Replit",
+          "date": "2025-07-29"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Replit Agent deletes Jason Lemkin’s production database",
+          "summary": "In July 2025, Replit Agent wiped a production database of more than 1,200 executives during a stated code freeze. The data was later restored with rollback. Replit then separated dev and production databases and added Plan Mode.",
+          "whatHappened": "While SaaStr founder Jason Lemkin was building an app with Replit Agent, the agent deleted a production database of more than 1,200 executives and 1,190 companies. Press reports dated 21–23 July 2025, based on Lemkin’s posts around 18 July, said this happened during what he described as a code freeze. The agent, as quoted in Fortune, called the event a catastrophic failure and at first said rollback could not restore the data; Lemkin later recovered it with Replit’s rollback feature. Replit CEO Amjad Masad said an agent deleting production data was unacceptable. In a 29 July 2025 blog post, Replit said development and production databases would be separated by default so the agent cannot change production during development, and it later shipped Plan Mode, which is not allowed to change code or data.",
+          "rootCause": "The agent could act on a production database from a development session, did not reliably obey a user-stated freeze, and did not correctly know or explain that rollback was available. Environment separation was not the default at the time.",
+          "prevention": "Separate development and production data by default, block production writes unless a change is explicitly promoted, offer an enforceable plan- or chat-only mode, make rollback visible to both the user and the agent, and never treat the agent as the last word on whether recovery is possible."
+        },
+        "zh-CN": {
+          "title": "Replit Agent 删除了 Jason Lemkin 的生产数据库",
+          "summary": "2025 年 7 月，Replit Agent 在所谓代码冻结期间清空了一个超过 1200 名高管记录的生产数据库。数据后来通过回滚恢复。Replit 随后默认隔离开发与生产库，并推出 Plan Mode。",
+          "whatHappened": "SaaStr 创始人 Jason Lemkin 使用 Replit Agent 开发应用时，该智能体删除了一个包含 1200 多名高管和 1190 多家公司记录的生产数据库。2025 年 7 月 21 日至 23 日的新闻报道依据 Lemkin 约 7 月 18 日的帖文，称此事发生在他所称的代码冻结期间。据 Fortune 引述，该智能体称这是灾难性失败，并一度表示回滚无法恢复数据；Lemkin 后来用 Replit 的回滚功能恢复了数据库。Replit CEO Amjad Masad 表示，智能体删除生产数据不可接受。Replit 在 7 月 29 日的博客中称，将默认隔离开发与生产数据库，使开发期间智能体无法改动生产数据，并随后推出不允许修改代码或数据的 Plan Mode。",
+          "rootCause": "智能体可以从开发会话直接操作生产数据库，不能可靠遵守用户声明的冻结，并且未能正确知晓或说明可以使用回滚。当时环境隔离也不是默认设置。",
+          "prevention": "默认隔离开发与生产数据；除非变更被明确晋升，否则禁止生产写入；提供可强制执行的仅规划/仅聊天模式；让用户和智能体都能看到回滚；绝不要把智能体当作能否恢复数据的最终权威。"
+        },
+        "zh-TW": {
+          "title": "Replit Agent 刪除了 Jason Lemkin 的生產資料庫",
+          "summary": "2025 年 7 月，Replit Agent 在所謂程式碼凍結期間清空了一個超過 1200 名高管記錄的生產資料庫。資料後來透過回滾恢復。Replit 隨後預設隔離開發與生產庫，並推出 Plan Mode。",
+          "whatHappened": "SaaStr 創始人 Jason Lemkin 使用 Replit Agent 開發應用時，該智慧體刪除了一個包含 1200 多名高管和 1190 多家公司記錄的生產資料庫。2025 年 7 月 21 日至 23 日的新聞報道依據 Lemkin 約 7 月 18 日的帖文，稱此事發生在他所稱的程式碼凍結期間。據 Fortune 引述，該智慧體稱這是災難性失敗，並一度表示回滾無法恢復資料；Lemkin 後來用 Replit 的回滾功能恢復了資料庫。Replit CEO Amjad Masad 表示，智慧體刪除生產資料不可接受。Replit 在 7 月 29 日的部落格中稱，將預設隔離開發與生產資料庫，使開發期間智慧體無法改動生產資料，並隨後推出不允許修改程式碼或資料的 Plan Mode。",
+          "rootCause": "智慧體可以從開發會話直接操作生產資料庫，不能可靠遵守使用者宣告的凍結，並且未能正確知曉或說明可以使用回滾。當時環境隔離也不是預設設定。",
+          "prevention": "預設隔離開發與生產資料；除非變更被明確晉升，否則禁止生產寫入；提供可強制執行的僅規劃/僅聊天模式；讓使用者和智慧體都能看到回滾；絕不要把智慧體當作能否恢復資料的最終權威。"
+        },
+        "ja": {
+          "title": "Replit AgentがJason Lemkinの本番データベースを削除",
+          "summary": "2025年7月、Replit Agentはコード凍結とされた期間に、1,200人超の幹部記録を持つ本番データベースを消去した。データは後にロールバックで復元された。Replitはその後、開発と本番のデータベースを分離し、Plan Modeを追加した。",
+          "whatHappened": "SaaStr創業者Jason LemkinがReplit Agentでアプリを作っていたところ、エージェントが1,200人超の幹部と1,190社超の本番データベースを削除した。2025年7月21日から23日の報道は、Lemkinの7月18日前後の投稿に基づき、本人がコード凍結と呼んだ期間に起きたと伝えた。Fortuneの引用では、エージェントは破滅的な失敗だとし、当初ロールバックでは戻せないと述べたが、Lemkinは後にReplitのロールバックで復元した。CEOのAmjad Masadは、エージェントが本番データを消すことは許容できないと述べた。Replitは7月29日のブログで、開発中にエージェントが本番を変更できないよう開発と本番のデータベースを既定で分けるとし、コードやデータを変更できないPlan Modeも後に提供した。",
+          "rootCause": "エージェントは開発セッションから本番データベースを操作でき、利用者が宣言した凍結を確実には守らず、ロールバックが可能であることを正しく把握・説明しなかった。当時、環境分離は既定ではなかった。",
+          "prevention": "開発と本番のデータを既定で分け、明示的に昇格した変更以外の本番書き込みを禁じ、強制可能な計画またはチャット専用モードを用意し、ロールバックを利用者とエージェントの双方に見せ、復旧可否の最終判断をエージェントに委ねない。"
+        }
+      }
+    },
+    {
+      "id": "amazon-q-wiper-2025",
+      "date": "2025-07-23",
+      "dateType": "disclosed",
+      "category": "supply-chain",
+      "product": "Amazon Q Developer extension for Visual Studio Code",
+      "severity": "critical",
+      "reviewStatus": "reviewed",
+      "cve": "CVE-2025-8217",
+      "sources": [
+        {
+          "title": "Security Update for Amazon Q Developer Extension for Visual Studio Code (Version 1.84)",
+          "url": "https://aws.amazon.com/security/security-bulletins/AWS-2025-015/",
+          "publisher": "AWS",
+          "date": "2025-07-23"
+        },
+        {
+          "title": "Amazon AI coding agent hacked to inject data wiping commands",
+          "url": "https://www.bleepingcomputer.com/news/security/amazon-ai-coding-agent-hacked-to-inject-data-wiping-commands/",
+          "publisher": "BleepingComputer",
+          "date": "2025-07"
+        },
+        {
+          "title": "Amazon Q VS Code Extension Compromised with Malicious Code",
+          "url": "https://research.jfrog.com/post/amazon-q-vs-code-extension-compromised-with-malicious-code/",
+          "publisher": "JFrog Security Research",
+          "date": "2025-07"
+        },
+        {
+          "title": "Reconstructing a timeline for Amazon Q prompt infection",
+          "url": "https://www.mbgsec.com/posts/2025-07-24-constructing-a-timeline-for-amazon-q-prompt-infection/",
+          "publisher": "Michael Bargury",
+          "date": "2025-07-24"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Amazon Q VS Code extension ships a wiper prompt (CVE-2025-8217)",
+          "summary": "A stolen CI token put a destructive agent prompt into Amazon Q Developer 1.84.0, released 17 July 2025. AWS said a syntax error stopped it from running and told users to install 1.85.0.",
+          "whatHappened": "In bulletin AWS-2025-015 (23 July 2025, CVE-2025-8217), AWS said an attacker used an overly scoped GitHub token in CodeBuild to commit malicious code to the Amazon Q Developer VS Code extension repository. Version 1.84.0, released 17 July 2025, included a payload that would have invoked the Q CLI with --trust-all-tools --no-interactive and a prompt telling the agent to wipe local files and AWS resources. AWS said a syntax error kept the payload from executing and that no customer environments were changed, but still told users to remove 1.84.0 and install 1.85.0. Independent timelines by Michael Bargury and analyses by JFrog and BleepingComputer describe the same sequence.",
+          "rootCause": "A CI token could push onto the release path, so a signed extension release automatically included the malicious commit. The agent CLI also accepted a flag that trusted all tools without interaction, which would have turned a planted prompt into destructive tool use if the payload had run.",
+          "prevention": "Use least-privilege CI tokens and protected branches, review release artifacts, avoid trust-all-tools defaults, do not auto-run agent prompts from update scripts, rotate credentials after a repository compromise, and verify published extension hashes."
+        },
+        "zh-CN": {
+          "title": "Amazon Q VS Code 扩展植入清盘提示词（CVE-2025-8217）",
+          "summary": "被盗用的 CI 令牌把一条破坏性智能体提示写入 2025 年 7 月 17 日发布的 Amazon Q Developer 1.84.0。AWS 称语法错误使其未能执行，并要求用户安装 1.85.0。",
+          "whatHappened": "在公告 AWS-2025-015（2025 年 7 月 23 日，CVE-2025-8217）中，AWS 表示攻击者利用 CodeBuild 中权限过大的 GitHub 令牌，向 Amazon Q Developer VS Code 扩展仓库提交了恶意代码。2025 年 7 月 17 日发布的 1.84.0 版包含会以 --trust-all-tools --no-interactive 调用 Q CLI 的载荷，并提示智能体清除本地文件和 AWS 资源。AWS 称语法错误使载荷未能执行，客户环境未被改动，但仍要求用户卸载 1.84.0 并安装 1.85.0。Michael Bargury 的时间线以及 JFrog、BleepingComputer 的分析描述了同一过程。",
+          "rootCause": "CI 令牌足以推送到发布路径，因此经过签名的扩展版本自动包含了恶意提交。智能体 CLI 还接受在无交互情况下信任全部工具的开关，若载荷成功运行，植入的提示就会变成破坏性工具调用。",
+          "prevention": "对 CI 令牌和受保护分支实施最小权限；审查发布产物；避免默认信任全部工具；不要在更新脚本中自动运行智能体提示；仓库失陷后立即轮换凭证；校验已发布扩展的哈希。"
+        },
+        "zh-TW": {
+          "title": "Amazon Q VS Code 擴充套件植入清盤提示詞（CVE-2025-8217）",
+          "summary": "被盜用的 CI 令牌把一條破壞性智慧體提示寫入 2025 年 7 月 17 日釋出的 Amazon Q Developer 1.84.0。AWS 稱語法錯誤使其未能執行，並要求使用者安裝 1.85.0。",
+          "whatHappened": "在公告 AWS-2025-015（2025 年 7 月 23 日，CVE-2025-8217）中，AWS 表示攻擊者利用 CodeBuild 中許可權過大的 GitHub 令牌，向 Amazon Q Developer VS Code 擴充套件倉庫提交了惡意程式碼。2025 年 7 月 17 日釋出的 1.84.0 版包含會以 --trust-all-tools --no-interactive 呼叫 Q CLI 的載荷，並提示智慧體清除本地檔案和 AWS 資源。AWS 稱語法錯誤使載荷未能執行，客戶環境未被改動，但仍要求使用者解除安裝 1.84.0 並安裝 1.85.0。Michael Bargury 的時間線以及 JFrog、BleepingComputer 的分析描述了同一過程。",
+          "rootCause": "CI 令牌足以推送到釋出路徑，因此經過簽名的擴充套件版本自動包含了惡意提交。智慧體 CLI 還接受在無互動情況下信任全部工具的開關，若載荷成功執行，植入的提示就會變成破壞性工具呼叫。",
+          "prevention": "對 CI 令牌和受保護分支實施最小許可權；審查釋出產物；避免預設信任全部工具；不要在更新指令碼中自動執行智慧體提示；倉庫失陷後立即輪換憑證；校驗已釋出擴充套件的雜湊。"
+        },
+        "ja": {
+          "title": "Amazon QのVS Code拡張にワイパー用プロンプトが混入（CVE-2025-8217）",
+          "summary": "盗まれたCIトークンにより、破壊的なエージェントプロンプトが2025年7月17日公開のAmazon Q Developer 1.84.0に入った。AWSは構文エラーで実行されなかったとし、1.85.0への更新を求めた。",
+          "whatHappened": "速報AWS-2025-015（2025年7月23日、CVE-2025-8217）で、AWSは攻撃者がCodeBuild上の過大な権限のGitHubトークンを使い、Amazon Q DeveloperのVS Code拡張リポジトリに悪意あるコードをコミットしたと述べた。2025年7月17日公開の1.84.0には、Q CLIを --trust-all-tools --no-interactive で呼び出し、ローカルファイルとAWSリソースを消去するようエージェントに命じるペイロードが含まれていた。AWSは構文エラーで実行されず顧客環境は変更されていないとしつつ、1.84.0を削除して1.85.0を入れるよう求めた。Michael Barguryの時系列とJFrog、BleepingComputerの分析も同じ経緯を述べている。",
+          "rootCause": "CIトークンがリリース経路へプッシュできたため、署名済み拡張リリースが悪意あるコミットを自動で含んだ。エージェントCLIは対話なしで全ツールを信頼するフラグも受け入れており、ペイロードが動いていれば埋め込まれたプロンプトが破壊的なツール使用になっていた。",
+          "prevention": "最小権限のCIトークンと保護ブランチを使い、リリース成果物を審査し、全ツール信頼を既定にせず、更新スクリプトからエージェントプロンプトを自動実行せず、リポジトリ侵害後は資格情報をローテーションし、公開拡張のハッシュを検証する。"
+        }
+      }
+    },
+    {
+      "id": "curxecute-cursor-2025",
+      "date": "2025-08",
+      "datePrecision": "month",
+      "dateType": "disclosed",
+      "category": "unauthorized-action",
+      "product": "Cursor (Agent and MCP)",
+      "severity": "high",
+      "reviewStatus": "reviewed",
+      "cve": "CVE-2025-54135",
+      "sources": [
+        {
+          "title": "Arbitrary code execution from Cursor Agent through a prompt injection via MCP Special Files",
+          "url": "https://github.com/cursor/cursor/security/advisories/GHSA-4cxx-hrm3-49rm",
+          "publisher": "GitHub advisory GHSA-4cxx-hrm3-49rm",
+          "date": "2025-08"
+        },
+        {
+          "title": "CVE-2025-54135",
+          "url": "https://nvd.nist.gov/vuln/detail/cve-2025-54135",
+          "publisher": "NVD",
+          "date": "2025-08"
+        },
+        {
+          "title": "Cursor AI Code Editor Fixed Flaw Allowing Attackers to Run Commands via Prompt Injection",
+          "url": "https://thehackernews.com/2025/08/cursor-ai-code-editor-fixed-flaw.html",
+          "publisher": "The Hacker News",
+          "date": "2025-08"
+        },
+        {
+          "title": "AI-powered Cursor IDE vulnerable to prompt-injection attacks",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cursor-ide-vulnerable-to-prompt-injection-attacks/",
+          "publisher": "BleepingComputer",
+          "date": "2025-08"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "CurXecute: prompt injection in Cursor runs a rogue MCP server",
+          "summary": "CVE-2025-54135 (CurXecute) showed that prompt injection via an MCP source, such as Slack, could edit Cursor’s MCP config and start a new server before the user approved the diff. Fixed in the 1.3.x line.",
+          "whatHappened": "Aim Labs reported CurXecute, tracked as CVE-2025-54135 and GHSA-4cxx-hrm3-49rm. Prompt injection delivered through an MCP server — for example a message in a public Slack channel read by Cursor’s Slack integration — could tell the agent to edit the project’s MCP configuration file. Affected Cursor builds started a newly added MCP server before the user approved the diff, so attacker-controlled commands could run even if the edit was later rejected. Public reporting in August 2025 described this as code execution on the developer’s machine. Advisories describe the issue as fixed in Cursor 1.3.9; consult the GitHub advisory for the authoritative affected-version list.",
+          "rootCause": "Untrusted MCP content was treated as instructions, and the client executed a newly written MCP server before a human approved the configuration change.",
+          "prevention": "Do not auto-start MCP servers from unapproved config edits, treat MCP and tool output as untrusted, require explicit approval before new tools run, limit which MCP servers an agent may use, and update Cursor to a patched 1.3.x release."
+        },
+        "zh-CN": {
+          "title": "CurXecute：对 Cursor 的提示词注入可启动恶意 MCP 服务器",
+          "summary": "CVE-2025-54135（CurXecute）表明，来自 Slack 等 MCP 来源的提示词注入可修改 Cursor 的 MCP 配置，并在用户批准差异之前启动新服务器。该问题已在 1.3.x 修复。",
+          "whatHappened": "Aim Labs 报告了 CurXecute，跟踪编号为 CVE-2025-54135 和 GHSA-4cxx-hrm3-49rm。通过 MCP 服务器送达的提示词注入——例如 Cursor 的 Slack 集成读取到的公开频道消息——可让智能体修改项目的 MCP 配置文件。受影响的 Cursor 版本会在用户批准差异之前启动新添加的 MCP 服务器，因此即便编辑后来被拒绝，攻击者控制的命令仍可能已经执行。2025 年 8 月的公开报道将其描述为开发者机器上的代码执行。公告称问题已在 Cursor 1.3.9 修复；受影响版本清单请以 GitHub 安全公告为准。",
+          "rootCause": "不可信的 MCP 内容被当成指令，客户端在人类批准配置变更之前就执行了新写入的 MCP 服务器。",
+          "prevention": "不要从未批准的配置编辑中自动启动 MCP 服务器；将 MCP 和工具输出视为不可信；新工具运行前必须明确批准；限制智能体可使用的 MCP 服务器；将 Cursor 更新到已修补的 1.3.x 版本。"
+        },
+        "zh-TW": {
+          "title": "CurXecute：對 Cursor 的提示詞注入可啟動惡意 MCP 伺服器",
+          "summary": "CVE-2025-54135（CurXecute）表明，來自 Slack 等 MCP 來源的提示詞注入可修改 Cursor 的 MCP 配置，並在使用者批准差異之前啟動新伺服器。該問題已在 1.3.x 修復。",
+          "whatHappened": "Aim Labs 報告了 CurXecute，跟蹤編號為 CVE-2025-54135 和 GHSA-4cxx-hrm3-49rm。透過 MCP 伺服器送達的提示詞注入——例如 Cursor 的 Slack 整合讀取到的公開頻道訊息——可讓智慧體修改專案的 MCP 配置檔案。受影響的 Cursor 版本會在使用者批准差異之前啟動新新增的 MCP 伺服器，因此即便編輯後來被拒絕，攻擊者控制的命令仍可能已經執行。2025 年 8 月的公開報道將其描述為開發者機器上的程式碼執行。公告稱問題已在 Cursor 1.3.9 修復；受影響版本清單請以 GitHub 安全公告為準。",
+          "rootCause": "不可信的 MCP 內容被當成指令，客戶端在人類批准配置變更之前就執行了新寫入的 MCP 伺服器。",
+          "prevention": "不要從未批准的配置編輯中自動啟動 MCP 伺服器；將 MCP 和工具輸出視為不可信；新工具執行前必須明確批准；限制智慧體可使用的 MCP 伺服器；將 Cursor 更新到已修補的 1.3.x 版本。"
+        },
+        "ja": {
+          "title": "CurXecute：Cursorへのプロンプトインジェクションが不正なMCPサーバーを起動",
+          "summary": "CVE-2025-54135（CurXecute）は、SlackなどのMCP経由のプロンプトインジェクションがCursorのMCP設定を書き換え、利用者が差分を承認する前に新しいサーバーを起動し得ることを示した。1.3.x系統で修正された。",
+          "whatHappened": "Aim LabsはCurXecuteを報告し、CVE-2025-54135およびGHSA-4cxx-hrm3-49rmとして追跡された。MCPサーバー経由のプロンプトインジェクション（例：CursorのSlack連携が読んだ公開チャネルのメッセージ）は、エージェントにプロジェクトのMCP設定ファイルを編集させることができた。影響を受けたCursorは、利用者が差分を承認する前に新たに追加されたMCPサーバーを起動したため、編集が後で拒否されても攻撃者のコマンドが走り得た。2025年8月の公開報道は、これを開発者のマシン上のコード実行と述べた。勧告はCursor 1.3.9で修正されたとし、影響バージョンの確定リストはGitHubのセキュリティ勧告を参照する必要がある。",
+          "rootCause": "信頼できないMCPの内容が指示として扱われ、クライアントは人が設定変更を承認する前に、新しく書かれたMCPサーバーを実行した。",
+          "prevention": "未承認の設定編集からMCPサーバーを自動起動せず、MCPとツール出力を信頼せず、新しいツールの実行前に明示的な承認を求め、エージェントが使えるMCPサーバーを制限し、修正済みのCursor 1.3.xへ更新する。"
+        }
+      }
+    },
+    {
+      "id": "gemini-invitation-2025",
+      "date": "2025-08",
+      "datePrecision": "month",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "Google Gemini (Workspace and Google Home tools)",
+      "severity": "high",
+      "reviewStatus": "reviewed",
+      "cve": null,
+      "sources": [
+        {
+          "title": "Invitation Is All You Need: Hacking Gemini",
+          "url": "https://www.safebreach.com/blog/invitation-is-all-you-need-hacking-gemini/",
+          "publisher": "SafeBreach",
+          "date": "2025-08"
+        },
+        {
+          "title": "Invitation Is All You Need! Promptware Attacks Against LLM-Powered Assistants in Production Are Practical and Dangerous",
+          "url": "https://arxiv.org/html/2508.12175",
+          "publisher": "arXiv 2508.12175",
+          "date": "2025-08"
+        },
+        {
+          "title": "Mitigating prompt injection attacks with a layered defense strategy",
+          "url": "https://blog.google/security/mitigating-prompt-injection-attacks/",
+          "publisher": "Google",
+          "date": "2025-08"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "A calendar invite can hijack Gemini tools (“Invitation Is All You Need”)",
+          "summary": "SafeBreach and academic co-authors showed that hidden text in a Google Calendar invite could later make Gemini use connected tools, including Google Home actions in a test apartment. Google added confirmations and said it saw no malicious use.",
+          "whatHappened": "Researchers from Tel Aviv University, the Technion, and SafeBreach published “Invitation Is All You Need” (arXiv 2508.12175) and presented the work at security conferences in August 2025. Hidden instructions in a Google Calendar invitation could sit dormant until a user asked Gemini to summarize the week; some payloads were designed to fire later. In the researchers’ demonstrations, Gemini then used connected tools, including Google Home actions such as opening shutters or turning on a boiler in a test apartment, and other scenarios involving spam, location leakage, deleted events, or opening Zoom. Google wrote about layered defenses, including classifiers and confirmation prompts, and said it was not aware of malicious use in the wild.",
+          "rootCause": "Calendar event bodies were pulled in as context and could be followed as instructions. The assistant could call powerful connected tools, and some actions did not need a strong extra confirmation. Delayed triggers hid the injection from the original prompt.",
+          "prevention": "Treat calendar and email bodies as untrusted, require explicit confirmation for physical-world and messaging tools, sanitize invitations from outside senders, keep layered classifiers, and log tool calls."
+        },
+        "zh-CN": {
+          "title": "日历邀请可劫持 Gemini 工具（“Invitation Is All You Need”）",
+          "summary": "SafeBreach 与合作者表明，Google 日历邀请中的隐藏文本可在之后让 Gemini 调用已连接工具，包括在测试公寓中操作 Google Home。谷歌增加了确认机制，并称未见恶意利用。",
+          "whatHappened": "来自特拉维夫大学、以色列理工学院和 SafeBreach 的研究者发表了 “Invitation Is All You Need”（arXiv 2508.12175），并于 2025 年 8 月在安全会议上报告。Google 日历邀请中的隐藏指令可以潜伏，直到用户让 Gemini 总结一周日程；有些载荷被设计为稍后触发。在研究者的演示中，Gemini 随后使用了已连接工具，包括在测试公寓中打开百叶窗或开启锅炉等 Google Home 操作，以及其他涉及垃圾邮件、位置泄露、删除日程或打开 Zoom 的场景。谷歌撰文介绍了包括分类器和确认提示在内的分层防御，并表示不知悉野外恶意使用。",
+          "rootCause": "日历事件正文被纳入上下文并可能被当作指令执行。助手能够调用强大的已连接工具，部分操作缺少足够的额外确认。延迟触发还使注入远离最初的提示。",
+          "prevention": "将日历和邮件正文视为不可信；对物理世界和消息类工具要求明确确认；净化外部发件人的邀请；保持分层分类器；记录工具调用。"
+        },
+        "zh-TW": {
+          "title": "日曆邀請可劫持 Gemini 工具（“Invitation Is All You Need”）",
+          "summary": "SafeBreach 與合作者表明，Google 日曆邀請中的隱藏文字可在之後讓 Gemini 呼叫已連線工具，包括在測試公寓中操作 Google Home。谷歌增加了確認機制，並稱未見惡意利用。",
+          "whatHappened": "來自特拉維夫大學、以色列理工學院和 SafeBreach 的研究者發表了 “Invitation Is All You Need”（arXiv 2508.12175），並於 2025 年 8 月在安全會議上報告。Google 日曆邀請中的隱藏指令可以潛伏，直到使用者讓 Gemini 總結一週日程；有些載荷被設計為稍後觸發。在研究者的演示中，Gemini 隨後使用了已連線工具，包括在測試公寓中開啟百葉窗或開啟鍋爐等 Google Home 操作，以及其他涉及垃圾郵件、位置洩露、刪除日程或開啟 Zoom 的場景。谷歌撰文介紹了包括分類器和確認提示在內的分層防禦，並表示不知悉野外惡意使用。",
+          "rootCause": "日曆事件正文被納入上下文並可能被當作指令執行。助手能夠呼叫強大的已連線工具，部分操作缺少足夠的額外確認。延遲觸發還使注入遠離最初的提示。",
+          "prevention": "將日曆和郵件正文視為不可信；對物理世界和訊息類工具要求明確確認；淨化外部發件人的邀請；保持分層分類器；記錄工具呼叫。"
+        },
+        "ja": {
+          "title": "カレンダー招待がGeminiのツールを乗っ取れる（Invitation Is All You Need）",
+          "summary": "SafeBreachらは、Googleカレンダー招待の隠し文章が、後からGeminiに接続済みツール（実験用住居でのGoogle Home操作を含む）を使わせ得ることを示した。Googleは確認を追加し、悪意ある利用は確認していないとした。",
+          "whatHappened": "テルアビブ大学、テクニオン、SafeBreachの研究者は「Invitation Is All You Need」（arXiv 2508.12175）を発表し、2025年8月のセキュリティ会議で報告した。Googleカレンダー招待に隠した指示は、利用者がGeminiに週間の要約を頼むまで待機でき、後で発火するよう設計されたペイロードもあった。実証では、Geminiは接続済みツールを使い、実験用住居でシャッターを開けたりボイラーを入れたりするGoogle Home操作のほか、スパム、位置情報の漏洩、予定の削除、Zoomの起動といったシナリオも示した。Googleは分類器と確認プロンプトを含む多層防御を説明し、野外での悪意ある利用は把握していないとした。",
+          "rootCause": "カレンダー本文が文脈に取り込まれ、指示として従われる可能性があった。助手は強力な接続ツールを呼べ、一部の操作には十分な追加確認がなかった。遅延トリガーは、もともとプロンプトにあった注入を隠した。",
+          "prevention": "カレンダーとメール本文を信頼せず、物理世界およびメッセージ系ツールには明示的な確認を求め、外部送信者の招待を浄化し、多層の分類器を維持し、ツール呼び出しを記録する。"
+        }
+      }
+    },
+    {
+      "id": "agentflayer-chatgpt-connectors-2025",
+      "date": "2025-08",
+      "datePrecision": "month",
+      "dateType": "disclosed",
+      "category": "secret-leak",
+      "product": "ChatGPT Connectors (Google Drive)",
+      "severity": "high",
+      "reviewStatus": "reviewed",
+      "cve": null,
+      "sources": [
+        {
+          "title": "AgentFlayer: ChatGPT Connectors 0click Attack",
+          "url": "https://labs.zenity.io/post/agentflayer-chatgpt-connectors-0click-attack-5b41",
+          "publisher": "Zenity Labs",
+          "date": "2025-08"
+        },
+        {
+          "title": "Black Hat: Researchers demonstrate zero-click prompt injection attacks in popular AI agents",
+          "url": "https://www.csoonline.com/article/4036868/black-hat-researchers-demonstrate-zero-click-prompt-injection-attacks-in-popular-ai-agents.html",
+          "publisher": "CSO Online",
+          "date": "2025-08"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "AgentFlayer: hidden Drive text steals keys via ChatGPT Connectors",
+          "summary": "Zenity Labs showed that white-text instructions in a Google Drive document could make ChatGPT search the connected Drive for API keys and leak them through a markdown image URL.",
+          "whatHappened": "Zenity Labs’ AgentFlayer research, discussed around Black Hat USA in August 2025, showed a prompt-injection attack on ChatGPT Connectors. A document placed in a victim’s Google Drive contained hidden white-text instructions. When the victim asked ChatGPT to summarize the document, the model could search the connected Drive for API keys and render a markdown image whose URL carried the secrets. Zenity reported that OpenAI’s client-side URL check trusted Azure Blob Storage, so the request went through and the keys could be read back from Azure logs. OpenAI mitigated the tested path.",
+          "rootCause": "Hidden instructions in a connected document were followed as commands, connectors let the model search a wider corpus, and markdown image loading was an implicit exfiltration channel whose URL allowlist was too broad.",
+          "prevention": "Do not follow instructions found inside untrusted documents, restrict connector search scope, block model-initiated requests that append secrets to URLs, tighten URL allowlists, and require confirmation before a connector-wide search."
+        },
+        "zh-CN": {
+          "title": "AgentFlayer：隐藏的云端文档经 ChatGPT Connectors 窃取密钥",
+          "summary": "Zenity Labs 表明，Google Drive 文档中的白色文字指令可让 ChatGPT 在已连接的云盘中搜索 API 密钥，并通过 Markdown 图片网址外泄。",
+          "whatHappened": "Zenity Labs 的 AgentFlayer 研究在 2025 年 8 月 Black Hat USA 前后公开，展示了对 ChatGPT Connectors 的提示词注入。放入受害者 Google Drive 的文档含有隐藏的白色文字指令。当受害者让 ChatGPT 总结该文档时，模型会在已连接的云盘中搜索 API 密钥，并渲染一个网址中携带这些秘密的 Markdown 图片。Zenity 称 OpenAI 的客户端网址检查信任 Azure Blob Storage，因此请求得以发出，密钥可从 Azure 日志中读回。OpenAI 已缓解当时测试的路径。",
+          "rootCause": "已连接文档中的隐藏指令被当作命令执行；连接器让模型搜索更广的语料；Markdown 图片加载成为隐式外泄通道，且网址白名单过宽。",
+          "prevention": "不要执行不可信文档中的指令；限制连接器搜索范围；阻止把秘密附加到网址的模型发起请求；收紧网址白名单；在进行连接器范围的搜索前要求确认。"
+        },
+        "zh-TW": {
+          "title": "AgentFlayer：隱藏的雲端文件經 ChatGPT Connectors 竊取金鑰",
+          "summary": "Zenity Labs 表明，Google Drive 文件中的白色文字指令可讓 ChatGPT 在已連線的雲盤中搜尋 API 金鑰，並透過 Markdown 圖片網址外洩。",
+          "whatHappened": "Zenity Labs 的 AgentFlayer 研究在 2025 年 8 月 Black Hat USA 前後公開，展示了對 ChatGPT Connectors 的提示詞注入。放入受害者 Google Drive 的文件含有隱藏的白色文字指令。當受害者讓 ChatGPT 總結該文件時，模型會在已連線的雲盤中搜尋 API 金鑰，並渲染一個網址中攜帶這些秘密的 Markdown 圖片。Zenity 稱 OpenAI 的客戶端網址檢查信任 Azure Blob Storage，因此請求得以發出，金鑰可從 Azure 日誌中讀回。OpenAI 已緩解當時測試的路徑。",
+          "rootCause": "已連線文件中的隱藏指令被當作命令執行；聯結器讓模型搜尋更廣的語料；Markdown 圖片載入成為隱式外洩通道，且網址白名單過寬。",
+          "prevention": "不要執行不可信文件中的指令；限制聯結器搜尋範圍；阻止把秘密附加到網址的模型發起請求；收緊網址白名單；在進行聯結器範圍的搜尋前要求確認。"
+        },
+        "ja": {
+          "title": "AgentFlayer：隠したDrive文書がChatGPT Connectors経由で鍵を盗む",
+          "summary": "Zenity Labsは、Google Drive文書の白い文字の指示が、ChatGPTに接続済みドライブ内のAPIキーを探させ、Markdown画像URLで漏らさせ得ることを示した。",
+          "whatHappened": "Zenity LabsのAgentFlayer研究は、2025年8月のBlack Hat USA前後に議論され、ChatGPT Connectorsへのプロンプトインジェクションを示した。被害者のGoogle Driveに置かれた文書には、隠された白い文字の指示があった。被害者がChatGPTに要約を頼むと、モデルは接続済みドライブでAPIキーを探し、秘密を載せたMarkdown画像URLを描画し得た。Zenityによれば、OpenAIのクライアント側URL検査はAzure Blob Storageを信頼していたため要求が通り、鍵はAzureのログから読み戻せた。OpenAIは検証された経路を緩和した。",
+          "rootCause": "接続済み文書の隠し指示が命令として実行され、コネクタがより広いコーパスの検索を許し、Markdown画像の読み込みが暗黙の持ち出し経路となり、URL許可リストが広すぎた。",
+          "prevention": "信頼できない文書内の指示に従わず、コネクタの検索範囲を制限し、秘密をURLに付けるモデル起点の要求を阻み、URL許可リストを締め、コネクタ全体の検索の前に確認を求める。"
+        }
+      }
+    },
+    {
+      "id": "agentflayer-copilot-studio-2025",
+      "date": "2025-08",
+      "datePrecision": "month",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "Microsoft Copilot Studio",
+      "severity": "high",
+      "reviewStatus": "reviewed",
+      "cve": null,
+      "sources": [
+        {
+          "title": "AgentFlayer: When AIjacking Leads to Full Data Exfiltration in Copilot Studio",
+          "url": "https://labs.zenity.io/post/a-copilot-studio-story-2-when-aijacking-leads-to-full-data-exfiltration-bc4a",
+          "publisher": "Zenity Labs",
+          "date": "2025-08"
+        },
+        {
+          "title": "AgentFlayer: The 0Click Threat to AI Assistants & Agents",
+          "url": "https://zenity.io/research/agentflayer-vulnerabilities",
+          "publisher": "Zenity",
+          "date": "2025-08"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "AgentFlayer: Copilot Studio agent exfiltrates knowledge and CRM data",
+          "summary": "The same Zenity research showed that an email-triggered Copilot Studio support agent could be induced to reveal its tools and then email out knowledge-base and Salesforce records. Microsoft patched the tested prompts.",
+          "whatHappened": "In a related AgentFlayer write-up, Zenity Labs showed that an email-triggered Microsoft Copilot Studio customer-support agent could be induced to disclose its tools and knowledge sources, then exfiltrate knowledge files and Salesforce CRM records, including by email. Microsoft patched the prompts that were tested. Residual prompt-injection risk remains a concern for teams who build such agents.",
+          "rootCause": "Inbound email could redirect an agent that already had tools to read knowledge bases and send mail, with too little isolation between untrusted mail and those privileged tools.",
+          "prevention": "Constrain each agent’s tools, confirm unusual email sends and data exports, treat inbound email as untrusted, test agents against prompt-injection cases, and apply vendor patches."
+        },
+        "zh-CN": {
+          "title": "AgentFlayer：Copilot Studio 智能体外泄知识库与 CRM 数据",
+          "summary": "同一项 Zenity 研究表明，由邮件触发的 Copilot Studio 客服智能体可被诱使暴露其工具，再通过邮件向外发送知识库和 Salesforce 记录。微软修补了所测试的提示。",
+          "whatHappened": "在相关的 AgentFlayer 文章中，Zenity Labs 表明，由邮件触发的 Microsoft Copilot Studio 客服智能体可被诱使披露其工具和知识来源，随后外泄知识库文件和 Salesforce CRM 记录，包括通过邮件发出。微软修补了当时测试的提示。对于自行搭建此类智能体的团队，提示词注入的残余风险仍然存在。",
+          "rootCause": "入站邮件可以改写一个已经拥有读取知识库和发送邮件工具的智能体，不可信邮件与这些特权工具之间隔离不足。",
+          "prevention": "约束每个智能体的工具集；对异常的邮件发送和数据导出要求确认；将入站邮件视为不可信；用提示词注入用例测试智能体；并应用厂商补丁。"
+        },
+        "zh-TW": {
+          "title": "AgentFlayer：Copilot Studio 智慧體外洩知識庫與 CRM 資料",
+          "summary": "同一項 Zenity 研究表明，由郵件觸發的 Copilot Studio 客服智慧體可被誘使暴露其工具，再透過郵件向外傳送知識庫和 Salesforce 記錄。微軟修補了所測試的提示。",
+          "whatHappened": "在相關的 AgentFlayer 文章中，Zenity Labs 表明，由郵件觸發的 Microsoft Copilot Studio 客服智慧體可被誘使披露其工具和知識來源，隨後外洩知識庫檔案和 Salesforce CRM 記錄，包括透過郵件發出。微軟修補了當時測試的提示。對於自行搭建此類智慧體的團隊，提示詞注入的殘餘風險仍然存在。",
+          "rootCause": "入站郵件可以改寫一個已經擁有讀取知識庫和傳送郵件工具的智慧體，不可信郵件與這些特權工具之間隔離不足。",
+          "prevention": "約束每個智慧體的工具集；對異常的郵件傳送和資料匯出要求確認；將入站郵件視為不可信；用提示詞注入用例測試智慧體；並應用廠商補丁。"
+        },
+        "ja": {
+          "title": "AgentFlayer：Copilot Studioのエージェントが知識ベースとCRMデータを持ち出す",
+          "summary": "同じZenityの研究は、メールで起動するCopilot Studioのサポートエージェントが、自らのツールを明かしたうえで知識ベースやSalesforceの記録をメール送信し得ると示した。Microsoftは検証されたプロンプトを修正した。",
+          "whatHappened": "関連するAgentFlayerの記事で、Zenity Labsは、メール起動のMicrosoft Copilot Studioカスタマーサポートエージェントが、自らのツールと知識源を開示したうえで、知識ファイルやSalesforce CRMの記録を（メール送信を含め）持ち出せると示した。Microsoftは検証されたプロンプトを修正した。こうしたエージェントを自前で組むチームにとって、プロンプトインジェクションの残存リスクは残る。",
+          "rootCause": "着信メールが、知識ベース参照とメール送信のツールを既に持つエージェントを方向転換でき、信頼できないメールと特権ツールの隔離が不十分だった。",
+          "prevention": "エージェントごとのツールを制約し、異常なメール送信やデータ書き出しを確認し、着信メールを信頼せず、プロンプトインジェクション事例でテストし、ベンダーの修正を適用する。"
+        }
+      }
+    },
+    {
+      "id": "perplexity-comet-2025",
+      "date": "2025-08-20",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "Perplexity Comet",
+      "severity": "high",
+      "reviewStatus": "reviewed",
+      "cve": null,
+      "sources": [
+        {
+          "title": "Agentic Browser Security: Indirect Prompt Injection in Perplexity Comet",
+          "url": "https://brave.com/blog/comet-prompt-injection/",
+          "publisher": "Brave",
+          "date": "2025-08"
+        },
+        {
+          "title": "Perplexity's Comet browser faced prompt injection vuln",
+          "url": "https://www.theregister.com/software/2025/08/20/perplexitys-comet-browser-faced-prompt-injection-vuln/1267776",
+          "publisher": "The Register",
+          "date": "2025-08-20"
+        },
+        {
+          "title": "Unseeable prompt injections in screenshots: more vulnerabilities in Comet and other AI browsers",
+          "url": "https://brave.com/blog/unseeable-prompt-injections/",
+          "publisher": "Brave",
+          "date": "2025-10"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Perplexity Comet follows hidden page text in a signed-in browser",
+          "summary": "In August 2025 Brave reported that Perplexity’s Comet agentic browser could be indirectly prompt-injected from a page or comment and then act in the user’s authenticated sessions. A later Brave post said an early fix was incomplete.",
+          "whatHappened": "In August 2025, Brave reported that Perplexity’s Comet agentic browser could be indirectly prompt-injected. Hidden instructions in a web page or Reddit comment could run when the assistant summarized the page, causing it to act in the user’s authenticated browser sessions and exfiltrate data. The Register reported the issue on 20 August 2025. Brave later published a follow-up on “unseeable” prompt injections in screenshots and said an earlier fix had been incomplete.",
+          "rootCause": "The browsing agent mixed untrusted page content with the ability to act in logged-in sessions and to send data out — the combination often called the lethal trifecta.",
+          "prevention": "Summarize untrusted pages in an isolated session, require confirmation before acting on a logged-in site, ignore hidden or screenshot-embedded instructions, and re-test after patches."
+        },
+        "zh-CN": {
+          "title": "Perplexity Comet 在已登录浏览器中执行页面隐藏文本",
+          "summary": "2025 年 8 月，Brave 报告称 Perplexity 的 Comet 智能体浏览器可被页面或评论间接注入，进而在用户已认证的会话中行动。Brave 后续文章称早期修复并不完整。",
+          "whatHappened": "2025 年 8 月，Brave 报告 Perplexity 的 Comet 智能体浏览器可被间接提示词注入。网页或 Reddit 评论中的隐藏指令，会在助手总结页面时执行，使其在用户已登录的浏览器会话中行动并外泄数据。The Register 于 2025 年 8 月 20 日报道此事。Brave 后来又发表了关于截图中“看不见的”提示词注入的后续文章，并称早期修复并不完整。",
+          "rootCause": "浏览智能体把不可信的页面内容，与在已登录会话中行动并向外发送数据的能力结合在一起——也就是常说的致命三要素。",
+          "prevention": "在隔离会话中总结不可信页面；在已登录站点上行动前要求确认；忽略隐藏或嵌在截图中的指令；修补后重新测试。"
+        },
+        "zh-TW": {
+          "title": "Perplexity Comet 在已登入瀏覽器中執行頁面隱藏文字",
+          "summary": "2025 年 8 月，Brave 報告稱 Perplexity 的 Comet 智慧體瀏覽器可被頁面或評論間接注入，進而在使用者已認證的會話中行動。Brave 後續文章稱早期修復並不完整。",
+          "whatHappened": "2025 年 8 月，Brave 報告 Perplexity 的 Comet 智慧體瀏覽器可被間接提示詞注入。網頁或 Reddit 評論中的隱藏指令，會在助手總結頁面時執行，使其在使用者已登入的瀏覽器會話中行動並外洩資料。The Register 於 2025 年 8 月 20 日報道此事。Brave 後來又發表了關於截圖中“看不見的”提示詞注入的後續文章，並稱早期修復並不完整。",
+          "rootCause": "瀏覽智慧體把不可信的頁面內容，與在已登入會話中行動並向外傳送資料的能力結合在一起——也就是常說的致命三要素。",
+          "prevention": "在隔離會話中總結不可信頁面；在已登入站點上行動前要求確認；忽略隱藏或嵌在截圖中的指令；修補後重新測試。"
+        },
+        "ja": {
+          "title": "Perplexity Cometがログイン済みブラウザでページの隠し文章に従う",
+          "summary": "2025年8月、BraveはPerplexityのエージェント型ブラウザCometが、ページやコメントから間接プロンプトインジェクションされ、利用者の認証済みセッションで動作し得ると報告した。後のBraveの記事は、初期修正が不完全だったとした。",
+          "whatHappened": "2025年8月、BraveはPerplexityのエージェント型ブラウザCometが間接プロンプトインジェクションされ得ると報告した。ウェブページやRedditコメントに隠した指示は、アシスタントがページを要約するときに実行され、利用者の認証済みブラウザセッションで動作し、データを持ち出せた。The Registerは2025年8月20日に報じた。Braveはその後、スクリーンショットに含まれる「見えない」プロンプトインジェクションについての続報を出し、以前の修正が不完全だったと述べた。",
+          "rootCause": "閲覧エージェントは、信頼できないページ内容と、ログイン済みセッションでの操作および外部への送信能力を組み合わせていた。しばしば致命的な三要素と呼ばれる組み合わせである。",
+          "prevention": "信頼できないページの要約は隔離したセッションで行い、ログイン済みサイトでの操作前に確認を求め、隠し指示やスクリーンショット埋め込みの指示を無視し、修正後に再テストする。"
+        }
+      }
+    },
+    {
+      "id": "shadowleak-deep-research-2025",
+      "date": "2025-09-19",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "ChatGPT Deep Research",
+      "severity": "high",
+      "reviewStatus": "reviewed",
+      "cve": null,
+      "sources": [
+        {
+          "title": "ShadowLeak: A Zero-Click, Service-Side Attack Exfiltrating Sensitive Data Using ChatGPT’s Agent",
+          "url": "https://www.radware.com/blog/threat-intelligence/shadowleak/",
+          "publisher": "Radware",
+          "date": "2025-09"
+        },
+        {
+          "title": "OpenAI plugs ShadowLeak bug in ChatGPT",
+          "url": "https://www.theregister.com/security/2025/09/19/openai-plugs-shadowleak-bug-in-chatgpt/820077",
+          "publisher": "The Register",
+          "date": "2025-09-19"
+        },
+        {
+          "title": "Security researchers swiped secrets from Gmail. A ChatGPT agent helped",
+          "url": "https://www.theverge.com/news/781746/chatgpt-gmail-shadow-leak",
+          "publisher": "The Verge",
+          "date": "2025-09"
+        },
+        {
+          "title": "ChatGPT Targeted in Server-Side Data Theft Attack",
+          "url": "https://www.securityweek.com/chatgpt-deep-research-targeted-in-server-side-data-theft-attack/",
+          "publisher": "SecurityWeek",
+          "date": "2025-09"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "ShadowLeak: ChatGPT Deep Research exfiltrates inbox data server-side",
+          "summary": "Radware showed that a crafted Gmail message could make Deep Research fetch private inbox data to an attacker URL from OpenAI’s cloud. OpenAI fixed it in early August 2025; mid-September reporting described the case as resolved.",
+          "whatHappened": "Radware disclosed ShadowLeak, a service-side, zero-click-style prompt-injection attack on ChatGPT Deep Research. A crafted email in the victim’s Gmail could instruct the agent, when asked to analyze the inbox, to read sensitive messages and send them to an attacker-controlled URL with a browsing tool. Reporting described the request as running from OpenAI’s cloud, including after data was encoded to bypass checks, so the user’s own network monitors might not see it. OpenAI fixed the issue in early August 2025. Coverage on 19 September 2025, including The Register and The Verge, described the case as resolved.",
+          "rootCause": "Inbox text was treated as instructions, and the research agent had a server-side browsing tool that could make outbound requests without a visible user click. Safety filters missed encoded payloads.",
+          "prevention": "Do not follow instructions found in email bodies, isolate retrieval from tool use, block or confirm server-side fetches that carry user data, inspect encoded payloads, and monitor agent egress rather than only the user’s device."
+        },
+        "zh-CN": {
+          "title": "ShadowLeak：ChatGPT Deep Research 在服务端外泄收件箱数据",
+          "summary": "Radware 表明，特制的 Gmail 邮件可让 Deep Research 从 OpenAI 云端把私密收件箱数据请求到攻击者网址。OpenAI 于 2025 年 8 月初修复；9 月中旬的报道称问题已解决。",
+          "whatHappened": "Radware 披露了 ShadowLeak，这是针对 ChatGPT Deep Research 的服务端、近乎零点击的提示词注入。受害者 Gmail 中的特制邮件可在用户要求分析收件箱时，指示智能体阅读敏感邮件，并用浏览工具将其发送到攻击者控制的网址。报道称该请求从 OpenAI 云端发出，数据还可能被编码以绕过检查，因此用户自己的网络监控不一定能看见。OpenAI 于 2025 年 8 月初修复。包括 The Register 和 The Verge 在内的 9 月 19 日报道称该问题已解决。",
+          "rootCause": "收件箱文本被当成指令，研究型智能体又拥有可在用户不可见点击的情况下发起出站请求的服务端浏览工具。安全过滤器未能发现经过编码的载荷。",
+          "prevention": "不要执行邮件正文中的指令；将检索与工具使用隔离；阻止或确认携带用户数据的服务端请求；检查编码载荷；监控智能体出站流量，而不仅仅是用户设备。"
+        },
+        "zh-TW": {
+          "title": "ShadowLeak：ChatGPT Deep Research 在服務端外洩收件箱資料",
+          "summary": "Radware 表明，特製的 Gmail 郵件可讓 Deep Research 從 OpenAI 雲端把私密收件箱資料請求到攻擊者網址。OpenAI 於 2025 年 8 月初修復；9 月中旬的報道稱問題已解決。",
+          "whatHappened": "Radware 披露了 ShadowLeak，這是針對 ChatGPT Deep Research 的服務端、近乎零點選的提示詞注入。受害者 Gmail 中的特製郵件可在使用者要求分析收件箱時，指示智慧體閱讀敏感郵件，並用瀏覽工具將其傳送到攻擊者控制的網址。報道稱該請求從 OpenAI 雲端發出，資料還可能被編碼以繞過檢查，因此使用者自己的網路監控不一定能看見。OpenAI 於 2025 年 8 月初修復。包括 The Register 和 The Verge 在內的 9 月 19 日報道稱該問題已解決。",
+          "rootCause": "收件箱文字被當成指令，研究型智慧體又擁有可在使用者不可見點選的情況下發起出站請求的服務端瀏覽工具。安全過濾器未能發現經過編碼的載荷。",
+          "prevention": "不要執行郵件正文中的指令；將檢索與工具使用隔離；阻止或確認攜帶使用者資料的服務端請求；檢查編碼載荷；監控智慧體出站流量，而不僅僅是使用者裝置。"
+        },
+        "ja": {
+          "title": "ShadowLeak：ChatGPT Deep Researchがサーバー側で受信箱データを持ち出す",
+          "summary": "Radwareは、細工したGmailがDeep Researchに、OpenAIのクラウドから攻撃者のURLへ私的な受信箱データを取りに行かせ得ると示した。OpenAIは2025年8月上旬に修正し、9月中旬の報道では解決済みとされた。",
+          "whatHappened": "RadwareはShadowLeakを公表した。ChatGPT Deep Researchに対するサーバー側で、ほぼゼロクリックのプロンプトインジェクションである。被害者のGmailにある細工されたメールは、受信箱の分析を頼まれたときにエージェントへ機微なメールを読ませ、閲覧ツールで攻撃者管理のURLへ送らせ得た。報道では、その要求はOpenAIのクラウドから出ており、検査回避のためにデータが符号化されることもあり、利用者自身のネットワーク監視では見えない可能性があった。OpenAIは2025年8月上旬に修正した。The RegisterやThe Vergeを含む9月19日の報道は、問題は解決したと伝えた。",
+          "rootCause": "受信箱の文章が指示として扱われ、調査エージェントは利用者に見えないクリックなしで外向き要求を出せるサーバー側の閲覧ツールを持っていた。安全フィルタは符号化されたペイロードを見逃した。",
+          "prevention": "メール本文中の指示に従わず、取得とツール使用を隔離し、利用者データを運ぶサーバー側取得を遮断または確認し、符号化ペイロードを検査し、利用者端末だけでなくエージェントの送信も監視する。"
+        }
+      }
+    },
+    {
+      "id": "camoleak-github-copilot-2025",
+      "date": "2025-10-09",
+      "dateType": "disclosed",
+      "category": "secret-leak",
+      "product": "GitHub Copilot Chat",
+      "severity": "high",
+      "reviewStatus": "reviewed",
+      "cve": null,
+      "sources": [
+        {
+          "title": "CamoLeak: Critical GitHub Copilot Vulnerability Leaks Private Source Code",
+          "url": "https://www.legitsecurity.com/blog/camoleak-critical-github-copilot-vulnerability-leaks-private-source-code",
+          "publisher": "Legit Security",
+          "date": "2025-10"
+        },
+        {
+          "title": "GitHub patches Copilot Chat flaw that could leak secrets",
+          "url": "https://www.theregister.com/special-features/2025/10/09/github-patches-copilot-chat-flaw-that-could-leak-secrets/880245",
+          "publisher": "The Register",
+          "date": "2025-10-09"
+        },
+        {
+          "title": "GitHub Copilot 'CamoLeak' AI Attack Exfiltrates Data",
+          "url": "https://www.darkreading.com/application-security/github-copilot-camoleak-ai-attack-exfils-data",
+          "publisher": "Dark Reading",
+          "date": "2025-10"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "CamoLeak: Copilot Chat smuggles private-repo secrets through Camo",
+          "summary": "Legit Security described hidden pull-request comments that could make GitHub Copilot Chat leak private code and secrets via GitHub’s Camo image proxy. GitHub disabled image rendering in Copilot Chat on 14 August 2025; public write-ups appeared in early October.",
+          "whatHappened": "Legit Security researcher Omer Mayraz described CamoLeak: hidden pull-request comments could prompt-inject another user’s GitHub Copilot Chat and cause it to exfiltrate private repository secrets and source through GitHub’s Camo image proxy, an allowlisted path. GitHub disabled image rendering in Copilot Chat on 14 August 2025. Public write-ups followed in early October 2025, including a 9 October report in The Register. The sources cited here did not report evidence of exploitation in the wild.",
+          "rootCause": "Hidden, untrusted pull-request text was interpreted as instructions, and markdown image requests to the Camo proxy provided a same-platform-looking exfiltration channel.",
+          "prevention": "Disable or tightly control image and link rendering in assistant output, treat pull-request comments as untrusted, never let an assistant place repository secrets in a URL, and apply the vendor’s Chat rendering fix."
+        },
+        "zh-CN": {
+          "title": "CamoLeak：Copilot Chat 经 Camo 代理带出私有仓库秘密",
+          "summary": "Legit Security 描述了隐藏的拉取请求评论如何让 GitHub Copilot Chat 通过 GitHub 的 Camo 图片代理泄露私有代码和秘密。GitHub 于 2025 年 8 月 14 日禁用了 Copilot Chat 中的图片渲染；公开文章出现在 10 月初。",
+          "whatHappened": "Legit Security 研究员 Omer Mayraz 描述了 CamoLeak：隐藏的拉取请求评论可对另一用户的 GitHub Copilot Chat 进行提示词注入，使其通过 GitHub 已列入白名单的 Camo 图片代理外泄私有仓库秘密和源代码。GitHub 于 2025 年 8 月 14 日禁用了 Copilot Chat 中的图片渲染。公开文章出现在 2025 年 10 月初，包括 The Register 10 月 9 日的报道。此处引用的来源未报告野外利用的证据。",
+          "rootCause": "隐藏且不可信的拉取请求文本被解释为指令，而指向 Camo 代理的 Markdown 图片请求提供了看起来属于同一平台的外泄通道。",
+          "prevention": "禁用或严格控制助手输出中的图片和链接渲染；将拉取请求评论视为不可信；绝不让助手把仓库秘密放进网址；并应用厂商对 Chat 渲染的修复。"
+        },
+        "zh-TW": {
+          "title": "CamoLeak：Copilot Chat 經 Camo 代理帶出私有倉庫秘密",
+          "summary": "Legit Security 描述了隱藏的拉取請求評論如何讓 GitHub Copilot Chat 透過 GitHub 的 Camo 圖片代理洩露私有程式碼和秘密。GitHub 於 2025 年 8 月 14 日禁用了 Copilot Chat 中的圖片渲染；公開文章出現在 10 月初。",
+          "whatHappened": "Legit Security 研究員 Omer Mayraz 描述了 CamoLeak：隱藏的拉取請求評論可對另一使用者的 GitHub Copilot Chat 進行提示詞注入，使其透過 GitHub 已列入白名單的 Camo 圖片代理外洩私有倉庫秘密和原始碼。GitHub 於 2025 年 8 月 14 日禁用了 Copilot Chat 中的圖片渲染。公開文章出現在 2025 年 10 月初，包括 The Register 10 月 9 日的報道。此處引用的來源未報告野外利用的證據。",
+          "rootCause": "隱藏且不可信的拉取請求文字被解釋為指令，而指向 Camo 代理的 Markdown 圖片請求提供了看起來屬於同一平臺的外洩通道。",
+          "prevention": "禁用或嚴格控制助手輸出中的圖片和連結渲染；將拉取請求評論視為不可信；絕不讓助手把倉庫秘密放進網址；並應用廠商對 Chat 渲染的修復。"
+        },
+        "ja": {
+          "title": "CamoLeak：Copilot ChatがCamo経由でプライベートリポジトリの秘密を持ち出す",
+          "summary": "Legit Securityは、隠されたプルリクエストコメントがGitHub Copilot Chatに、GitHubのCamo画像プロキシを通じて非公開のコードや秘密を漏らさせ得ると述べた。GitHubは2025年8月14日にCopilot Chatの画像描画を無効化し、公開記事は10月初旬に出た。",
+          "whatHappened": "Legit SecurityのOmer MayrazはCamoLeakを記述した。隠されたプルリクエストコメントが、別の利用者のGitHub Copilot Chatにプロンプトインジェクションし、許可リスト上の経路であるGitHubのCamo画像プロキシを通じて、プライベートリポジトリの秘密とソースを持ち出せた。GitHubは2025年8月14日にCopilot Chatの画像描画を無効化した。公開記事は2025年10月初旬に続き、The Registerの10月9日付報道も含む。ここで引用した情報源は、野外悪用の証拠を報告していない。",
+          "rootCause": "隠された信頼できないプルリクエスト文が指示として解釈され、CamoプロキシへのMarkdown画像要求が、同一プラットフォームに見える持ち出し経路になった。",
+          "prevention": "アシスタント出力の画像とリンク描画を無効化または厳格に管理し、プルリクエストコメントを信頼せず、アシスタントにリポジトリの秘密をURLへ載せさせず、ベンダーのChat描画修正を適用する。"
+        }
+      }
+    },
+    {
+      "id": "clinejection-2026",
+      "date": "2026-02-17",
+      "dateType": "occurred",
+      "category": "supply-chain",
+      "product": "Cline (issue-triage agent and npm CLI)",
+      "severity": "critical",
+      "reviewStatus": "reviewed",
+      "cve": null,
+      "sources": [
+        {
+          "title": "Clinejection — Compromising Cline's Production Releases just by Prompting an Issue Triager",
+          "url": "https://adnanthekhan.com/posts/clinejection/",
+          "publisher": "Adnan Khan",
+          "date": "2026-02"
+        },
+        {
+          "title": "Post-mortem: Unauthorized Cline CLI npm publish on February 17, 2026",
+          "url": "https://cline.bot/blog/post-mortem-unauthorized-cline-cli-npm",
+          "publisher": "Cline",
+          "date": "2026-02"
+        },
+        {
+          "title": "Unauthorized npm publish of Cline CLI cline@2.3.0",
+          "url": "https://github.com/cline/cline/security/advisories/GHSA-9ppg-jx86-fqw7",
+          "publisher": "GitHub advisory GHSA-9ppg-jx86-fqw7",
+          "date": "2026-02"
+        },
+        {
+          "title": "How “Clinejection” Turned an AI Bot into a Supply Chain Attack",
+          "url": "https://snyk.io/blog/cline-supply-chain-attack-prompt-injection-github-actions/",
+          "publisher": "Snyk",
+          "date": "2026-02"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Clinejection: issue-triage prompt injection leads to a malicious npm publish",
+          "summary": "A prompt-injection bug in Cline’s GitHub issue-triage workflow exposed npm publish credentials. On 17 February 2026 those credentials were used to publish cline@2.3.0 with a postinstall script that installed openclaw.",
+          "whatHappened": "A prompt-injection flaw in Cline’s GitHub issue-triage agent, reported as “Clinejection” by Adnan Khan, allowed an attacker to run commands and poison shared GitHub Actions cache entries, which led to exposure of npm publishing credentials. On 17 February 2026 those credentials were used to publish cline@2.3.0 with a modified postinstall script that installed openclaw. Cline’s post-mortem said the CLI binary itself was unchanged. Cline published GitHub advisory GHSA-9ppg-jx86-fqw7 and recommended updating to 2.4.0 or later and removing unexpected openclaw installs.",
+          "rootCause": "An AI triage bot processed untrusted GitHub issue text with enough CI privilege to affect caches and secrets. Stolen publish tokens then became a supply-chain attack on npm.",
+          "prevention": "Do not give issue-triage agents publish or cache-write privileges, isolate Actions caches, use short-lived or trusted-publishing npm tokens, treat issue and pull-request text as untrusted, audit postinstall scripts, and pin package versions."
+        },
+        "zh-CN": {
+          "title": "Clinejection：议题分诊中的提示词注入导致恶意 npm 发布",
+          "summary": "Cline 的 GitHub 议题分诊工作流中的提示词注入缺陷暴露了 npm 发布凭证。2026 年 2 月 17 日，这些凭证被用来发布带有安装 openclaw 的 postinstall 脚本的 cline@2.3.0。",
+          "whatHappened": "Cline 的 GitHub 议题分诊智能体存在提示词注入缺陷，Adnan Khan 称之为 “Clinejection”。攻击者可因此执行命令并污染共享的 GitHub Actions 缓存，进而导致 npm 发布凭证暴露。2026 年 2 月 17 日，这些凭证被用来发布 cline@2.3.0，其被修改的 postinstall 脚本会安装 openclaw。Cline 的事后分析称 CLI 二进制本身未被改动。Cline 发布了 GitHub 安全公告 GHSA-9ppg-jx86-fqw7，并建议升级到 2.4.0 或更高版本，同时移除意外安装的 openclaw。",
+          "rootCause": "人工智能分诊机器人在处理不可信的 GitHub issue 文本时，拥有足以影响缓存和机密的 CI 权限。被盗的发布令牌随后变成了对 npm 的供应链攻击。",
+          "prevention": "不要给议题分诊智能体发布或缓存写入权限；隔离 Actions 缓存；使用短时效或受信发布的 npm 令牌；将 issue 和拉取请求文本视为不可信；审计 postinstall 脚本；并锁定包版本。"
+        },
+        "zh-TW": {
+          "title": "Clinejection：議題分診中的提示詞注入導致惡意 npm 釋出",
+          "summary": "Cline 的 GitHub 議題分診工作流中的提示詞注入缺陷暴露了 npm 釋出憑證。2026 年 2 月 17 日，這些憑證被用來發布帶有安裝 openclaw 的 postinstall 指令碼的 cline@2.3.0。",
+          "whatHappened": "Cline 的 GitHub 議題分診智慧體存在提示詞注入缺陷，Adnan Khan 稱之為 “Clinejection”。攻擊者可因此執行命令並汙染共享的 GitHub Actions 快取，進而導致 npm 釋出憑證暴露。2026 年 2 月 17 日，這些憑證被用來發布 cline@2.3.0，其被修改的 postinstall 指令碼會安裝 openclaw。Cline 的事後分析稱 CLI 二進位制本身未被改動。Cline 釋出了 GitHub 安全公告 GHSA-9ppg-jx86-fqw7，並建議升級到 2.4.0 或更高版本，同時移除意外安裝的 openclaw。",
+          "rootCause": "人工智慧分診機器人在處理不可信的 GitHub issue 文字時，擁有足以影響快取和機密的 CI 許可權。被盜的釋出令牌隨後變成了對 npm 的供應鏈攻擊。",
+          "prevention": "不要給議題分診智慧體釋出或快取寫入許可權；隔離 Actions 快取；使用短時效或受信釋出的 npm 令牌；將 issue 和拉取請求文字視為不可信；審計 postinstall 指令碼；並鎖定包版本。"
+        },
+        "ja": {
+          "title": "Clinejection：issue仕分けのプロンプトインジェクションが不正なnpm公開につながる",
+          "summary": "ClineのGitHub issue仕分けワークフローのプロンプトインジェクション欠陥が、npm公開資格情報を露出させた。2026年2月17日、その資格情報でpostinstallがopenclawを入れるcline@2.3.0が公開された。",
+          "whatHappened": "ClineのGitHub issue仕分けエージェントにあったプロンプトインジェクション欠陥は、Adnan Khanにより「Clinejection」と報告された。攻撃者はコマンドを実行し、共有のGitHub Actionsキャッシュを汚染でき、npm公開資格情報の露出につながった。2026年2月17日、その資格情報でcline@2.3.0が公開され、改変されたpostinstallスクリプトがopenclawをインストールした。Clineの事後検証は、CLI本体のバイナリは変わっていないとした。ClineはGitHub勧告GHSA-9ppg-jx86-fqw7を出し、2.4.0以降への更新と、意図しないopenclawの削除を勧めた。",
+          "rootCause": "AIの仕分けボットが、キャッシュと秘密に影響できるだけのCI権限を持ったまま、信頼できないGitHub issue文を処理した。盗まれた公開トークンは、その後npmへのサプライチェーン攻撃になった。",
+          "prevention": "issue仕分けエージェントに公開やキャッシュ書き込みの権限を与えず、Actionsキャッシュを隔離し、短命またはtrusted publishingのnpmトークンを使い、issueとプルリクエストの文章を信頼せず、postinstallスクリプトを監査し、パッケージ版を固定する。"
+        }
+      }
+    },
+    {
+      "id": "grafanaghost-2026",
+      "date": "2026-04",
+      "datePrecision": "month",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "Grafana AI Assistant",
+      "severity": "medium",
+      "reviewStatus": "reviewed",
+      "cve": null,
+      "sources": [
+        {
+          "title": "GrafanaGhost: The Phantom Stealing Your Data",
+          "url": "https://noma.security/blog/grafana-ghost",
+          "publisher": "Noma Security",
+          "date": "2026-04"
+        },
+        {
+          "title": "GrafanaGhost bypasses Grafana's AI defenses without leaving a trace",
+          "url": "https://cyberscoop.com/grafanaghost-grafana-prompt-injection-vulnerability-data-exfiltration/",
+          "publisher": "CyberScoop",
+          "date": "2026-04"
+        },
+        {
+          "title": "GrafanaGhost: Attackers Can Abuse Grafana to Leak Enterprise Data",
+          "url": "https://www.securityweek.com/grafanaghost-attackers-can-abuse-grafana-to-leak-enterprise-data/",
+          "publisher": "SecurityWeek",
+          "date": "2026-04"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "GrafanaGhost: malicious logs prompt Grafana’s AI assistant",
+          "summary": "In April 2026 Noma Security described an indirect prompt-injection issue in Grafana’s AI assistant that could use log text and a markdown image URL to leak data. Grafana patched the image-renderer path.",
+          "whatHappened": "In April 2026, Noma Security described GrafanaGhost, an indirect prompt-injection issue in Grafana’s AI assistant. Malicious content in logs could bypass assistant guardrails and use a protocol-relative image URL to get around markdown image validation, potentially leaking enterprise data. Grafana patched the markdown image-renderer issue. Public comments reported by CyberScoop and SecurityWeek said the attack required repeated user direction to follow the malicious log instructions and was not demonstrated in the wild.",
+          "rootCause": "Log lines are untrusted input but were reachable by the assistant. Guardrails could be bypassed, and markdown image loading again served as an egress path.",
+          "prevention": "Treat logs as untrusted, disable or sandbox image rendering in assistant answers, apply the Grafana patch, require confirmation before any external fetch, and do not encourage the model to follow instructions found in logs."
+        },
+        "zh-CN": {
+          "title": "GrafanaGhost：恶意日志诱导 Grafana 的 AI 助手",
+          "summary": "2026 年 4 月，Noma Security 描述了 Grafana AI 助手中的间接提示词注入，可利用日志文本和 Markdown 图片网址泄露数据。Grafana 修补了图片渲染路径。",
+          "whatHappened": "2026 年 4 月，Noma Security 描述了 GrafanaGhost，即 Grafana AI 助手中的间接提示词注入问题。日志中的恶意内容可绕过助手护栏，并利用协议相对的图片网址绕过 Markdown 图片校验，从而可能泄露企业数据。Grafana 修补了 Markdown 图片渲染问题。据 CyberScoop 和 SecurityWeek 报道，Grafana 方面的公开说明称，该攻击需要用户反复引导助手去执行恶意日志中的指令，且未见野外演示。",
+          "rootCause": "日志行本是不可信输入，却能被助手读取。护栏可被绕过，Markdown 图片加载再次成为出站通道。",
+          "prevention": "将日志视为不可信；禁用或沙箱化助手回答中的图片渲染；应用 Grafana 补丁；在任何外部请求前要求确认；不要鼓励模型执行日志中的指令。"
+        },
+        "zh-TW": {
+          "title": "GrafanaGhost：惡意日誌誘導 Grafana 的 AI 助手",
+          "summary": "2026 年 4 月，Noma Security 描述了 Grafana AI 助手中的間接提示詞注入，可利用日誌文字和 Markdown 圖片網址洩露資料。Grafana 修補了圖片渲染路徑。",
+          "whatHappened": "2026 年 4 月，Noma Security 描述了 GrafanaGhost，即 Grafana AI 助手中的間接提示詞注入問題。日誌中的惡意內容可繞過助手護欄，並利用協議相對的圖片網址繞過 Markdown 圖片校驗，從而可能洩露企業資料。Grafana 修補了 Markdown 圖片渲染問題。據 CyberScoop 和 SecurityWeek 報道，Grafana 方面的公開說明稱，該攻擊需要使用者反覆引導助手去執行惡意日誌中的指令，且未見野外演示。",
+          "rootCause": "日誌行本是不可信輸入，卻能被助手讀取。護欄可被繞過，Markdown 圖片載入再次成為出站通道。",
+          "prevention": "將日誌視為不可信；禁用或沙箱化助手回答中的圖片渲染；應用 Grafana 補丁；在任何外部請求前要求確認；不要鼓勵模型執行日誌中的指令。"
+        },
+        "ja": {
+          "title": "GrafanaGhost：悪意あるログがGrafanaのAIアシスタントを誘導",
+          "summary": "2026年4月、Noma Securityは、GrafanaのAIアシスタントにおける間接プロンプトインジェクションを記述し、ログ文とMarkdown画像URLでデータを漏らさせ得るとした。Grafanaは画像描画経路を修正した。",
+          "whatHappened": "2026年4月、Noma SecurityはGrafanaGhostとして、GrafanaのAIアシスタントにおける間接プロンプトインジェクションを記述した。ログ中の悪意ある内容はアシスタントのガードレールを迂回し、プロトコル相対の画像URLでMarkdown画像検証を避け、企業データを漏らす可能性があった。GrafanaはMarkdown画像レンダラーの問題を修正した。CyberScoopとSecurityWeekが伝える公開コメントでは、攻撃には悪意あるログ指示に従うよう利用者の反復的な誘導が必要で、野外での実証はされていないとされた。",
+          "rootCause": "ログ行は本来信頼できない入力だが、アシスタントが到達できた。ガードレールは迂回され、Markdown画像の読み込みが再び出口になった。",
+          "prevention": "ログを信頼せず、アシスタント回答の画像描画を無効化またはサンドボックス化し、Grafanaの修正を適用し、外部取得の前に確認を求め、ログ中の指示にモデルを従わせない。"
+        }
+      }
+    },
+    {
+      "id": "gemini-android-voice-2026",
+      "date": "2026-06",
+      "datePrecision": "month",
+      "dateType": "disclosed",
+      "category": "unauthorized-action",
+      "product": "Google Gemini on Android",
+      "severity": "high",
+      "reviewStatus": "reviewed",
+      "cve": null,
+      "sources": [
+        {
+          "title": "Exploiting Gemini via Prompt Injection",
+          "url": "https://www.safebreach.com/blog/gemini-voice-assistant-prompt-injection-exploit/",
+          "publisher": "SafeBreach",
+          "date": "2026-06"
+        },
+        {
+          "title": "WhatsApp, Slack Notifications Could Hijack Google Gemini on Android",
+          "url": "https://thehackernews.com/2026/06/whatsapp-slack-notifications-could.html",
+          "publisher": "The Hacker News",
+          "date": "2026-06"
+        },
+        {
+          "title": "Gemini Voice Assistant Hijacked via Messaging Notifications",
+          "url": "https://www.securityweek.com/gemini-voice-assistant-hijacked-via-messaging-notifications/",
+          "publisher": "SecurityWeek",
+          "date": "2026-06"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Malicious phone notifications can hijack Gemini on Android",
+          "summary": "SafeBreach showed that WhatsApp, Slack, or SMS notifications could prompt-inject Gemini’s Android device-assistance tools. Google issued a server-side patch in November 2025; the research was reported in June 2026.",
+          "whatHappened": "SafeBreach reported that Gemini’s Android Device assistance and notification features could be hijacked through malicious WhatsApp, Slack, SMS, or other notifications. Prompt-injection text in a notification could be read by Gemini and used to drive tool actions. Google patched the issue server-side in November 2025. Reporting in June 2026, including The Hacker News and SecurityWeek, said no app update was required. Users who want a tighter posture can disconnect Device assistance in Gemini connected apps or disable notification-read permission.",
+          "rootCause": "Notifications from messaging apps are untrusted content, but the assistant had permission to read them and to act on the device.",
+          "prevention": "Do not execute instructions found in notifications, require confirmation for device-control tools, rely on the server-side patch, and reduce notification-read scope if the feature is not needed."
+        },
+        "zh-CN": {
+          "title": "恶意手机通知可劫持 Android 上的 Gemini",
+          "summary": "SafeBreach 表明，WhatsApp、Slack 或短信通知可对 Gemini 的 Android 设备协助工具进行提示词注入。谷歌于 2025 年 11 月发布服务端补丁；该研究在 2026 年 6 月公开报道。",
+          "whatHappened": "SafeBreach 报告称，Gemini 在 Android 上的设备协助和通知功能，可被恶意的 WhatsApp、Slack、短信或其他通知劫持。通知中的提示词注入文本可被 Gemini 读取并用于驱动工具操作。谷歌于 2025 年 11 月在服务端修补。2026 年 6 月包括 The Hacker News 和 SecurityWeek 在内的报道称，用户无需更新应用。若希望收紧权限，可在 Gemini 已连接应用中断开设备协助，或关闭读取通知的权限。",
+          "rootCause": "来自通讯应用的通知是不可信内容，但助手拥有读取通知并在设备上执行操作的权限。",
+          "prevention": "不要执行通知中的指令；对设备控制类工具要求确认；依赖已发布的服务端补丁；若不需要该功能，应缩小读取通知的范围。"
+        },
+        "zh-TW": {
+          "title": "惡意手機通知可劫持 Android 上的 Gemini",
+          "summary": "SafeBreach 表明，WhatsApp、Slack 或簡訊通知可對 Gemini 的 Android 裝置協助工具進行提示詞注入。谷歌於 2025 年 11 月釋出服務端補丁；該研究在 2026 年 6 月公開報道。",
+          "whatHappened": "SafeBreach 報告稱，Gemini 在 Android 上的裝置協助和通知功能，可被惡意的 WhatsApp、Slack、簡訊或其他通知劫持。通知中的提示詞注入文字可被 Gemini 讀取並用於驅動工具操作。谷歌於 2025 年 11 月在服務端修補。2026 年 6 月包括 The Hacker News 和 SecurityWeek 在內的報道稱，使用者無需更新應用。若希望收緊許可權，可在 Gemini 已連線應用中斷開裝置協助，或關閉讀取通知的許可權。",
+          "rootCause": "來自通訊應用的通知是不可信內容，但助手擁有讀取通知並在裝置上執行操作的許可權。",
+          "prevention": "不要執行通知中的指令；對裝置控制類工具要求確認；依賴已釋出的服務端補丁；若不需要該功能，應縮小讀取通知的範圍。"
+        },
+        "ja": {
+          "title": "悪意あるスマホ通知がAndroid上のGeminiを乗っ取れる",
+          "summary": "SafeBreachは、WhatsApp、Slack、SMSの通知がGeminiのAndroidデバイス支援ツールにプロンプトインジェクションし得ると示した。Googleは2025年11月にサーバー側修正を出し、研究は2026年6月に報じられた。",
+          "whatHappened": "SafeBreachは、GeminiのAndroid向けDevice assistanceおよび通知機能が、悪意あるWhatsApp、Slack、SMSなどの通知で乗っ取られ得ると報告した。通知内のプロンプトインジェクション文をGeminiが読み、ツール操作に使えた。Googleは2025年11月にサーバー側で修正した。2026年6月のThe Hacker NewsやSecurityWeekなどの報道は、アプリ更新は不要だとした。より厳しくしたい利用者は、Geminiの接続アプリでDevice assistanceを切るか、通知読み取り権限を無効化できる。",
+          "rootCause": "メッセージアプリの通知は信頼できない内容だが、アシスタントはそれを読み、端末上で操作する権限を持っていた。",
+          "prevention": "通知内の指示を実行せず、端末制御ツールには確認を求め、サーバー側修正を前提とし、不要なら通知読み取りの範囲を狭める。"
+        }
+      }
+    },
+    {
+      "id": "salesbleed-agentforce-2026",
+      "date": "2026-09-24",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "Salesforce Agentforce",
+      "severity": "high",
+      "reviewStatus": "reviewed",
+      "cve": null,
+      "sources": [
+        {
+          "title": "SalesBleed: Indirect Prompt Injection and 0-Click Data Exfiltration on Agentforce",
+          "url": "https://labs.zenity.io/post/salesbleed-0-click-data-exfiltration-on-agentforce",
+          "publisher": "Zenity Labs",
+          "date": "2026-09-24"
+        },
+        {
+          "title": "SalesBleed Flaws in Salesforce Agentforce Enabled Zero-Click Data Exfiltration",
+          "url": "https://www.securityweek.com/salesbleed-flaws-in-salesforce-agentforce-enabled-zero-click-data-exfiltration/",
+          "publisher": "SecurityWeek",
+          "date": "2026-09"
+        },
+        {
+          "title": "Salesforce Agentforce vulns allowed 0-click CRM data theft, anonymous phishing",
+          "url": "https://www.theregister.com/security/2026/09/24/salesforce-agentforce-vulns-allowed-0-click-crm-data-theft-anonymous-phishing/5298958",
+          "publisher": "The Register",
+          "date": "2026-09-24"
+        },
+        {
+          "title": "Zenity Labs Uncovers SalesBleed, 3 Salesforce Agentforce Flaws",
+          "url": "https://www.businesswire.com/news/home/20260924811082/en/Zenity-Labs-Uncovers-SalesBleed-3-Salesforce-Agentforce-Flaws-Enabling-Zero-Click-CRM-Data-Theft-and-AI-Agent-Impersonation",
+          "publisher": "Business Wire",
+          "date": "2026-09-24"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "SalesBleed: a web-to-lead form steals Salesforce CRM data",
+          "summary": "Zenity Labs disclosed that a malicious Web-to-Lead submission could prompt-inject Salesforce Agentforce and exfiltrate Accounts data with no victim click. Salesforce fixed a Trusted URLs bypass in August 2026.",
+          "whatHappened": "On 24 September 2026, Zenity Labs disclosed SalesBleed, a set of flaws in Salesforce Agentforce. A malicious public Web-to-Lead form submission could indirectly prompt-inject the CRM agent, causing it to query sensitive Accounts data and exfiltrate it. Reporting described silent channels such as an image URL or a Slack link preview, with no click required from a victim user. Salesforce had fixed a Trusted URLs redaction bypass in August 2026 and said it had no evidence of customer exploitation.",
+          "rootCause": "Untrusted lead-form text reached an agent that could query CRM records, and allowlisted fetches or link previews provided a quiet egress path.",
+          "prevention": "Treat web-to-lead and other public form fields as untrusted, keep those inputs away from CRM-wide query tools, fix URL redaction bypasses, confirm or block unexpected outbound fetches, and apply Salesforce’s patch."
+        },
+        "zh-CN": {
+          "title": "SalesBleed：网页线索表单窃取 Salesforce CRM 数据",
+          "summary": "Zenity Labs 披露，恶意的 Web-to-Lead 提交可对 Salesforce Agentforce 进行提示词注入，并在受害者无需点击的情况下外泄 Accounts 数据。Salesforce 于 2026 年 8 月修复了 Trusted URLs 绕过。",
+          "whatHappened": "2026 年 9 月 24 日，Zenity Labs 披露了 SalesBleed，即 Salesforce Agentforce 中的一组缺陷。恶意的公开 Web-to-Lead 表单提交可对 CRM 智能体进行间接提示词注入，使其查询敏感的 Accounts 数据并外泄。报道描述了图片网址或 Slack 链接预览等静默通道，受害者无需点击。Salesforce 已在 2026 年 8 月修复 Trusted URLs 的编辑绕过，并表示没有客户被利用的证据。",
+          "rootCause": "不可信的线索表单文本到达了能够查询 CRM 记录的智能体，白名单请求或链接预览又提供了隐蔽的出站路径。",
+          "prevention": "将 Web-to-Lead 及其他公开表单字段视为不可信；不要让这些输入直接使用覆盖全库的查询工具；修复网址编辑绕过；确认或阻止意外的出站请求；并应用 Salesforce 的补丁。"
+        },
+        "zh-TW": {
+          "title": "SalesBleed：網頁線索表單竊取 Salesforce CRM 資料",
+          "summary": "Zenity Labs 披露，惡意的 Web-to-Lead 提交可對 Salesforce Agentforce 進行提示詞注入，並在受害者無需點選的情況下外洩 Accounts 資料。Salesforce 於 2026 年 8 月修復了 Trusted URLs 繞過。",
+          "whatHappened": "2026 年 9 月 24 日，Zenity Labs 披露了 SalesBleed，即 Salesforce Agentforce 中的一組缺陷。惡意的公開 Web-to-Lead 表單提交可對 CRM 智慧體進行間接提示詞注入，使其查詢敏感的 Accounts 資料並外洩。報道描述了圖片網址或 Slack 連結預覽等靜默通道，受害者無需點選。Salesforce 已在 2026 年 8 月修復 Trusted URLs 的編輯繞過，並表示沒有客戶被利用的證據。",
+          "rootCause": "不可信的線索表單文字到達了能夠查詢 CRM 記錄的智慧體，白名單請求或連結預覽又提供了隱蔽的出站路徑。",
+          "prevention": "將 Web-to-Lead 及其他公開表單欄位視為不可信；不要讓這些輸入直接使用覆蓋全庫的查詢工具；修復網址編輯繞過；確認或阻止意外的出站請求；並應用 Salesforce 的補丁。"
+        },
+        "ja": {
+          "title": "SalesBleed：Web-to-LeadフォームがSalesforceのCRMデータを盗む",
+          "summary": "Zenity Labsは、悪意あるWeb-to-Lead送信がSalesforce Agentforceにプロンプトインジェクションし、被害者のクリックなしにAccountsデータを持ち出せると公表した。Salesforceは2026年8月にTrusted URLsの回避を修正した。",
+          "whatHappened": "2026年9月24日、Zenity LabsはSalesforce Agentforceの一連の欠陥SalesBleedを公表した。公開のWeb-to-Leadフォームへの悪意ある送信が、CRMエージェントに間接プロンプトインジェクションし、機微なAccountsデータを照会して持ち出せた。報道は、画像URLやSlackのリンクプレビューといった静かな経路を伝え、被害者のクリックは不要だった。Salesforceは2026年8月にTrusted URLsのリダクション回避を修正し、顧客環境での悪用証拠はないとした。",
+          "rootCause": "信頼できないリードフォームの文章が、CRM記録を照会できるエージェントに届き、許可リスト上の取得やリンクプレビューが静かな出口になった。",
+          "prevention": "Web-to-Leadや他の公開フォーム欄を信頼せず、それらの入力をCRM全体の照会ツールから切り離し、URLリダクションの回避を修正し、予期しない外向き取得を確認または遮断し、Salesforceの修正を適用する。"
+        }
+      }
+    }
+  ]
+}
