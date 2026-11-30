@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/wrangler.json",
+  "name": "agent-incidents-cron",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-30",
+  "account_id": "b6f78e421222341e2f28ded2341ab3cf",
+  "workers_dev": true,
+  "preview_urls": false,
+  "triggers": {
+    "crons": ["20 * * * *"]
+  },
+  "observability": {
+    "enabled": true
+  }
+}

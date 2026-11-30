@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: "20 * * * *"
   workflow_dispatch:
+    inputs:
+      source:
+        description: Who triggered the run
+        required: false
+        default: manual
 permissions:
   contents: write
 concurrency:
@@ -19,11 +24,20 @@ jobs:
           python-version: "3.12"
       - name: Fetch candidates
         run: python scripts/ingest.py
+      - name: Heartbeat if stale
+        run: |
+          mkdir -p data
+          if [ -f data/heartbeat.txt ] && find data/heartbeat.txt -mtime -13 | grep -q .; then
+            echo "Heartbeat is fresh"
+          else
+            date -u +"last keepalive: %Y-%m-%dT%H:%M:%SZ" > data/heartbeat.txt
+            echo "Heartbeat refreshed"
+          fi
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/incidents.json data/meta.json
+          git add data/incidents.json data/meta.json data/heartbeat.txt
           if git diff --staged --quiet; then
             echo "No data changes"
           else

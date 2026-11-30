@@ -8,6 +8,7 @@
   <a href="https://siinxu.github.io/agent-incidents/"><img src="https://img.shields.io/badge/preview-GitHub%20Pages-e53916?style=flat-square&labelColor=111111" alt="Live preview on GitHub Pages"></a>
   <a href="https://github.com/SiinXu/agent-incidents/deployments/github-pages"><img src="https://img.shields.io/github/deployments/SiinXu/agent-incidents/github-pages?style=flat-square&label=Pages%20deploy" alt="GitHub Pages deploy status"></a>
   <a href="https://github.com/SiinXu/agent-incidents/actions/workflows/hourly-ingest.yml"><img src="https://github.com/SiinXu/agent-incidents/actions/workflows/hourly-ingest.yml/badge.svg" alt="Hourly ingest workflow status"></a>
+  <img src="https://img.shields.io/badge/ingest-hourly%20Worker%20cron-111111?style=flat-square" alt="Hourly ingest triggered by a Cloudflare Worker cron">
   <img src="https://img.shields.io/badge/languages-10-111111?style=flat-square" alt="10 interface languages">
   <a href="https://github.com/SiinXu/agent-incidents/commits/main"><img src="https://img.shields.io/github/last-commit/SiinXu/agent-incidents?style=flat-square&label=last%20update" alt="Last update"></a>
   <img src="https://img.shields.io/badge/license-not%20specified-lightgrey?style=flat-square" alt="No license file is published in this repository">
@@ -69,18 +70,20 @@ The hourly job uses these public feeds as **discovery sources**. The ledger link
 
 ## How auto-update works
 
-- **Hourly ingest** (`.github/workflows/hourly-ingest.yml`) runs on cron `20 * * * *` — about 20 minutes past every hour, UTC — and can also be started with `workflow_dispatch`.
-- The job is a deterministic Python script. It does not call a paid language model.
-- On success it updates `data/incidents.json` and writes `lastFetchAt` to `data/meta.json`. The preview shows a live relative time from that stamp (displayed in America/New_York).
-- On failure the previous data files are left in place. The job exits non-zero so GitHub can email the failure. If only some sources fail, existing records are kept.
-- **Keepalive** (`.github/workflows/keepalive.yml`) commits `data/heartbeat.txt` every 14 days (`0 12 */14 * *` UTC) so scheduled Actions are not disabled after 60 days without a commit.
+GitHub Actions `schedule` events on this repository have not been firing, so the hourly update does **not** rely on GitHub's own cron.
 
-To confirm it is still running unattended, open the Actions tab for Hourly ingest, or check `lastFetchAt` on `main`.
+- A Cloudflare Worker named `agent-incidents-cron` runs on cron `20 * * * *` (about 20 minutes past every hour, UTC). It has no custom domain and no `incidental.site` route. Each tick calls the GitHub API to start **Hourly ingest** with `workflow_dispatch`. The Worker does not call a language model.
+- **Hourly ingest** (`.github/workflows/hourly-ingest.yml`) is a deterministic Python script. It still declares a GitHub `schedule` as a backup, and it can be started by hand or by the Worker.
+- On success the job updates `data/incidents.json` and writes `lastFetchAt` to `data/meta.json`. A successful run that commits this metadata also counts as repository activity. The preview shows a live relative time from that stamp (displayed in America/New_York).
+- On failure the previous data files are left in place. The job exits non-zero so GitHub can email the failure. If only some sources fail, existing records are kept.
+- The same ingest job refreshes `data/heartbeat.txt` when that file is more than 13 days old, so keepalive does not depend on the separate scheduled Keepalive workflow. `.github/workflows/keepalive.yml` remains as a manual backup (`workflow_dispatch`); its own 14-day GitHub schedule is not relied on.
+
+To confirm it is still running unattended, open the Actions tab for Hourly ingest and look for recent `workflow_dispatch` runs, or check `lastFetchAt` on `main`.
 
 ## Tech stack
 
 - Static HTML, CSS, and JavaScript on GitHub Pages (`main` branch, site root)
-- Hourly ingest and keepalive on GitHub Actions
+- Hourly ingest on GitHub Actions, started by the `agent-incidents-cron` Cloudflare Worker
 - Data in `data/incidents.json` and `data/meta.json`; interface strings in `i18n/ui.json`
 - Typography: Big Shoulders Display, Source Sans 3, and IBM Plex Mono
 
