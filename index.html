@@ -9,29 +9,35 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:ital,wght@0,400;0,600;0,700;0,800;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=IBM+Plex+Mono:wght@500;600&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to records</a>
-  <header class="masthead">
-    <div class="masthead-top">
-      <p class="brand-mark">
-        <span class="brand-name">Incidental AI</span>
-        <span class="file-slash" aria-hidden="true">/</span>
-        <span class="preview-pill" data-i18n="previewBadge">Preview</span>
-      </p>
-      <div class="masthead-tools">
-        <button type="button" class="tool-btn" id="theme-toggle" aria-pressed="false" aria-label="Switch theme">
-          <span class="theme-label" data-i18n="themeToggle">Ink / lamp</span>
-        </button>
-        <div class="lang-wrap">
-          <button type="button" class="tool-btn" id="lang-toggle" aria-expanded="false" aria-haspopup="listbox" aria-controls="lang-menu" data-i18n="language">Language</button>
-          <ul id="lang-menu" class="lang-menu" hidden role="listbox"></ul>
-        </div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <p class="brand-mark">
+      <span class="brand-name">Incidental AI</span>
+      <span class="preview-pill" data-i18n="previewBadge">Preview</span>
+    </p>
+    <div class="masthead-tools">
+      <button type="button" class="tool-btn" id="theme-toggle" aria-pressed="false" aria-label="Switch theme">
+        <span class="theme-label" data-i18n="themeToggle">Ink / lamp</span>
+      </button>
+      <div class="lang-wrap">
+        <button type="button" class="tool-btn" id="lang-toggle" aria-expanded="false" aria-haspopup="listbox" aria-controls="lang-menu" data-i18n="language">Language</button>
+        <ul id="lang-menu" class="lang-menu" hidden role="listbox"></ul>
       </div>
     </div>
-    <div class="hero">
+  </header>
+
+  <section class="hero" aria-label="Featured">
+    <div class="hero-visual" aria-hidden="true">
+      <img src="assets/hero.svg" alt="" width="1600" height="900">
+    </div>
+    <div class="hero-shade" aria-hidden="true"></div>
+    <div class="hero-copy">
       <p class="kicker" data-i18n="kicker">A public record of agent failures</p>
       <h1 class="site-title" data-i18n="siteName">The Incident Ledger</h1>
       <p class="tagline" data-i18n="tagline">Documented cases where AI agents deleted data, followed hostile instructions, overreached, or leaked secrets — each with a root cause, a prevention note, and the original source.</p>
@@ -42,19 +48,23 @@
         <span id="count-line"></span>
       </p>
     </div>
-  </header>
+    <div id="featured" class="featured-slot"></div>
+  </section>
+
+  <section class="stats-band" id="stats" aria-label="Highlights"></section>
 
   <section class="toolbar" aria-label="Filters">
     <label class="search-label">
       <span class="visually-hidden" data-i18n="search">Search</span>
       <input type="search" id="search" data-i18n-placeholder="searchPlaceholder" placeholder="Search title, product, or source" autocomplete="off">
     </label>
+    <div class="year-row" id="years" aria-label="Years"></div>
     <div class="filters" id="filters" role="tablist" aria-label="Categories"></div>
   </section>
 
   <main id="main">
     <p class="empty" id="empty" hidden data-i18n="noResults">No records match those filters.</p>
-    <div class="grid" id="grid"></div>
+    <div id="sections"></div>
   </main>
 
   <footer class="site-footer">

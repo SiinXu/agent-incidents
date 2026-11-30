@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none" aria-hidden="true">
+  <rect width="160" height="160" fill="none"/>
+  
+  <g fill="currentColor">
+    <rect x="28" y="70" width="104" height="14" rx="2"/>
+    <rect x="36" y="54" width="88" height="14" rx="2"/>
+    <rect x="44" y="38" width="72" height="14" rx="2"/>
+    <path d="M52 88h56l8 36H44l8-36z"/>
+  </g>
+  <g fill="#e53916">
+    <rect x="78" y="22" width="10" height="46" transform="rotate(28 83 45)"/>
+    <path d="M96 18l18 8-32 54-18-8z" opacity=".95"/>
+  </g>
+  <circle cx="118" cy="118" r="22" fill="none" stroke="#e53916" stroke-width="10"/>
+  <path d="M108 118h20" stroke="#e53916" stroke-width="8" stroke-linecap="square"/>
+
+</svg>

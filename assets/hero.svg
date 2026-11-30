@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs>
+    <filter id="copy">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" result="n"/>
+      <feColorMatrix in="n" type="luminanceToAlpha" result="a"/>
+      <feComponentTransfer in="a"><feFuncA type="linear" slope="0.55"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" mode="multiply"/>
+    </filter>
+    <pattern id="halftone" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.5" fill="#000" opacity=".35"/>
+    </pattern>
+    <radialGradient id="vignette" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#2a2a2a"/>
+      <stop offset="100%" stop-color="#0a0a0a"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#vignette)"/>
+  <rect width="1600" height="900" fill="url(#halftone)" opacity=".55"/>
+  <!-- stacked dossiers -->
+  <g filter="url(#copy)">
+    <g transform="translate(40,80) rotate(-8)">
+      <rect width="420" height="560" fill="#1c1c1c"/>
+      <rect y="0" width="420" height="64" fill="#e53916"/>
+      <rect x="28" y="96" width="260" height="18" fill="#4a4a4a"/>
+      <rect x="28" y="132" width="180" height="18" fill="#4a4a4a"/>
+      <rect x="28" y="200" width="360" height="22" fill="#0a0a0a"/>
+      <rect x="28" y="236" width="360" height="22" fill="#0a0a0a"/>
+      <rect x="28" y="272" width="240" height="22" fill="#0a0a0a"/>
+      <rect x="28" y="360" width="200" height="14" fill="#3a3a3a"/>
+      <rect x="28" y="384" width="300" height="14" fill="#3a3a3a"/>
+    </g>
+    <g transform="translate(280,160) rotate(6)">
+      <rect width="460" height="580" fill="#111"/>
+      <rect width="460" height="70" fill="#cfcfcf"/>
+      <rect x="30" y="120" width="300" height="16" fill="#3a3a3a"/>
+      <rect x="30" y="152" width="220" height="16" fill="#3a3a3a"/>
+      <rect x="30" y="220" width="400" height="28" fill="#e53916"/>
+      <rect x="30" y="264" width="400" height="28" fill="#0a0a0a"/>
+      <rect x="30" y="308" width="280" height="28" fill="#0a0a0a"/>
+    </g>
+    <g transform="translate(1100,40) rotate(12)">
+      <rect width="380" height="500" fill="#161616"/>
+      <circle cx="190" cy="200" r="110" fill="#e53916"/>
+      <circle cx="190" cy="200" r="78" fill="#161616"/>
+      <text x="190" y="212" text-anchor="middle" fill="#fff" font-family="Arial Black, sans-serif" font-size="28" letter-spacing="4">PUBLIC</text>
+    </g>
+    <g transform="translate(980,420) rotate(-14)">
+      <rect width="520" height="360" fill="#0f0f0f"/>
+      <rect x="24" y="40" width="200" height="16" fill="#e53916"/>
+      <rect x="24" y="80" width="470" height="24" fill="#2a2a2a"/>
+      <rect x="24" y="116" width="470" height="24" fill="#2a2a2a"/>
+      <rect x="24" y="152" width="360" height="24" fill="#2a2a2a"/>
+      <rect x="24" y="220" width="470" height="20" fill="#000"/>
+      <rect x="24" y="250" width="470" height="20" fill="#000"/>
+    </g>
+  </g>
+  <!-- giant cropped index typography -->
+  <text x="40" y="860" fill="#f2f2f2" font-family="Arial Black, sans-serif" font-size="210" letter-spacing="-10" opacity=".16">CASE FILE</text>
+  <!-- fingerprint-like arcs, thick, stamped -->
+  <g fill="none" stroke="#e53916" stroke-width="10" opacity=".45" transform="translate(1280,700)">
+    <circle r="30"/><circle r="52"/><circle r="74"/><circle r="96"/>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none" aria-hidden="true">
+  <rect width="160" height="160" fill="none"/>
+  
+  <g fill="currentColor">
+    <rect x="14" y="54" width="40" height="40" rx="3"/>
+    <rect x="106" y="54" width="40" height="40" rx="3"/>
+  </g>
+  <rect x="58" y="48" width="44" height="52" rx="3" fill="#e53916"/>
+  <path d="M54 74h10M96 74h10" stroke="currentColor" stroke-width="8"/>
+  <path d="M70 58l20 36" stroke="#fff" stroke-width="6"/>
+
+</svg>

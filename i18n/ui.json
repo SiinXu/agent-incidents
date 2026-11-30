@@ -34,7 +34,14 @@
     "footerRepo": "Source repository",
     "backToList": "Back to the ledger",
     "recordTitle": "Record",
-    "recordMissing": "This record was not found."
+    "recordMissing": "This record was not found.",
+    "featuredLabel": "Lead case",
+    "statRecords": "Records in the ledger",
+    "statReviewed": "Reviewed",
+    "statPending": "Pending review",
+    "statYears": "Years covered",
+    "allYears": "All years",
+    "showMorePending": "Show {n} more pending cases"
   },
   "zh-CN": {
     "siteName": "Agent 安全事故库",
@@ -71,7 +78,14 @@
     "footerRepo": "源码仓库",
     "backToList": "返回目录",
     "recordTitle": "记录",
-    "recordMissing": "未找到这条记录。"
+    "recordMissing": "未找到这条记录。",
+    "featuredLabel": "头条案例",
+    "statRecords": "库内记录",
+    "statReviewed": "已审",
+    "statPending": "待审",
+    "statYears": "覆盖年份",
+    "allYears": "全部年份",
+    "showMorePending": "再显示 {n} 条待审记录"
   },
   "zh-TW": {
     "siteName": "Agent 安全事故庫",
@@ -108,7 +122,14 @@
     "footerRepo": "原始碼儲存庫",
     "backToList": "返回目錄",
     "recordTitle": "紀錄",
-    "recordMissing": "找不到這筆紀錄。"
+    "recordMissing": "找不到這筆紀錄。",
+    "featuredLabel": "頭條案例",
+    "statRecords": "庫內紀錄",
+    "statReviewed": "已審",
+    "statPending": "待審",
+    "statYears": "涵蓋年份",
+    "allYears": "全部年份",
+    "showMorePending": "再顯示 {n} 筆待審紀錄"
   },
   "ja": {
     "siteName": "エージェント事故台帳",
@@ -145,7 +166,14 @@
     "footerRepo": "ソースリポジトリ",
     "backToList": "台帳に戻る",
     "recordTitle": "記録",
-    "recordMissing": "この記録は見つかりませんでした。"
+    "recordMissing": "この記録は見つかりませんでした。",
+    "featuredLabel": "注目の一件",
+    "statRecords": "台帳の件数",
+    "statReviewed": "審査済み",
+    "statPending": "審査待ち",
+    "statYears": "対象年",
+    "allYears": "すべての年",
+    "showMorePending": "未審査の案件をあと {n} 件表示"
   },
   "ko": {
     "siteName": "에이전트 사고 대장",
@@ -182,7 +210,14 @@
     "footerRepo": "소스 저장소",
     "backToList": "대장으로 돌아가기",
     "recordTitle": "기록",
-    "recordMissing": "이 기록을 찾을 수 없습니다."
+    "recordMissing": "이 기록을 찾을 수 없습니다.",
+    "featuredLabel": "주요 사례",
+    "statRecords": "대장 기록",
+    "statReviewed": "검토됨",
+    "statPending": "검토 대기",
+    "statYears": "수록 연도",
+    "allYears": "모든 연도",
+    "showMorePending": "검토 대기 사례 {n}건 더 보기"
   },
   "es": {
     "siteName": "El Libro de Incidentes",
@@ -219,7 +254,14 @@
     "footerRepo": "Repositorio",
     "backToList": "Volver al libro",
     "recordTitle": "Ficha",
-    "recordMissing": "No se encontró este registro."
+    "recordMissing": "No se encontró este registro.",
+    "featuredLabel": "Caso destacado",
+    "statRecords": "Registros en el libro",
+    "statReviewed": "Revisados",
+    "statPending": "Pendientes",
+    "statYears": "Años cubiertos",
+    "allYears": "Todos los años",
+    "showMorePending": "Mostrar {n} casos pendientes más"
   },
   "fr": {
     "siteName": "Le Registre des Incidents",
@@ -256,7 +298,14 @@
     "footerRepo": "Dépôt source",
     "backToList": "Retour au registre",
     "recordTitle": "Fiche",
-    "recordMissing": "Cette fiche est introuvable."
+    "recordMissing": "Cette fiche est introuvable.",
+    "featuredLabel": "Affaire à la une",
+    "statRecords": "Fiches au registre",
+    "statReviewed": "Relues",
+    "statPending": "En attente",
+    "statYears": "Années couvertes",
+    "allYears": "Toutes les années",
+    "showMorePending": "Afficher {n} affaires en attente de plus"
   },
   "de": {
     "siteName": "Das Ereignisbuch",
@@ -293,7 +342,14 @@
     "footerRepo": "Quell-Repository",
     "backToList": "Zurück zum Buch",
     "recordTitle": "Eintrag",
-    "recordMissing": "Dieser Eintrag wurde nicht gefunden."
+    "recordMissing": "Dieser Eintrag wurde nicht gefunden.",
+    "featuredLabel": "Leitfall",
+    "statRecords": "Einträge im Buch",
+    "statReviewed": "Geprüft",
+    "statPending": "Prüfung offen",
+    "statYears": "Abgedeckte Jahre",
+    "allYears": "Alle Jahre",
+    "showMorePending": "{n} weitere offene Fälle anzeigen"
   },
   "pt": {
     "siteName": "O Livro de Incidentes",
@@ -330,7 +386,14 @@
     "footerRepo": "Repositório",
     "backToList": "Voltar ao livro",
     "recordTitle": "Registo",
-    "recordMissing": "Este registo não foi encontrado."
+    "recordMissing": "Este registo não foi encontrado.",
+    "featuredLabel": "Caso de destaque",
+    "statRecords": "Registos no livro",
+    "statReviewed": "Revisados",
+    "statPending": "Pendentes",
+    "statYears": "Anos cobertos",
+    "allYears": "Todos os anos",
+    "showMorePending": "Mostrar mais {n} casos pendentes"
   },
   "ar": {
     "siteName": "سجل وقائع الوكلاء",
@@ -367,6 +430,13 @@
     "footerRepo": "مستودع المصدر",
     "backToList": "العودة إلى السجل",
     "recordTitle": "سجل",
-    "recordMissing": "لم يُعثر على هذا السجل."
+    "recordMissing": "لم يُعثر على هذا السجل.",
+    "featuredLabel": "القضية البارزة",
+    "statRecords": "السجلات في الدفتر",
+    "statReviewed": "مراجعة",
+    "statPending": "بانتظار المراجعة",
+    "statYears": "السنوات المشمولة",
+    "allYears": "كل السنوات",
+    "showMorePending": "عرض {n} من القضايا المعلقة الإضافية"
   }
 }

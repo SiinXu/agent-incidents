@@ -11,11 +11,11 @@ const LOCALES = [
   { id: "ar", autonym: "العربية" },
 ];
 const CJK_FONTS = {
-  "zh-CN": "https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;700&family=Noto+Sans+SC:wght@400;600&display=swap",
-  "zh-TW": "https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700&family=Noto+Sans+TC:wght@400;600&display=swap",
-  ja: "https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@600;700&family=Noto+Sans+JP:wght@400;600&display=swap",
-  ko: "https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700&family=Noto+Sans+KR:wght@400;600&display=swap",
-  ar: "https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@500;700&family=Noto+Sans+Arabic:wght@400;600&display=swap",
+  "zh-CN": "https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;600;700&display=swap",
+  "zh-TW": "https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;600;700&display=swap",
+  ja: "https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&display=swap",
+  ko: "https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;700&display=swap",
+  ar: "https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;600;700&display=swap",
 };
 const CAT_ORDER = [
   "all",
@@ -36,17 +36,19 @@ const state = {
   caseNos: new Map(),
   meta: {},
   category: "all",
+  year: "all",
   query: "",
   openId: null,
   lastFocus: null,
   pushedModal: false,
+  featuredId: null,
 };
 
 const $ = (id) => document.getElementById(id);
 const isRecordPage = document.body.classList.contains("record-page");
 
 function t(key) {
-  return (state.ui[state.lang] && state.ui[state.lang][key]) || state.ui.en[key] || key;
+  return (state.ui[state.lang] && state.ui[state.lang][key]) || (state.ui.en && state.ui.en[key]) || key;
 }
 
 function textOf(inc, field) {
@@ -57,7 +59,6 @@ function textOf(inc, field) {
   return pack[field] || inc[field] || "";
 }
 
-
 function assignCaseNumbers(list) {
   const ordered = [...list].sort((a, b) => String(a.date).localeCompare(String(b.date)) || String(a.id).localeCompare(String(b.id)));
   const map = new Map();
@@ -67,6 +68,11 @@ function assignCaseNumbers(list) {
 
 function caseNoOf(inc) {
   return inc.caseNo || state.caseNos.get(inc.id) || "----";
+}
+
+function stampSrc(inc) {
+  const cat = inc.category || "prompt-injection";
+  return `assets/stamps/${cat}.svg`;
 }
 
 function formatRelative(iso) {
@@ -89,6 +95,7 @@ function parseParams() {
     id: u.searchParams.get("id"),
     lang: u.searchParams.get("lang"),
     cat: u.searchParams.get("cat"),
+    year: u.searchParams.get("year"),
     q: u.searchParams.get("q"),
   };
 }
@@ -102,6 +109,8 @@ function writeParams({ id, replace } = {}) {
     else u.searchParams.delete("id");
     if (state.category && state.category !== "all") u.searchParams.set("cat", state.category);
     else u.searchParams.delete("cat");
+    if (state.year && state.year !== "all") u.searchParams.set("year", state.year);
+    else u.searchParams.delete("year");
     if (state.query) u.searchParams.set("q", state.query);
     else u.searchParams.delete("q");
   } else if (id) {
@@ -175,16 +184,18 @@ function applyLang(lang, { persist = true } = {}) {
     el.setAttribute("aria-label", t(el.dataset.i18nAria));
   });
   const titleBase = t("siteName");
-  if (isRecordPage) {
-    document.title = `${t("recordTitle")} — ${titleBase}`;
-  } else {
-    document.title = `${titleBase} — Incidental AI`;
-  }
+  if (isRecordPage) document.title = `${t("recordTitle")} — ${titleBase}`;
+  else document.title = `${titleBase} — Incidental AI`;
   renderLangMenu();
   renderFilters();
+  renderYears();
   renderUpdated();
+  renderStats();
   if (isRecordPage) renderRecord();
-  else renderGrid();
+  else {
+    renderFeatured();
+    renderGrid();
+  }
   if (state.openId) fillModal(state.openId);
 }
 
@@ -224,15 +235,58 @@ function renderFilters() {
   if (!box) return;
   box.innerHTML = "";
   for (const key of CAT_ORDER) {
+    if (key !== "all" && !state.incidents.some((i) => i.category === key)) continue;
     const b = document.createElement("button");
     b.type = "button";
     b.className = "filter-chip";
     b.setAttribute("aria-pressed", key === state.category ? "true" : "false");
-    b.textContent = key === "all" ? t("allCategories") : t(`cat.${key}`);
+    const n = key === "all" ? state.incidents.length : state.incidents.filter((i) => i.category === key).length;
+    b.textContent = (key === "all" ? t("allCategories") : t(`cat.${key}`)) + "  " + n;
     b.addEventListener("click", () => {
       state.category = key;
       writeParams({ id: state.openId, replace: true });
       renderFilters();
+      renderFeatured();
+      renderGrid();
+    });
+    box.appendChild(b);
+  }
+}
+
+function yearOf(inc) {
+  return String(inc.date || "").slice(0, 4);
+}
+
+function renderYears() {
+  const box = $("years");
+  if (!box) return;
+  const years = [...new Set(state.incidents.map(yearOf).filter(Boolean))].sort();
+  box.innerHTML = "";
+  const all = document.createElement("button");
+  all.type = "button";
+  all.className = "year-chip";
+  all.setAttribute("aria-pressed", state.year === "all" ? "true" : "false");
+  all.textContent = t("allYears");
+  all.addEventListener("click", () => {
+    state.year = "all";
+    writeParams({ id: state.openId, replace: true });
+    renderYears();
+    renderFeatured();
+    renderGrid();
+  });
+  box.appendChild(all);
+  for (const y of years) {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "year-chip";
+    b.setAttribute("aria-pressed", state.year === y ? "true" : "false");
+    const n = state.incidents.filter((i) => yearOf(i) === y).length;
+    b.textContent = `${y}  ${n}`;
+    b.addEventListener("click", () => {
+      state.year = y;
+      writeParams({ id: state.openId, replace: true });
+      renderYears();
+      renderFeatured();
       renderGrid();
     });
     box.appendChild(b);
@@ -252,24 +306,6 @@ function formatDate(iso, precision) {
   return new Intl.DateTimeFormat(lang, { year: "numeric", month: "short", day: "numeric", timeZone: "UTC" }).format(d);
 }
 
-function dateParts(iso, precision) {
-  if (!iso) return { day: "—", rest: "" };
-  if (precision === "month" || /^\d{4}-\d{2}$/.test(iso)) {
-    const [y, m] = iso.split("-");
-    const d = new Date(Date.UTC(Number(y), Number(m) - 1, 1));
-    return {
-      day: new Intl.DateTimeFormat(state.lang, { month: "short", timeZone: "UTC" }).format(d),
-      rest: y,
-    };
-  }
-  const d = new Date(iso + (iso.length <= 10 ? "T12:00:00Z" : ""));
-  if (Number.isNaN(d.getTime())) return { day: iso, rest: "" };
-  return {
-    day: new Intl.DateTimeFormat(state.lang, { day: "2-digit", timeZone: "UTC" }).format(d),
-    rest: new Intl.DateTimeFormat(state.lang, { month: "short", year: "numeric", timeZone: "UTC" }).format(d),
-  };
-}
-
 function renderUpdated() {
   const el = $("last-updated");
   const iso = state.meta.lastUpdated || state.meta.lastFetchAt;
@@ -285,10 +321,7 @@ function renderUpdated() {
     el.title = abs + " (America/New_York)";
   }
   const count = $("count-line");
-  if (count) {
-    const n = state.incidents.length;
-    count.textContent = t("countLine").replace("{n}", String(n));
-  }
+  if (count) count.textContent = t("countLine").replace("{n}", String(state.incidents.length));
 }
 
 function matches(inc) {
@@ -296,6 +329,7 @@ function matches(inc) {
     const cats = Array.isArray(inc.categories) ? inc.categories : [inc.category];
     if (!cats.includes(state.category)) return false;
   }
+  if (state.year !== "all" && yearOf(inc) !== state.year) return false;
   const q = state.query.trim().toLowerCase();
   if (!q) return true;
   const blob = [
@@ -320,46 +354,158 @@ function sortedIncidents() {
   return [...state.incidents].sort((a, b) => String(b.date).localeCompare(String(a.date)));
 }
 
-function renderGrid() {
-  const grid = $("grid");
-  const empty = $("empty");
-  if (!grid) return;
-  const items = sortedIncidents().filter(matches);
-  grid.innerHTML = "";
-  if (empty) empty.hidden = items.length > 0;
-  for (const inc of items) {
-    const a = document.createElement("a");
-    a.className = "card";
-    a.href = `?lang=${encodeURIComponent(state.lang)}&id=${encodeURIComponent(inc.id)}`;
-    a.dataset.id = inc.id;
-    const pending = inc.reviewStatus && inc.reviewStatus.startsWith("auto");
-    const caseNo = caseNoOf(inc);
-    a.innerHTML = `
-      <div class="card-index">
-        <div class="case-no">CASE <span class="num">${escapeHtml(caseNo)}</span></div>
-        <div class="card-date">${escapeHtml(formatDate(inc.date, inc.datePrecision))}</div>
-      </div>
-      <div class="card-body">
-        <div class="card-meta">
-          <span class="stamp">${escapeHtml(t("cat." + (inc.category || "prompt-injection")))}</span>
-          ${pending ? `<span class="stamp pending">${escapeHtml(t("pendingStamp"))}</span>` : ""}
-          <span class="product">${escapeHtml(inc.product || "")}</span>
-        </div>
-        <h2>${escapeHtml(textOf(inc, "title"))}</h2>
-        <p>${escapeHtml(textOf(inc, "summary"))}</p>
-      </div>`;
-    a.addEventListener("click", (e) => {
-      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+function pickFeatured() {
+  const reviewed = sortedIncidents().filter((i) => i.reviewStatus === "reviewed" && matches(i));
+  if (reviewed.length) return reviewed[0];
+  const any = sortedIncidents().filter(matches);
+  return any[0] || null;
+}
+
+function renderStats() {
+  const box = $("stats");
+  if (!box) return;
+  const all = state.incidents;
+  const reviewed = all.filter((i) => i.reviewStatus === "reviewed").length;
+  const pending = all.length - reviewed;
+  const years = [...new Set(all.map(yearOf).filter(Boolean))].sort();
+  const span = years.length ? `${years[0]}–${years[years.length - 1]}` : "—";
+  const cats = CAT_ORDER.filter((k) => k !== "all").map((k) => ({
+    key: k,
+    n: all.filter((i) => i.category === k).length,
+  })).filter((x) => x.n);
+  const top = cats.slice().sort((a, b) => b.n - a.n)[0];
+  box.innerHTML = `
+    <div class="stat accent"><span class="num">${all.length}</span><span class="lbl">${escapeHtml(t("statRecords"))}</span></div>
+    <div class="stat"><span class="num">${reviewed}</span><span class="lbl">${escapeHtml(t("statReviewed"))}</span></div>
+    <div class="stat"><span class="num">${pending}</span><span class="lbl">${escapeHtml(t("statPending"))}</span></div>
+    <div class="stat"><span class="num">${escapeHtml(span)}</span><span class="lbl">${escapeHtml(t("statYears"))}</span></div>
+    ${top ? `<div class="stat"><span class="num">${top.n}</span><span class="lbl">${escapeHtml(t("cat." + top.key))}</span></div>` : ""}
+  `;
+}
+
+function bindCard(a, inc) {
+  a.href = `?lang=${encodeURIComponent(state.lang)}&id=${encodeURIComponent(inc.id)}`;
+  a.dataset.id = inc.id;
+  a.addEventListener("click", (e) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+    e.preventDefault();
+    openModal(inc.id, { push: true, focusFrom: a });
+  });
+  a.addEventListener("keydown", (e) => {
+    if (e.key === " ") {
       e.preventDefault();
       openModal(inc.id, { push: true, focusFrom: a });
-    });
-    a.addEventListener("keydown", (e) => {
-      if (e.key === " ") {
-        e.preventDefault();
-        openModal(inc.id, { push: true, focusFrom: a });
-      }
-    });
-    grid.appendChild(a);
+    }
+  });
+}
+
+function cardArt(inc) {
+  return `<div class="card-art" aria-hidden="true"><span class="art-no">${escapeHtml(caseNoOf(inc))}</span><img src="${escapeHtml(stampSrc(inc))}" alt=""></div>`;
+}
+
+function cardMeta(inc) {
+  const pending = inc.reviewStatus && inc.reviewStatus.startsWith("auto");
+  return `
+    <div class="card-meta">
+      <span class="chip">${escapeHtml(t("cat." + (inc.category || "prompt-injection")))}</span>
+      ${pending ? `<span class="chip pending">${escapeHtml(t("pendingStamp"))}</span>` : ""}
+      <span class="case-no">CASE <strong>${escapeHtml(caseNoOf(inc))}</strong></span>
+    </div>`;
+}
+
+function renderFeatured() {
+  const slot = $("featured");
+  if (!slot) return;
+  const inc = pickFeatured();
+  state.featuredId = inc ? inc.id : null;
+  slot.innerHTML = "";
+  if (!inc) return;
+  const a = document.createElement("a");
+  a.className = "card featured reveal";
+  a.innerHTML = `
+    ${cardArt(inc)}
+    <div class="card-body">
+      <p class="lead-label">${escapeHtml(t("featuredLabel"))}</p>
+      ${cardMeta(inc)}
+      <h2>${escapeHtml(textOf(inc, "title"))}</h2>
+      <p>${escapeHtml(textOf(inc, "summary"))}</p>
+      <span class="product">${escapeHtml(inc.product || "")} · ${escapeHtml(formatDate(inc.date, inc.datePrecision))}</span>
+    </div>`;
+  bindCard(a, inc);
+  slot.appendChild(a);
+}
+
+function sizeCycle(i) {
+  const pattern = ["lg", "sm", "md", "sm", "md", "sm"];
+  return pattern[i % pattern.length];
+}
+function toneCycle(i) {
+  const pattern = ["", "invert", "", "tint", "", "invert"];
+  return pattern[i % pattern.length];
+}
+
+function makeCard(inc, size, tone) {
+  const a = document.createElement("a");
+  a.className = `card size-${size} ${tone} reveal`.trim();
+  a.innerHTML = `
+    ${cardArt(inc)}
+    <div class="card-body">
+      ${cardMeta(inc)}
+      <h2>${escapeHtml(textOf(inc, "title"))}</h2>
+      <p>${escapeHtml(textOf(inc, "summary"))}</p>
+      <span class="product">${escapeHtml(inc.product || "")}</span>
+      <span class="card-date">${escapeHtml(formatDate(inc.date, inc.datePrecision))}</span>
+    </div>`;
+  bindCard(a, inc);
+  return a;
+}
+
+function renderGrid() {
+  const root = $("sections");
+  const empty = $("empty");
+  if (!root) return;
+  const items = sortedIncidents().filter(matches).filter((i) => i.id !== state.featuredId);
+  root.innerHTML = "";
+  if (empty) empty.hidden = items.length > 0 || Boolean(state.featuredId && pickFeatured());
+  if (!items.length) return;
+
+  const groups = new Map();
+  for (const inc of items) {
+    const key = inc.category || "prompt-injection";
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(inc);
+  }
+  const order = CAT_ORDER.filter((k) => k !== "all" && groups.has(k));
+  for (const extra of groups.keys()) if (!order.includes(extra)) order.push(extra);
+
+  for (const key of order) {
+    const list = groups.get(key);
+    const section = document.createElement("section");
+    section.className = "cat-section";
+    section.innerHTML = `<div class="cat-head"><h2>${escapeHtml(t("cat." + key))}</h2><span class="count">${list.length}</span></div>`;
+    const bento = document.createElement("div");
+    bento.className = "bento";
+    const reviewed = list.filter((i) => i.reviewStatus === "reviewed");
+    const pending = list.filter((i) => i.reviewStatus !== "reviewed");
+    reviewed.forEach((inc, i) => bento.appendChild(makeCard(inc, i === 0 ? "lg" : sizeCycle(i + 1), toneCycle(i))));
+    const pendingCap = 6;
+    const showAllPending = section.dataset.expandPending === "1";
+    const shownPending = showAllPending ? pending : pending.slice(0, pendingCap);
+    shownPending.forEach((inc, i) => bento.appendChild(makeCard(inc, "sm", i % 3 === 1 ? "invert" : "")));
+    if (pending.length > pendingCap && !showAllPending) {
+      const more = document.createElement("button");
+      more.type = "button";
+      more.className = "more-btn";
+      const n = pending.length - pendingCap;
+      more.textContent = t("showMorePending").replace("{n}", String(n));
+      more.addEventListener("click", () => {
+        section.dataset.expandPending = "1";
+        render();
+      });
+      bento.appendChild(more);
+    }
+    section.appendChild(bento);
+    root.appendChild(section);
   }
 }
 
@@ -387,20 +533,18 @@ function recordInner(inc, { modal } = {}) {
   const dateLabel = formatDate(inc.date, inc.datePrecision);
   const typeLabel = inc.dateType === "occurred" ? t("dateOccurred") : t("dateDisclosed");
   const fullHref = `record.html?id=${encodeURIComponent(inc.id)}&lang=${encodeURIComponent(state.lang)}`;
-  const pendingHtml = pending
-    ? `<p class="pending-banner">${escapeHtml(t("pendingNote"))}</p>`
-    : "";
+  const pendingHtml = pending ? `<p class="pending-banner">${escapeHtml(t("pendingNote"))}</p>` : "";
   const cve = inc.cve ? `<span>CVE ${escapeHtml(inc.cve)}</span>` : "";
   const titleTag = modal ? "h2" : "h1";
   const titleId = modal ? "modal-title" : "record-title";
-  const link = modal
-    ? `<a class="full-page-link" href="${fullHref}">${escapeHtml(t("fullRecord"))}</a>`
-    : "";
+  const link = modal ? `<a class="full-page-link" href="${fullHref}">${escapeHtml(t("fullRecord"))}</a>` : "";
+  const art = `<div class="record-art" aria-hidden="true"><img src="${escapeHtml(stampSrc(inc))}" alt=""></div>`;
   return `
+    ${art}
     <p class="case-banner">CASE ${escapeHtml(caseNoOf(inc))}</p>
     <div class="${modal ? "modal-kicker" : "record-kicker"}">
-      <span class="stamp">${escapeHtml(t("cat." + (inc.category || "prompt-injection")))}</span>
-      ${pending ? `<span class="stamp pending">${escapeHtml(t("pendingStamp"))}</span>` : ""}
+      <span class="chip">${escapeHtml(t("cat." + (inc.category || "prompt-injection")))}</span>
+      ${pending ? `<span class="chip pending">${escapeHtml(t("pendingStamp"))}</span>` : ""}
       <span>${escapeHtml(dateLabel)} · ${escapeHtml(typeLabel)}</span>
       <span>${escapeHtml(inc.product || "")}</span>
       ${cve}
@@ -424,7 +568,7 @@ function fillModal(id) {
 
 function getFocusable(root) {
   return [...root.querySelectorAll('a[href], button:not([disabled]), textarea, input, select, [tabindex]:not([tabindex="-1"])')].filter(
-    (el) => !el.hasAttribute("hidden") && el.offsetParent !== null || el === $("modal-close")
+    (el) => el === $("modal-close") || el.offsetParent !== null
   );
 }
 
@@ -437,8 +581,7 @@ function openModal(id, { push = false, focusFrom } = {}) {
   fillModal(id);
   root.hidden = false;
   document.body.classList.add("scroll-lock");
-  const closeBtn = $("modal-close");
-  closeBtn?.focus();
+  $("modal-close")?.focus();
   if (push) {
     state.pushedModal = true;
     writeParams({ id, replace: false });
@@ -517,13 +660,13 @@ async function load() {
   state.meta = meta;
   const params = parseParams();
   if (params.cat && params.cat !== "all") state.category = params.cat;
+  if (params.year && params.year !== "all") state.year = params.year;
   if (params.q) {
     state.query = params.q;
     const search = $("search");
     if (search) search.value = params.q;
   }
   applyLang(preferredLang());
-  setInterval(renderUpdated, 60000);
   if (isRecordPage) {
     renderRecord();
   } else if (params.id) {
@@ -542,12 +685,12 @@ async function load() {
     if (open) menu.querySelector("button")?.focus();
   });
   document.addEventListener("click", (e) => {
-    const wrap = e.target.closest(".lang-wrap");
-    if (!wrap) closeLang();
+    if (!e.target.closest(".lang-wrap")) closeLang();
   });
   $("search")?.addEventListener("input", (e) => {
     state.query = e.target.value;
     writeParams({ id: state.openId, replace: true });
+    renderFeatured();
     renderGrid();
   });
   $("modal-backdrop")?.addEventListener("click", () => closeModal());
@@ -566,6 +709,7 @@ async function load() {
       closeModal({ fromPop: true });
     }
   });
+  setInterval(renderUpdated, 60000);
 }
 
 load().catch((err) => {
