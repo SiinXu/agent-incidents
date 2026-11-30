@@ -23,11 +23,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git pull --rebase origin main
           git add data/incidents.json data/meta.json
           if git diff --staged --quiet; then
             echo "No data changes"
           else
             git commit -m "chore(ingest): refresh incident candidates"
+            git pull --rebase origin main
             git push
           fi
