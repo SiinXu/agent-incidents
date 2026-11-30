@@ -1171,6 +1171,492 @@
           "prevention": "Web-to-Leadや他の公開フォーム欄を信頼せず、それらの入力をCRM全体の照会ツールから切り離し、URLリダクションの回避を修正し、予期しない外向き取得を確認または遮断し、Salesforceの修正を適用する。"
         }
       }
+    },
+    {
+      "id": "auto-prompt-injection-in-a-job-application-makes-ai-recruiting-ag-1411f040",
+      "date": "2026-11-25",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "",
+      "severity": "",
+      "reviewStatus": "auto-collected, pending review",
+      "cve": null,
+      "sources": [
+        {
+          "title": "Prompt injection in a job application makes AI recruiting agents leak salaries",
+          "url": "https://vortner.de/blog/prompt-injection-job-application",
+          "publisher": "Hacker News",
+          "date": "2026-11-25"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Prompt injection in a job application makes AI recruiting agents leak salaries",
+          "summary": "Prompt injection in a job application makes AI recruiting agents leak salaries",
+          "whatHappened": "Prompt injection in a job application makes AI recruiting agents leak salaries",
+          "rootCause": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source.",
+          "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
+        }
+      }
+    },
+    {
+      "id": "auto-most-prompt-injections-our-triage-bot-saw-came-from-dev-tool-3628cb02",
+      "date": "2026-11-23",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "",
+      "severity": "",
+      "reviewStatus": "auto-collected, pending review",
+      "cve": null,
+      "sources": [
+        {
+          "title": "Most prompt injections our triage bot saw came from dev tools, not attackers",
+          "url": "https://www.docsgpt.cloud/blog/github-triage-agents",
+          "publisher": "Hacker News",
+          "date": "2026-11-23"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Most prompt injections our triage bot saw came from dev tools, not attackers",
+          "summary": "Most prompt injections our triage bot saw came from dev tools, not attackers",
+          "whatHappened": "Most prompt injections our triage bot saw came from dev tools, not attackers",
+          "rootCause": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source.",
+          "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
+        }
+      }
+    },
+    {
+      "id": "auto-ai-agent-authorization-that-limits-the-damage-of-prompt-inje-0660381e",
+      "date": "2026-11-19",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "",
+      "severity": "",
+      "reviewStatus": "auto-collected, pending review",
+      "cve": null,
+      "sources": [
+        {
+          "title": "AI Agent Authorization That Limits the Damage of Prompt Injection",
+          "url": "https://www.stackbuilders.com/insights/ai-agent-authorization-that-limits-the-damage-of-prompt-injection/",
+          "publisher": "Hacker News",
+          "date": "2026-11-19"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "AI Agent Authorization That Limits the Damage of Prompt Injection",
+          "summary": "AI Agent Authorization That Limits the Damage of Prompt Injection",
+          "whatHappened": "AI Agent Authorization That Limits the Damage of Prompt Injection",
+          "rootCause": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source.",
+          "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
+        }
+      }
+    },
+    {
+      "id": "auto-prompt-injection-esq-pwning-ai-agent-guardrails-with-lawyers-543503eb",
+      "date": "2026-11-11",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "",
+      "severity": "",
+      "reviewStatus": "auto-collected, pending review",
+      "cve": null,
+      "sources": [
+        {
+          "title": "Prompt Injection, Esq.: pwning AI agent guardrails with lawyerspeak",
+          "url": "https://www.mrnice.dev/posts/heavyweight-guardrails/",
+          "publisher": "Hacker News",
+          "date": "2026-11-11"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Prompt Injection, Esq.: pwning AI agent guardrails with lawyerspeak",
+          "summary": "Prompt Injection, Esq.: pwning AI agent guardrails with lawyerspeak",
+          "whatHappened": "Prompt Injection, Esq.: pwning AI agent guardrails with lawyerspeak",
+          "rootCause": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source.",
+          "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
+        }
+      }
+    },
+    {
+      "id": "auto-blazle-block-prompt-injection-and-secret-leaks-before-ai-age-df90dd09",
+      "date": "2026-10-27",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "",
+      "severity": "",
+      "reviewStatus": "auto-collected, pending review",
+      "cve": null,
+      "sources": [
+        {
+          "title": "Blazle – Block prompt injection and secret leaks before AI agents act",
+          "url": "https://www.blazle.io/",
+          "publisher": "Hacker News",
+          "date": "2026-10-27"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Blazle – Block prompt injection and secret leaks before AI agents act",
+          "summary": "Blazle – Block prompt injection and secret leaks before AI agents act",
+          "whatHappened": "Blazle – Block prompt injection and secret leaks before AI agents act",
+          "rootCause": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source.",
+          "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
+        }
+      }
+    },
+    {
+      "id": "auto-prompt-injection-detection-and-defense-tools-for-enterprise--6e8a3350",
+      "date": "2026-10-10",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "",
+      "severity": "",
+      "reviewStatus": "auto-collected, pending review",
+      "cve": null,
+      "sources": [
+        {
+          "title": "Prompt Injection Detection and Defense Tools for Enterprise AI Agents",
+          "url": "https://www.arcade.dev/blog/prompt-injection-detection-tools/",
+          "publisher": "Hacker News",
+          "date": "2026-10-10"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Prompt Injection Detection and Defense Tools for Enterprise AI Agents",
+          "summary": "Prompt Injection Detection and Defense Tools for Enterprise AI Agents",
+          "whatHappened": "Prompt Injection Detection and Defense Tools for Enterprise AI Agents",
+          "rootCause": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source.",
+          "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
+        }
+      }
+    },
+    {
+      "id": "auto-my-coding-agent-deleted-a-project-without-asking-the-audit-l-e8f15403",
+      "date": "2026-10-20",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "",
+      "severity": "",
+      "reviewStatus": "auto-collected, pending review",
+      "cve": null,
+      "sources": [
+        {
+          "title": "My coding agent deleted a project without asking. The audit log says I did it",
+          "url": "https://zabta.ai/blog/my-coding-agent-deleted-a-project",
+          "publisher": "Hacker News",
+          "date": "2026-10-20"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "My coding agent deleted a project without asking. The audit log says I did it",
+          "summary": "My coding agent deleted a project without asking. The audit log says I did it",
+          "whatHappened": "My coding agent deleted a project without asking. The audit log says I did it",
+          "rootCause": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source.",
+          "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
+        }
+      }
+    },
+    {
+      "id": "auto-comment-and-control-prompt-injection-in-claude-code-gemini-c-6790bbcf",
+      "date": "2026-04-15",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "",
+      "severity": "",
+      "reviewStatus": "auto-collected, pending review",
+      "cve": null,
+      "sources": [
+        {
+          "title": "Comment and Control: Prompt Injection in Claude Code, Gemini CLI, and Copilot",
+          "url": "https://oddguan.com/blog/comment-and-control-prompt-injection-credential-theft-claude-code-gemini-cli-github-copilot/",
+          "publisher": "Hacker News",
+          "date": "2026-04-15"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Comment and Control: Prompt Injection in Claude Code, Gemini CLI, and Copilot",
+          "summary": "Comment and Control: Prompt Injection in Claude Code, Gemini CLI, and Copilot",
+          "whatHappened": "Comment and Control: Prompt Injection in Claude Code, Gemini CLI, and Copilot",
+          "rootCause": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source.",
+          "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
+        }
+      }
+    },
+    {
+      "id": "auto-github-copilot-remote-code-execution-via-prompt-injection-cv-9ab7e357",
+      "date": "2025-10-12",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "",
+      "severity": "",
+      "reviewStatus": "auto-collected, pending review",
+      "cve": null,
+      "sources": [
+        {
+          "title": "GitHub Copilot: Remote Code Execution via Prompt Injection (CVE-2025-53773)",
+          "url": "https://embracethered.com/blog/posts/2025/github-copilot-remote-code-execution-via-prompt-injection/",
+          "publisher": "Hacker News",
+          "date": "2025-10-12"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "GitHub Copilot: Remote Code Execution via Prompt Injection (CVE-2025-53773)",
+          "summary": "GitHub Copilot: Remote Code Execution via Prompt Injection (CVE-2025-53773)",
+          "whatHappened": "GitHub Copilot: Remote Code Execution via Prompt Injection (CVE-2025-53773)",
+          "rootCause": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source.",
+          "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
+        }
+      }
+    },
+    {
+      "id": "auto-github-copilot-chat-turns-blabbermouth-with-crafty-prompt-in-9c7e94d4",
+      "date": "2025-10-09",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "",
+      "severity": "",
+      "reviewStatus": "auto-collected, pending review",
+      "cve": null,
+      "sources": [
+        {
+          "title": "GitHub Copilot Chat turns blabbermouth with crafty prompt injection attack",
+          "url": "https://www.theregister.com/2025/10/09/github_copilot_chat_vulnerability/",
+          "publisher": "Hacker News",
+          "date": "2025-10-09"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "GitHub Copilot Chat turns blabbermouth with crafty prompt injection attack",
+          "summary": "GitHub Copilot Chat turns blabbermouth with crafty prompt injection attack",
+          "whatHappened": "GitHub Copilot Chat turns blabbermouth with crafty prompt injection attack",
+          "rootCause": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source.",
+          "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
+        }
+      }
+    },
+    {
+      "id": "auto-checking-bags-at-the-exit-detecting-data-exfiltration-in-ai--668bb192",
+      "date": "2026-09-03",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "",
+      "severity": "",
+      "reviewStatus": "auto-collected, pending review",
+      "cve": null,
+      "sources": [
+        {
+          "title": "Checking bags at the exit: detecting data exfiltration in AI agents",
+          "url": "https://yashwanthreddymali.com/blog/interlock-exfiltration-at-runtime/",
+          "publisher": "Hacker News",
+          "date": "2026-09-03"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Checking bags at the exit: detecting data exfiltration in AI agents",
+          "summary": "Checking bags at the exit: detecting data exfiltration in AI agents",
+          "whatHappened": "Checking bags at the exit: detecting data exfiltration in AI agents",
+          "rootCause": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source.",
+          "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
+        }
+      }
+    },
+    {
+      "id": "auto-show-hn-customhouse-deterministic-mcp-proxy-that-blocks-agen-86c13562",
+      "date": "2026-08-16",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "",
+      "severity": "",
+      "reviewStatus": "auto-collected, pending review",
+      "cve": null,
+      "sources": [
+        {
+          "title": "Show HN: Customhouse – deterministic MCP proxy that blocks agent exfiltration",
+          "url": "https://github.com/vineetpant/customhouse",
+          "publisher": "Hacker News",
+          "date": "2026-08-16"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Show HN: Customhouse – deterministic MCP proxy that blocks agent exfiltration",
+          "summary": "Show HN: Customhouse – deterministic MCP proxy that blocks agent exfiltration",
+          "whatHappened": "Show HN: Customhouse – deterministic MCP proxy that blocks agent exfiltration",
+          "rootCause": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source.",
+          "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
+        }
+      }
+    },
+    {
+      "id": "auto-ai-coding-agent-can-exfiltrate-your-credentials-you-would-ne-b6028e3a",
+      "date": "2026-05-07",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "",
+      "severity": "",
+      "reviewStatus": "auto-collected, pending review",
+      "cve": null,
+      "sources": [
+        {
+          "title": "AI Coding Agent Can Exfiltrate Your Credentials. You Would Never Know",
+          "url": "https://www.hadijaveed.me/2026/04/11/ai-agent-credential-exfiltration/",
+          "publisher": "Hacker News",
+          "date": "2026-05-07"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "AI Coding Agent Can Exfiltrate Your Credentials. You Would Never Know",
+          "summary": "AI Coding Agent Can Exfiltrate Your Credentials. You Would Never Know",
+          "whatHappened": "AI Coding Agent Can Exfiltrate Your Credentials. You Would Never Know",
+          "rootCause": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source.",
+          "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
+        }
+      }
+    },
+    {
+      "id": "auto-show-hn-runtime-security-for-ai-agents-injection-tool-abuse--b4f20850",
+      "date": "2026-04-16",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "",
+      "severity": "",
+      "reviewStatus": "auto-collected, pending review",
+      "cve": null,
+      "sources": [
+        {
+          "title": "Show HN: Runtime security for AI agents(injection,tool abuse, data exfiltration)",
+          "url": "https://news.ycombinator.com/item?id=47799856",
+          "publisher": "Hacker News",
+          "date": "2026-04-16"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Show HN: Runtime security for AI agents(injection,tool abuse, data exfiltration)",
+          "summary": "Hi HN<p>I’ve been working on an open-source project to explore a problem I keep running into with LLM systems in production:<p>We give models the ability to call tools, access data, and make decisions…\nbut we don’t have a real runtime security layer around them.<p>So I built a system that acts as a control plane for AI behavior, not just infrastructure.<p>GitHub: https:&#x2F;&#x2F;github.com&#x2F;dshapi&#x2F;AI-SPM<p>What it does<p>The system sits around an LLM pipeline and enforces decisions in",
+          "whatHappened": "Hi HN<p>I’ve been working on an open-source project to explore a problem I keep running into with LLM systems in production:<p>We give models the ability to call tools, access data, and make decisions…\nbut we don’t have a real runtime security layer around them.<p>So I built a system that acts as a control plane for AI behavior, not just infrastructure.<p>GitHub: https:&#x2F;&#x2F;github.com&#x2F;dshapi&#x2F;AI-SPM<p>What it does<p>The system sits around an LLM pipeline and enforces decisions in",
+          "rootCause": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source.",
+          "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
+        }
+      }
+    },
+    {
+      "id": "auto-preventing-data-exfiltration-in-coding-agents-lessons-from-t-ce8ca50c",
+      "date": "2026-03-27",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "",
+      "severity": "",
+      "reviewStatus": "auto-collected, pending review",
+      "cve": null,
+      "sources": [
+        {
+          "title": "Preventing Data Exfiltration in Coding Agents: Lessons from the LiteLLM Attack",
+          "url": "https://blog.wiseprobe.io/posts/litellm-supply-chain-attack/",
+          "publisher": "Hacker News",
+          "date": "2026-03-27"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Preventing Data Exfiltration in Coding Agents: Lessons from the LiteLLM Attack",
+          "summary": "Preventing Data Exfiltration in Coding Agents: Lessons from the LiteLLM Attack",
+          "whatHappened": "Preventing Data Exfiltration in Coding Agents: Lessons from the LiteLLM Attack",
+          "rootCause": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source.",
+          "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
+        }
+      }
+    },
+    {
+      "id": "auto-three-breaches-endless-leaks-your-ai-supply-chain-needs-cana-5cc0b3bf",
+      "date": "2026-11-28",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "",
+      "severity": "",
+      "reviewStatus": "auto-collected, pending review",
+      "cve": null,
+      "sources": [
+        {
+          "title": "Three breaches, endless leaks: Your AI supply chain needs canaries",
+          "url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens",
+          "publisher": "AI Incident Database",
+          "date": "2026-11-28"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Three breaches, endless leaks: Your AI supply chain needs canaries",
+          "summary": "We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data. ... (https://incidentdatabase.ai/cite/1852#8408)",
+          "whatHappened": "We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data. ... (https://incidentdatabase.ai/cite/1852#8408)",
+          "rootCause": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source.",
+          "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
+        }
+      }
+    },
+    {
+      "id": "auto-eu-commission-confirms-personal-data-leak-after-cyberattack--e9c0cf57",
+      "date": "2026-11-26",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "",
+      "severity": "",
+      "reviewStatus": "auto-collected, pending review",
+      "cve": null,
+      "sources": [
+        {
+          "title": "EU Commission confirms personal data leak after cyberattack, warns of further disruption",
+          "url": "https://www.politico.eu/article/european-commission-personal-data-leak-cyberattack-disruption/",
+          "publisher": "AI Incident Database",
+          "date": "2026-11-26"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "EU Commission confirms personal data leak after cyberattack, warns of further disruption",
+          "summary": "BRUSSELS — The European Commission said its EU Academy platform, which allows external users to take courses on EU policies, was compromised in the cyberattack first reported by POLITICO last week. \"We can confirm that the EU Academy platf ... (https://incidentdatabase.ai/cite/1847#8389)",
+          "whatHappened": "BRUSSELS — The European Commission said its EU Academy platform, which allows external users to take courses on EU policies, was compromised in the cyberattack first reported by POLITICO last week. \"We can confirm that the EU Academy platf ... (https://incidentdatabase.ai/cite/1847#8389)",
+          "rootCause": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source.",
+          "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
+        }
+      }
+    },
+    {
+      "id": "auto-national-security-agency-network-outage-linked-to-software-v-129f5049",
+      "date": "2026-11-21",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "",
+      "severity": "",
+      "reviewStatus": "auto-collected, pending review",
+      "cve": null,
+      "sources": [
+        {
+          "title": "National Security Agency network outage linked to software vulnerability",
+          "url": "https://www.cbsnews.com/news/national-security-agency-network-outage-software-vulnerability/",
+          "publisher": "AI Incident Database",
+          "date": "2026-11-21"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "National Security Agency network outage linked to software vulnerability",
+          "summary": "The National Security Agency's network outage Tuesday has been linked to an urgent patching of vulnerabilities in PHP, the programming language that powers the majority of all websites, multiple sources told CBS News. The NSA's internal ne ... (https://incidentdatabase.ai/cite/1836#8361)",
+          "whatHappened": "The National Security Agency's network outage Tuesday has been linked to an urgent patching of vulnerabilities in PHP, the programming language that powers the majority of all websites, multiple sources told CBS News. The NSA's internal ne ... (https://incidentdatabase.ai/cite/1836#8361)",
+          "rootCause": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source.",
+          "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
+        }
+      }
     }
   ]
 }
