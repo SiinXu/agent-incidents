@@ -33,14 +33,16 @@ QUERIES = [
 HN = "https://hn.algolia.com/api/v1/search_by_date"
 AIDB = "https://incidentdatabase.ai/rss.xml"
 WILLISON_FEEDS = [
-    "https://simonwillison.net/tags/prompt-injection/atom/",
-    "https://simonwillison.net/atom/tag/prompt-injection/",
-    "https://simonwillison.net/tags/promptinjection/atom/",
+    "https://simonwillison.net/atom/everything/",
 ]
-KEYWORDS = re.compile(
-    r"(prompt[- ]injection|ai agent|coding agent|copilot|exfiltrat|deleted (the )?(production )?database|mcp|agentic|llm)",
+STRONG = re.compile(
+    r"(prompt[- ]injection|exfiltrat|data leak|leaked secrets?|wiped|deleted .{0,40}(database|production|repo|project|files?)|zero[- ]click|CVE-\d+|vulnerab|hijack|went rogue|catastrophic|unauthorized (access|action|publish)|supply[- ]chain)",
     re.I,
 )
+SKIP_TITLE = re.compile(r"^(show hn|launch hn|ask hn)\b", re.I)
+PRODUCTY = re.compile(r"\b(open[- ]source|i built|we built|harness|guardrail|firewall|sandbox|gateway|scanner)\b", re.I)
+KEYWORDS = STRONG  # used by source filters too
+
 
 def log(msg: str) -> None:
     print(msg, flush=True)
@@ -52,6 +54,12 @@ def fetch(url: str) -> bytes:
         try:
             with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
                 return resp.read()
+        except urllib.error.HTTPError as e:
+            last_err = e
+            log(f"fetch fail {attempt}/{RETRIES} {url}: {e}")
+            if e.code in (404, 401, 403, 410):
+                break
+            time.sleep(2 * attempt)
         except (urllib.error.URLError, TimeoutError, OSError) as e:
             last_err = e
             log(f"fetch fail {attempt}/{RETRIES} {url}: {e}")
@@ -149,7 +157,9 @@ def willison_items():
     last_err = None
     for url in WILLISON_FEEDS:
         try:
-            return parse_rss(fetch(url), "Simon Willison")
+            items = parse_rss(fetch(url), "Simon Willison")
+            keep = [it for it in items if KEYWORDS.search(it["title"] + " " + it.get("summary", ""))]
+            return keep
         except Exception as e:
             last_err = e
             log(f"willison feed miss {url}: {e}")
@@ -164,7 +174,7 @@ def aidb_items():
         blob = it["title"] + " " + it.get("summary", "")
         if KEYWORDS.search(blob):
             keep.append(it)
-    return keep or items[:8]
+    return keep
 
 def to_incident(item) -> dict:
     ident = "auto-" + slug(item["title"]) + "-" + hashlib.sha1(item["url"].encode()).hexdigest()[:8]
@@ -225,7 +235,17 @@ def main() -> int:
         url = (item.get("url") or "").rstrip("/").lower()
         if not url or url in seen or not item.get("title"):
             continue
-        if not KEYWORDS.search(item["title"] + " " + (item.get("summary") or "")):
+        title = item["title"]
+        if re.search(r"\b(released|quoting)\b", title, re.I):
+            continue
+        if not STRONG.search(title) and not re.search(r"prompt[- ]injection", title, re.I):
+            continue
+        blob = title + " " + (item.get("summary") or "")
+        if not STRONG.search(blob):
+            continue
+        if SKIP_TITLE.search(item["title"]) and not re.search(r"(deleted|wiped|CVE-|exfiltrat|vulnerab)", item["title"], re.I):
+            continue
+        if PRODUCTY.search(item["title"]) and not re.search(r"(deleted|wiped|CVE-|exfiltrat|incident|leak)", blob, re.I):
             continue
         inc = to_incident(item)
         if inc["id"] in seen:
