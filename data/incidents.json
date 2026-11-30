@@ -2455,6 +2455,33 @@
           "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
         }
       }
+    },
+    {
+      "id": "auto-prompt-injection-engineering-for-attackers-exploiting-github-82d667aa",
+      "date": "2025-08-09",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "",
+      "severity": "",
+      "reviewStatus": "auto-collected, pending review",
+      "cve": null,
+      "sources": [
+        {
+          "title": "Prompt injection engineering for attackers: Exploiting GitHub Copilot",
+          "url": "https://blog.trailofbits.com/2025/08/06/prompt-injection-engineering-for-attackers-exploiting-github-copilot/",
+          "publisher": "Hacker News",
+          "date": "2025-08-09"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Prompt injection engineering for attackers: Exploiting GitHub Copilot",
+          "summary": "Prompt injection engineering for attackers: Exploiting GitHub Copilot",
+          "whatHappened": "Prompt injection engineering for attackers: Exploiting GitHub Copilot",
+          "rootCause": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source.",
+          "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
+        }
+      }
     }
   ]
 }
