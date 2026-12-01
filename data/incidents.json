@@ -2482,6 +2482,33 @@
           "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
         }
       }
+    },
+    {
+      "id": "auto-shopify-sites-robots-txt-files-are-doing-mild-prompt-injecti-d79a16d2",
+      "date": "2026-12-01",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "",
+      "severity": "",
+      "reviewStatus": "auto-collected, pending review",
+      "cve": null,
+      "sources": [
+        {
+          "title": "Shopify sites' robots.txt files are doing (mild) prompt injection",
+          "url": "https://scalperless.com/posts/shopify-robots-txt-ai-agents",
+          "publisher": "Hacker News",
+          "date": "2026-12-01"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Shopify sites' robots.txt files are doing (mild) prompt injection",
+          "summary": "Shopify sites' robots.txt files are doing (mild) prompt injection",
+          "whatHappened": "Shopify sites' robots.txt files are doing (mild) prompt injection",
+          "rootCause": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source.",
+          "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
+        }
+      }
     }
   ]
 }
