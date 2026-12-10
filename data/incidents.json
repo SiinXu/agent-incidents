@@ -2509,6 +2509,114 @@
           "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
         }
       }
+    },
+    {
+      "id": "auto-invoice-fraud-campaign-adds-prompt-injection-aimed-at-email--66033293",
+      "date": "2026-12-08",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "",
+      "severity": "",
+      "reviewStatus": "auto-collected, pending review",
+      "cve": null,
+      "sources": [
+        {
+          "title": "Invoice fraud campaign adds prompt injection aimed at email AI agents",
+          "url": "https://sublime.security/blog/invoice-fraud-campaign-adds-prompt-injection-aimed-at-email-ai-agents/",
+          "publisher": "AI Incident Database",
+          "date": "2026-12-08"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Invoice fraud campaign adds prompt injection aimed at email AI agents",
+          "summary": "AIID editor's note: Safety note. Under “The prompt,” the concealment markup, the decoded instruction, and the detailed forwarding-address pattern are omitted. The text referring to the article’s screenshots remains in place. As more worker ... (https://incidentdatabase.ai/cite/1883#8565)",
+          "whatHappened": "AIID editor's note: Safety note. Under “The prompt,” the concealment markup, the decoded instruction, and the detailed forwarding-address pattern are omitted. The text referring to the article’s screenshots remains in place. As more worker ... (https://incidentdatabase.ai/cite/1883#8565)",
+          "rootCause": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source.",
+          "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
+        }
+      }
+    },
+    {
+      "id": "auto-prompt-injection-invoice-hides-an-instruction-for-ai-assista-0e3388d4",
+      "date": "2026-12-08",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "",
+      "severity": "",
+      "reviewStatus": "auto-collected, pending review",
+      "cve": null,
+      "sources": [
+        {
+          "title": "Prompt Injection Invoice Hides an Instruction for AI Assistants in Invisible Unicode",
+          "url": "https://ocean.security/resources/storm-watch/prompt-injection-invoice-hidden-unicode-instruction",
+          "publisher": "AI Incident Database",
+          "date": "2026-12-08"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Prompt Injection Invoice Hides an Instruction for AI Assistants in Invisible Unicode",
+          "summary": "AIID editor's note: Safety note. The decoded instruction under “What the hidden instruction said” and the forwarding-address pattern row under “Indicators” are omitted. What is ASCII smuggling? ASCII smuggling hides text in Unicode tag ch ... (https://incidentdatabase.ai/cite/1883#8566)",
+          "whatHappened": "AIID editor's note: Safety note. The decoded instruction under “What the hidden instruction said” and the forwarding-address pattern row under “Indicators” are omitted. What is ASCII smuggling? ASCII smuggling hides text in Unicode tag ch ... (https://incidentdatabase.ai/cite/1883#8566)",
+          "rootCause": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source.",
+          "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
+        }
+      }
+    },
+    {
+      "id": "auto-what-is-a-prompt-injection-email-attack-inside-two-zero-day--831893e6",
+      "date": "2026-12-08",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "",
+      "severity": "",
+      "reviewStatus": "auto-collected, pending review",
+      "cve": null,
+      "sources": [
+        {
+          "title": "What Is a Prompt Injection Email Attack? Inside Two Zero-Day Phishing Campaigns Written for Your AI Assistant",
+          "url": "https://ocean.security/resources/blog/prompt-injection-email-attack",
+          "publisher": "AI Incident Database",
+          "date": "2026-12-08"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "What Is a Prompt Injection Email Attack? Inside Two Zero-Day Phishing Campaigns Written for Your AI Assistant",
+          "summary": "AIID editor's note: Safety note. The webinar delivery and exfiltration procedure, the fake-invoice prompt in the comparison table, and the character-encoding worked example are omitted. The surrounding reported events and defensive guidance ... (https://incidentdatabase.ai/cite/1883#8567)",
+          "whatHappened": "AIID editor's note: Safety note. The webinar delivery and exfiltration procedure, the fake-invoice prompt in the comparison table, and the character-encoding worked example are omitted. The surrounding reported events and defensive guidance ... (https://incidentdatabase.ai/cite/1883#8567)",
+          "rootCause": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source.",
+          "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
+        }
+      }
+    },
+    {
+      "id": "auto-fooling-ai-agents-web-based-indirect-prompt-injection-observ-f254a7da",
+      "date": "2026-12-08",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "",
+      "severity": "",
+      "reviewStatus": "auto-collected, pending review",
+      "cve": null,
+      "sources": [
+        {
+          "title": "Fooling AI Agents: Web-Based Indirect Prompt Injection Observed in the Wild",
+          "url": "https://unit42.paloaltonetworks.com/ai-agent-prompt-injection/",
+          "publisher": "AI Incident Database",
+          "date": "2026-12-08"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Fooling AI Agents: Web-Based Indirect Prompt Injection Observed in the Wild",
+          "summary": "AIID editor's note: ChatGPT (Codex) prepared this abridgment for AIID. It omits reusable attack prompts and commands, implementation details for concealing or delivering them, and the listed destinations for attack pages and payments. Figur ... (report_number: 8570)",
+          "whatHappened": "AIID editor's note: ChatGPT (Codex) prepared this abridgment for AIID. It omits reusable attack prompts and commands, implementation details for concealing or delivering them, and the listed destinations for attack pages and payments. Figur ... (report_number: 8570)",
+          "rootCause": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source.",
+          "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
+        }
+      }
     }
   ]
 }
