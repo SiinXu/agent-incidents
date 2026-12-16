@@ -2725,6 +2725,33 @@
           "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
         }
       }
+    },
+    {
+      "id": "auto-analyzing-openclaw-s-3-layer-defense-against-prompt-injectio-15d552ef",
+      "date": "2026-03-14",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "",
+      "severity": "",
+      "reviewStatus": "auto-collected, pending review",
+      "cve": null,
+      "sources": [
+        {
+          "title": "Analyzing OpenClaw's 3-layer defense against prompt injection",
+          "url": "https://news.ycombinator.com/item?id=47377187",
+          "publisher": "Hacker News",
+          "date": "2026-03-14"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Analyzing OpenClaw's 3-layer defense against prompt injection",
+          "summary": "I’ve been analyzing how open-source AI execution engines (like OpenClaw) handle prompt injection. The conclusion is concerning: when an Agent has tool access (shell, DB, web), Prompt Injection is no longer just generating bad text—it leads to data exfiltration, prompt leaking, and full agent hijacking.<p>Most frameworks currently rely on static defenses like Regex blacklists or XML tagging. I analyzed OpenClaw&#x27;s 3-layer defense and found that Regex inevitably fails against semantic variatio",
+          "whatHappened": "I’ve been analyzing how open-source AI execution engines (like OpenClaw) handle prompt injection. The conclusion is concerning: when an Agent has tool access (shell, DB, web), Prompt Injection is no longer just generating bad text—it leads to data exfiltration, prompt leaking, and full agent hijacking.<p>Most frameworks currently rely on static defenses like Regex blacklists or XML tagging. I analyzed OpenClaw&#x27;s 3-layer defense and found that Regex inevitably fails against semantic variatio",
+          "rootCause": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source.",
+          "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
+        }
+      }
     }
   ]
 }
