@@ -2644,6 +2644,87 @@
           "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
         }
       }
+    },
+    {
+      "id": "auto-agentic-offensive-framework-used-in-software-supply-chain-at-2e3d2a82",
+      "date": "2026-12-15",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "",
+      "severity": "",
+      "reviewStatus": "auto-collected, pending review",
+      "cve": null,
+      "sources": [
+        {
+          "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+          "publisher": "AI Incident Database",
+          "date": "2026-12-15"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+          "summary": "In early December 2026, Microsoft Threat Intelligence investigated a software supply chain attack that delivered credential-stealing malware to endpoints across hundreds of organizations. The campaign, initially reported by Field Effect, in ... (https://incidentdatabase.ai/cite/1898#8666)",
+          "whatHappened": "In early December 2026, Microsoft Threat Intelligence investigated a software supply chain attack that delivered credential-stealing malware to endpoints across hundreds of organizations. The campaign, initially reported by Field Effect, in ... (https://incidentdatabase.ai/cite/1898#8666)",
+          "rootCause": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source.",
+          "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
+        }
+      }
+    },
+    {
+      "id": "auto-zzstealer-abusing-the-software-supply-chain-for-credential-t-b298dd54",
+      "date": "2026-12-15",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "",
+      "severity": "",
+      "reviewStatus": "auto-collected, pending review",
+      "cve": null,
+      "sources": [
+        {
+          "title": "ZZStealer: Abusing the Software Supply Chain for Credential Theft",
+          "url": "https://blackpointcyber.com/blog/zzstealer-abusing-the-software-supply-chain-for-credential-theft/",
+          "publisher": "AI Incident Database",
+          "date": "2026-12-15"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "ZZStealer: Abusing the Software Supply Chain for Credential Theft",
+          "summary": "Key Takeaways On December 3, 2026, Blackpoint Cyber identified a software supply chain incident involving the legitimate update tool for DEUTZ’s SerDia engine diagnostic software across multiple customer environments. Blackpoint’s Adversa ... (https://incidentdatabase.ai/cite/1898#8667)",
+          "whatHappened": "Key Takeaways On December 3, 2026, Blackpoint Cyber identified a software supply chain incident involving the legitimate update tool for DEUTZ’s SerDia engine diagnostic software across multiple customer environments. Blackpoint’s Adversa ... (https://incidentdatabase.ai/cite/1898#8667)",
+          "rootCause": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source.",
+          "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
+        }
+      }
+    },
+    {
+      "id": "auto-chinese-speaking-artex-actor-gains-access-to-over-80-u-s-gov-46c4219c",
+      "date": "2026-12-14",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "",
+      "severity": "",
+      "reviewStatus": "auto-collected, pending review",
+      "cve": null,
+      "sources": [
+        {
+          "title": "Chinese-speaking ARTEX Actor Gains Access To Over 80 U.S. Government Servers In Under 13 hours, Leveraging NemesIIS Vulnerability",
+          "url": "https://infrawatch.com/blog/artex-us-government-servers-nemesiis",
+          "publisher": "AI Incident Database",
+          "date": "2026-12-14"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Chinese-speaking ARTEX Actor Gains Access To Over 80 U.S. Government Servers In Under 13 hours, Leveraging NemesIIS Vulnerability",
+          "summary": "Disclaimer: all the information provided in this blog was responsibly disclosed to the U.S. Cybersecurity and Infrastructure Security Agency (CISA) and other defenders prior to release. Infrawatch identified a Chinese-speaking actor of ART ... (https://incidentdatabase.ai/cite/1897#8660)",
+          "whatHappened": "Disclaimer: all the information provided in this blog was responsibly disclosed to the U.S. Cybersecurity and Infrastructure Security Agency (CISA) and other defenders prior to release. Infrawatch identified a Chinese-speaking actor of ART ... (https://incidentdatabase.ai/cite/1897#8660)",
+          "rootCause": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source.",
+          "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
+        }
+      }
     }
   ]
 }
