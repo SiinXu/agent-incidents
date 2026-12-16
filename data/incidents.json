@@ -2752,6 +2752,60 @@
           "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
         }
       }
+    },
+    {
+      "id": "auto-microsoft-copilot-exploit-chain-from-prompt-injection-to-exf-20389703",
+      "date": "2024-09-06",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "",
+      "severity": "",
+      "reviewStatus": "auto-collected, pending review",
+      "cve": null,
+      "sources": [
+        {
+          "title": "Microsoft Copilot Exploit Chain: From Prompt Injection to Exfiltration of Emails [video]",
+          "url": "https://www.youtube.com/watch?v=A-ibygtWeYc",
+          "publisher": "Hacker News",
+          "date": "2024-09-06"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Microsoft Copilot Exploit Chain: From Prompt Injection to Exfiltration of Emails [video]",
+          "summary": "Microsoft Copilot Exploit Chain: From Prompt Injection to Exfiltration of Emails [video]",
+          "whatHappened": "Microsoft Copilot Exploit Chain: From Prompt Injection to Exfiltration of Emails [video]",
+          "rootCause": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source.",
+          "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
+        }
+      }
+    },
+    {
+      "id": "auto-microsoft-copilot-prompt-injection-ascii-smuggling-and-exfil-baa2d4d4",
+      "date": "2024-08-29",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "",
+      "severity": "",
+      "reviewStatus": "auto-collected, pending review",
+      "cve": null,
+      "sources": [
+        {
+          "title": "Microsoft Copilot: Prompt Injection, ASCII Smuggling and Exfiltration of Emails",
+          "url": "https://embracethered.com/blog/posts/2024/m365-copilot-prompt-injection-tool-invocation-and-data-exfil-using-ascii-smuggling/",
+          "publisher": "Hacker News",
+          "date": "2024-08-29"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Microsoft Copilot: Prompt Injection, ASCII Smuggling and Exfiltration of Emails",
+          "summary": "Microsoft Copilot: Prompt Injection, ASCII Smuggling and Exfiltration of Emails",
+          "whatHappened": "Microsoft Copilot: Prompt Injection, ASCII Smuggling and Exfiltration of Emails",
+          "rootCause": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source.",
+          "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
+        }
+      }
     }
   ]
 }
