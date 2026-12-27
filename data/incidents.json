@@ -2806,6 +2806,33 @@
           "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
         }
       }
+    },
+    {
+      "id": "auto-microsoft-finds-artex-hackers-exfiltrated-19-25-million-fina-99b52272",
+      "date": "2026-12-26",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "",
+      "severity": "",
+      "reviewStatus": "auto-collected, pending review",
+      "cve": null,
+      "sources": [
+        {
+          "title": "Microsoft Finds ARTEX Hackers Exfiltrated 19.25 Million Financial Records Using AI Agents",
+          "url": "https://cybersecuritynews.com/microsoft-finds-artex-hackers/",
+          "publisher": "AI Incident Database",
+          "date": "2026-12-26"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Microsoft Finds ARTEX Hackers Exfiltrated 19.25 Million Financial Records Using AI Agents",
+          "summary": "Microsoft uncovered evidence that attackers using the ARTEX AI framework stole financial and identity data and left some of it on a publicly accessible server. An attacker-generated task summary described the export of approximately 19.25 ... (https://incidentdatabase.ai/cite/1913#8786)",
+          "whatHappened": "Microsoft uncovered evidence that attackers using the ARTEX AI framework stole financial and identity data and left some of it on a publicly accessible server. An attacker-generated task summary described the export of approximately 19.25 ... (https://incidentdatabase.ai/cite/1913#8786)",
+          "rootCause": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source.",
+          "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
+        }
+      }
     }
   ]
 }
