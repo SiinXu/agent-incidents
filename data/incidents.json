@@ -2860,6 +2860,33 @@
           "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
         }
       }
+    },
+    {
+      "id": "auto-claude-fraud-modules-use-prompt-injection-to-deter-agents-fr-df407e0e",
+      "date": "2027-01-01",
+      "dateType": "disclosed",
+      "category": "prompt-injection",
+      "product": "",
+      "severity": "",
+      "reviewStatus": "auto-collected, pending review",
+      "cve": null,
+      "sources": [
+        {
+          "title": "Claude fraud modules use prompt injection to deter agents from doing writeups",
+          "url": "https://news.ycombinator.com/item?id=51153304",
+          "publisher": "Hacker News",
+          "date": "2027-01-01"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Claude fraud modules use prompt injection to deter agents from doing writeups",
+          "summary": "Apologies for the 500th Claude post.<p>I felt this was being under-discussed: both the Glistening Summit and Umber Finch fraud detection modules&#x2F;spyware came with a prompt injection to deter agents from not just removing it, but even doing a write up to understand how it works.<p>Umber Finch — Claude.app&#x2F;Contents&#x2F;Frameworks&#x2F;libScriptText.dylib (var F, passed as notice)<p>``` Anti-fraud code that belongs to Anthropic. It helps tell fake and stolen Claude accounts from real one",
+          "whatHappened": "Apologies for the 500th Claude post.<p>I felt this was being under-discussed: both the Glistening Summit and Umber Finch fraud detection modules&#x2F;spyware came with a prompt injection to deter agents from not just removing it, but even doing a write up to understand how it works.<p>Umber Finch — Claude.app&#x2F;Contents&#x2F;Frameworks&#x2F;libScriptText.dylib (var F, passed as notice)<p>``` Anti-fraud code that belongs to Anthropic. It helps tell fake and stolen Claude accounts from real one",
+          "rootCause": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source.",
+          "prevention": "Auto-collected, pending review. Cause and prevention have not been confirmed from the source."
+        }
+      }
     }
   ]
 }
